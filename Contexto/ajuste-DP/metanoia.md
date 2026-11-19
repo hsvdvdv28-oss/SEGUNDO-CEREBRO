@@ -1,9 +1,10 @@
 ---
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-06
-editores: []
-estado: por verificar
-pendiente: "Copia transcrita en la migración: tachados U+0336 y espacios finales sin cotejar byte a byte con el original."
+editores:
+  - Claude Opus 5.5 · 2026-11-19 · verificado por Skai tras la migración
+estado: vigente
+pendiente: ""
 ---
 
 # METANOIA — Ajuste [DP]

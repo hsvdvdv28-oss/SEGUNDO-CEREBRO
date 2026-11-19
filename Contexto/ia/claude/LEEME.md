@@ -14,4 +14,4 @@ Trabajo propio de Claude (cualquier modelo/sesión). Abierto a lectura de todas 
 - `notas/` — hallazgos, propuestas pendientes de pasar a los generales, revisiones de archivos de otras IA.
 
 ## Pendientes
-- Cotejar con los originales los archivos de `ajuste-DP/` marcados «por verificar» (caracteres invisibles transcritos en la migración del 2026-11-18).
+- (ninguno)

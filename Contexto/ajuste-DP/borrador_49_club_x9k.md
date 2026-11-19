@@ -1,9 +1,10 @@
 ---
 autor: Skai (transcrito por Claude)
 creado: 2026-10-03
-editores: []
-estado: por verificar
-pendiente: "U+200B y saltos de página reconstruidos en la migración; cotejar con el PDF del borrador."
+editores:
+  - Claude Opus 5.5 · 2026-11-19 · verificado por Skai tras la migración
+estado: vigente
+pendiente: ""
 ---
 
 # Borrador — Capítulo 49 «Club X9K»
