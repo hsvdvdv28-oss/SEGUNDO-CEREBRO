@@ -1,3 +1,11 @@
+---
+autor: Claude (sesiones del proyecto claude.ai)
+creado: 2026-10-26
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # NTVTM · Presagios y semillas
 
 Hilos abiertos y dónde se sembraron. Se actualiza únicamente con la versión oficial de cada capítulo o fragmento en el manuscrito de Skai, y se edita cuando un hilo se cobra o cambia. Lo que Skai ha decidido y todavía no consta en el manuscrito va marcado «decisión de Skai».

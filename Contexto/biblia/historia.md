@@ -1,3 +1,11 @@
+---
+autor: Claude (sesiones del proyecto claude.ai)
+creado: 2026-10-26
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # NTVTM · Historia
 
 Cronología de lo que ya está en el manuscrito. Se actualiza solo con la versión oficial de cada capítulo o fragmento de Skai. Entre paréntesis va la unidad donde consta cada hecho. Lo que Skai ha decidido y todavía no consta en el manuscrito va marcado «decisión de Skai».

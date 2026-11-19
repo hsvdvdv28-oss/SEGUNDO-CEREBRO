@@ -1,3 +1,11 @@
+---
+autor: Claude (sesiones del proyecto claude.ai)
+creado: 2026-11-16
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # NTVTM · 52 «Montelara»: entrada de aprendizaje
 
 Primera unidad que pasó por la mesa [DP] con dossiers. Esta entrada mide el paso dossier → versión IA → capítulo final de Skai.

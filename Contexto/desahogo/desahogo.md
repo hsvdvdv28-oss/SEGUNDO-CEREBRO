@@ -1,3 +1,11 @@
+---
+autor: Skai (registrado por Claude)
+creado: 2026-11-16
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # NTVTM · Desahogo
 
 Lo que Skai dice fuera del trabajo directo sobre el manuscrito: dudas de escritor, motivos, cómo vive el proceso. Es para él, si un día le sirve releerse, y para el trato extraoficial. No son instrucciones ni reglas de oficio; esas viven en la memoria del proyecto y en `ntvtm-aprendizaje/`. Va en orden de fecha y con sus palabras resumidas.

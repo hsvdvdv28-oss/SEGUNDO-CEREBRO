@@ -1,3 +1,11 @@
+---
+autor: Claude (sesiones del proyecto claude.ai)
+creado: 2026-10-06
+editores: []
+estado: por verificar
+pendiente: "Copia transcrita en la migración: tachados U+0336 y espacios finales sin cotejar byte a byte con el original."
+---
+
 # METANOIA — Ajuste [DP]
 
 Cap. 50, posterior al cap. 49 «Club X9K» (viernes 11 de septiembre de 2020, tarde y anochecer). Parte 5, *Tercer Tipo*. Construido sobre el borrador de Skai (`borrador_50_metanoia.md`). Entregado el 6 de octubre de 2026 como `NTVTM_Metanoia_Version_I.pdf` y `NTVTM_Metanoia_Version_II.pdf`.

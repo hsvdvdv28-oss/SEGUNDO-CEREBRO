@@ -1,3 +1,11 @@
+---
+autor: Claude (sesiones del proyecto claude.ai)
+creado: 2026-10-24
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # NTVTM · Parte 5 — datos para gráficos
 
 Método de conteo: palabras = tokens con al menos un carácter alfanumérico, por párrafo; línea de diálogo = párrafo que abre con raya; palabras habladas = segmentos impares al dividir cada línea de diálogo por rayas (sin acotaciones).

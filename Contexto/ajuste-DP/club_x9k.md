@@ -1,3 +1,11 @@
+---
+autor: Claude (sesiones del proyecto claude.ai)
+creado: 2026-10-04
+editores: []
+estado: por verificar
+pendiente: "Copia transcrita en la migración: espacios finales de línea y caracteres invisibles sin cotejar byte a byte con el original."
+---
+
 # CLUB X9K — Ajuste [DP]
 
 Cap. 49, posterior a ATÁVICO (31 de agosto, tarde y noche). Parte 5, *Tercer Tipo*. Construido sobre el borrador de Skai (`borrador_49_club_x9k.md`). Entregado el 3 de octubre de 2026 como `NTVTM_Club_X9K_Version_I.pdf` y `NTVTM_Club_X9K_Version_II.pdf`.

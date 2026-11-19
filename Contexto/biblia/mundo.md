@@ -1,3 +1,11 @@
+---
+autor: Claude (sesiones del proyecto claude.ai)
+creado: 2026-10-26
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # NTVTM · Mundo
 
 Biblia del proyecto: mapa, organizaciones y lugares. Se actualiza solo con la versión oficial de cada capítulo o fragmento en el manuscrito de Skai. Entre paréntesis va la unidad donde consta cada dato. Lo que Skai decidió y todavía no consta en el manuscrito lleva la marca «decisión de Skai».

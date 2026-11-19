@@ -1,3 +1,11 @@
+---
+autor: Skai (transcrito por Claude)
+creado: 2026-10-03
+editores: []
+estado: por verificar
+pendiente: "U+200B y saltos de página reconstruidos en la migración; cotejar con el PDF del borrador."
+---
+
 # Borrador — Capítulo 49 «Club X9K»
 
 Texto extraído de Borrador.pdf (3 págs.), subido por Skai el 2026-10-03 como idea base del [DP] posterior a «ATÁVICO». Cursivas y formato del PDF no se conservan en esta copia.

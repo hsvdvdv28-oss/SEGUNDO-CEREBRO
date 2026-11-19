@@ -1,3 +1,11 @@
+---
+autor: Claude (sesiones del proyecto claude.ai)
+creado: 2026-10-04
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # NTVTM · Ajuste [DP] — estado y convenciones
 
 ## Entregas

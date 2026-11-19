@@ -1,3 +1,11 @@
+---
+autor: Claude (sesiones del proyecto claude.ai)
+creado: 2026-11-16
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # 50 · Metanoia: recorrido borrador → versiones IA → Skai
 
 ## 1. Ficha

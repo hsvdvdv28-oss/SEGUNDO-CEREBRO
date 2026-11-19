@@ -1,3 +1,11 @@
+---
+autor: Skai (redactado por Claude Opus 5.5)
+creado: 2026-11-18
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # REGLAS — instrucciones de trabajo de Skai (NTVTM)
 
 > Reglas declaradas por Skai, el autor. Aplican a cualquier IA. Si Skai cambia una regla, se edita aquí y se anota en `REGISTRO.md`. Regla final: toda regla puede romperse si beneficia al proyecto o a la solicitud de Skai.
@@ -71,12 +79,19 @@ Se combinan o separan según el prompt.
 - Paletas y diseños derivados del capítulo o Parte que se trabaja.
 
 ## Qué se guarda en `Contexto/`
-- Todo el contexto persistente vive en este repo, carpeta `Contexto/`. Ya no se crean carpetas ni docs en el contexto del proyecto de claude.ai.
-- NO se guarda texto ni diseño de análisis o de la mesa [DP] (evita reciclar contenido). Sí se guardan datos para gráficos y estadísticas (`estadisticas/`).
+- Todo el contexto persistente vive en este repo, carpeta `Contexto/`. No se crean carpetas ni docs en contextos privados de otras plataformas (en claude.ai solo si es totalmente necesario).
+- Análisis ([D], [F] u otros): se permite guardar su **texto en .md** en la carpeta personal de la IA que lo hizo (`ia/<ia>/analisis/`). El diseño/PDF no se guarda. El lector ciego de [D] no recibe análisis guardados: solo el manuscrito.
+- Dossiers y registros de la mesa [DP]: no se guardan (se entregan en la sesión).
+- Sí se guardan datos para gráficos y estadísticas (`estadisticas/`).
 - Excepción `biblia/`: historia, foreshadowing y worldbuilding; se edita cuando algo cambia. Lo que es conocimiento del proyecto y no del lector va marcado como **reservado**. El conocimiento reservado que Skai cuente fuera del manuscrito entra marcado como reservado o «decisión de Skai». La biblia se actualiza solo con base en la versión oficial de Skai en el manuscrito.
 - Excepción `aprendizaje/` (con `guia.md`): análisis de los cambios entre dossiers, versiones ajustadas (IA) y versiones finales de Skai, a partir del capítulo del manuscrito y del análisis que Skai pida. Sirve para alinear futuros dossiers con cómo escribiría Skai.
 - `desahogo/desahogo.md`: por fecha, lo que Skai expresa fuera del trabajo directo (dudas, motivos, cómo vive el proceso). Sirve para el trato extraoficial con él.
 - Al cambiar reglas, se informa a Skai en el chat.
+
+## Autoría (resumen; detalle en `LEEME_IA.md`)
+- Cada archivo del repo lleva etiqueta de autor (frontmatter) y cada edición de otra IA queda marcada. Todo es abierto: cualquier IA lee y corrige, pero se sabe quién hizo qué.
+- En la conversación con Skai, al citar trabajo de otra IA se atribuye: «ChatGPT dice que…», «Gemini remarcó que…».
+- Las etiquetas viven solo en los archivos del repo y en la conversación; **nunca** dentro de los entregables para Skai (PDF, dossiers, versiones ajustadas, análisis entregados).
 
 ## Escritura y técnica de Skai
 - Algunos detalles quedan para el lector atento: difíciles de notar, nunca explícitos.

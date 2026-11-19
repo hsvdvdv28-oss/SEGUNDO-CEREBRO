@@ -1,3 +1,11 @@
+---
+autor: Skai (transcrito por Claude)
+creado: 2026-10-06
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # Borrador — Capítulo 50 «Metanoia»
 
 Texto extraído de Borrador.pdf (3 págs.), subido por Skai el 2026-10-06 como idea base del [DP] posterior al cap. 49 «Club X9K». El encabezado del PDF conserva la línea del borrador anterior («Idea/borrador para el capítulo 49…»); el encargo lo aclara: es el cap. 50. Se transcribe sin corregir.

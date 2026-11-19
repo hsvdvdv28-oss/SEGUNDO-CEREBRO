@@ -1,3 +1,11 @@
+---
+autor: Claude (sesiones del proyecto claude.ai)
+creado: 2026-11-16
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # ATÁVICO: recorrido de las versiones IA a la versión de Skai
 
 ## 1. Ficha

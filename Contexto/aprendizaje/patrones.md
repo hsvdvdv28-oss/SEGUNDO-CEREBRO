@@ -1,3 +1,11 @@
+---
+autor: Claude (sesiones del proyecto claude.ai)
+creado: 2026-11-16
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # NTVTM · Aprendizaje — patrones acumulados
 
 Esto es lo que recibe la mesa [DP] al abrirse. Cada línea lleva su certeza (declarado, observado o hipótesis) y las entradas que la sostienen. Solo oficio y técnica, sin trama. Los criterios están en `guia.md`.

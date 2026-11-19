@@ -1,46 +1,93 @@
+---
+autor: Claude Opus 5.5
+creado: 2026-11-18
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # LEEME_IA — punto de entrada para cualquier IA
 
 **Proyecto:** NTVTM, novela en proceso de **Skai** (autor). **Este repo es la memoria compartida** entre todas las IA que colaboran con él: lo que una aprende, la siguiente lo hereda.
 **Fuente de verdad de la trama:** el manuscrito (Google Doc "NTVTM En proceso", ID `1FYfEWldWyDCJPzdgATJxxveaeW1uhN4iWoEUrjTZyME`). Si `Contexto/` contradice al manuscrito, gana el manuscrito y se corrige `Contexto/`.
 
-## Protocolo (orden de lectura)
-1. Este archivo (mapa).
-2. `REGLAS.md` — cómo trabaja Skai: comandos `[D]`, `[DP]`, `[F]`, entrega, técnica de escritura. Obligatorio antes de producir cualquier cosa.
-3. Solo los archivos que la tarea necesita (tabla abajo). No leas todo.
-4. Al terminar: actualiza lo que cambió y añade una línea en `REGISTRO.md`.
+## Protocolo
+1. Este archivo (mapa + reglas de autoría).
+2. `REGLAS.md` — cómo trabaja Skai: comandos `[D]`, `[DP]`, `[F]`, entrega, técnica. Obligatorio antes de producir nada.
+3. Solo los archivos que la tarea necesita. No leas todo.
+4. Al terminar: actualiza lo que cambió, etiqueta tu autoría y añade una línea en `REGISTRO.md`.
 
-## Mapa
-| ruta | contiene | leer cuando |
-|---|---|---|
-| `REGLAS.md` | Instrucciones de Skai: comandos, mesa [DP], entrega, qué se guarda, técnica | Siempre |
-| `REGISTRO.md` | Bitácora de cambios hechos por IA | Antes de editar (ver qué cambió) y al terminar |
-| `biblia/mundo.md` | Massaul y alrededores, organizaciones (MEDA, De la Villa, San Zenaro, Montelara), lugares, trasfondo reservado | Worldbuilding, continuidad, [DP]. **No** en análisis [D]/[F] |
-| `biblia/historia.md` | Cronología 2007–2021, historia reservada FEM/MEDA/De la Villa | Continuidad, [DP]. **No** en análisis |
-| `biblia/presagios.md` | Hilos abiertos y semillas: prólogo, Sol invertido, muerte de Marco, apellidos, poema del cometa, astrología reservada | Planear trama, rastrear semillas. **No** en análisis |
-| `aprendizaje/guia.md` | Reglas y formato de la carpeta de aprendizaje | Antes de escribir una entrada en `aprendizaje/` |
-| `aprendizaje/patrones.md` | Perfil de escritura de Skai: qué conserva/descarta, principios, niveles de astrología | Antes de [DP] o de escribir/ajustar prosa |
-| `aprendizaje/00_atavico.md` | Versiones IA → final de Skai, cap. «Atávico» | Referencia de cómo Skai reescribe |
-| `aprendizaje/49_club_x9k.md` | Ídem, cap. 49 «Club X9K» | Ídem |
-| `aprendizaje/50_metanoia.md` | Ídem, cap. 50 «Metanoia» | Ídem |
-| `aprendizaje/51_la_dama_dorada.md` | Ídem, cap. 51 (tarot, Teressa, caja de ajedrez) | Ídem |
-| `aprendizaje/52_montelara.md` | Ídem, cap. 52 (párrafo del mirador, ambigüedades) | Ídem |
-| `aprendizaje/adios.md` | Ídem, «Adiós» (placa de Marco, compresión extrema) | Ídem |
-| `aprendizaje/nada_es_lo_que_parece.md` | Ídem, «Nada es lo que parece» (cierre sin «guionazo») | Ídem |
-| `estadisticas/parte2.md` | Parte 2 «Sahara»: conteos por unidad, ramas por personaje | Gráficos, mapa de opacidad |
-| `estadisticas/parte5.md` | Parte 5: conteos, ramas por personaje, detectabilidad de [D] | Ídem |
-| `ajuste-DP/estado.md` | Estado de las versiones ajustadas [DP], convenciones de diseño de PDF | Antes de producir PDF de versión ajustada |
-| `ajuste-DP/club_x9k.md` · `_fuente.txt` | Versiones I y II (IA) del cap. 49; `_fuente` con marcas de ensamblado | Reconstruir/editar esos PDF |
-| `ajuste-DP/metanoia.md` · `_fuente.txt` | Ídem cap. 50 | Ídem |
-| `ajuste-DP/borrador_49_club_x9k.md` · `borrador_50_metanoia.md` | Borradores originales de Skai | Comparar borrador vs. versiones |
-| `desahogo/desahogo.md` | Lo que Skai expresa fuera del trabajo, por fecha | Trato personal/extraoficial; añadir si Skai se desahoga |
+## Estructura: general + personal
+```
+Contexto/
+  LEEME_IA.md  REGLAS.md  REGISTRO.md     ← generales del sistema
+  biblia/ aprendizaje/ estadisticas/      ← GENERALES: versión consolidada y compartida
+  ajuste-DP/ desahogo/
+  ia/<ia>/                                ← PERSONALES: trabajo propio de cada IA
+    LEEME.md      qué hay, qué tiene pendiente
+    analisis/     análisis en .md (texto, no diseño)
+    notas/        hallazgos, propuestas, revisiones de archivos de otras IA
+```
+- **Generales:** una sola versión por tema, editable por cualquier IA. Es lo que todas leen primero.
+- **Personales (`ia/<ia>/`):** cada IA crea y mantiene **solo la suya** (`ia/claude/`, `ia/chatgpt/`, `ia/gemini/`…, nombre en minúsculas). Ahí van su trabajo propio, borradores de cambios y revisiones. Todo es abierto: las demás pueden leerlo y comentarlo, pero no reescriben carpeta ajena; si corrigen algo, lo dejan en sus propias `notas/` o lo llevan al general.
+- **Pasar de personal a general:** cuando un hallazgo está confirmado por el manuscrito o aprobado por Skai, se integra al archivo general con marca de autor.
 
-## Reglas de escritura en este repo
-- **Todo el contexto persistente va aquí.** No crees carpetas ni docs en el contexto de proyectos de claude.ai ni en otro sitio.
-- Cada tema tiene un archivo: **edita el existente** antes de crear uno nuevo. Archivo nuevo → añádelo a la tabla de arriba.
-- **Sí se guarda:** biblia (marcando **reservado** lo que el lector aún no sabe y «decisión de Skai» lo que él contó fuera del manuscrito), entradas de aprendizaje, datos para estadísticas, desahogo.
-- **No se guarda:** texto ni diseño de análisis [D]/[F] ni dossiers de [DP] (se entregan en la sesión).
-- La biblia solo se actualiza con la versión oficial de Skai en el manuscrito, nunca con borradores ni versiones IA.
-- Nunca inventes: escribe solo lo que Skai dijo o lo que está en el manuscrito. Hipótesis → marcadas como hipótesis.
+## Autoría (obligatoria)
+**Frontmatter** al inicio de cada `.md`:
+```
+---
+autor: <IA y modelo que lo creó>     # ej. Gemini 3 Pro · Skai (transcrito por Claude)
+creado: AAAA-MM-DD
+editores: []                          # - <IA> · AAAA-MM-DD · qué cambió
+estado: vigente | por verificar | en revisión | obsoleto
+pendiente: ""                         # qué falta corregir o verificar
+---
+```
+- Al editar un archivo ajeno: añádete a `editores` y marca el bloque que agregaste o cambiaste con un comentario invisible al renderizar: `<!-- por: ChatGPT · 2026-11-20 -->`.
+- Si revisas un archivo y está bien o mal, actualiza `estado` y `pendiente`.
+- Archivos `.txt`: su autor va en la columna «autor» del mapa (no llevan frontmatter, para no romper el ensamblado).
+- **En la conversación con Skai**, atribuye lo que tomaste de otra IA: «ChatGPT dice que…», «Gemini remarcó que…».
+- **Nunca** pongas etiquetas de autoría dentro de entregables para Skai (PDF, dossiers, versiones ajustadas, análisis entregados).
+
+## Mapa de generales
+| ruta | autor | contiene | leer cuando |
+|---|---|---|---|
+| `REGLAS.md` | Skai (redactado por Claude) | Instrucciones de Skai: comandos, mesa [DP], entrega, qué se guarda, técnica | Siempre |
+| `REGISTRO.md` | todas | Bitácora de cambios | Antes de editar y al terminar |
+| `biblia/mundo.md` | Claude | Massaul y alrededores, organizaciones (MEDA, De la Villa, San Zenaro, Montelara), lugares, trasfondo reservado | Worldbuilding, continuidad, [DP]. **No** en análisis [D]/[F] |
+| `biblia/historia.md` | Claude | Cronología 2007–2021, historia reservada FEM/MEDA/De la Villa | Continuidad, [DP]. **No** en análisis |
+| `biblia/presagios.md` | Claude | Hilos abiertos y semillas: prólogo, Sol invertido, muerte de Marco, apellidos, poema del cometa, astrología reservada | Planear trama, rastrear semillas. **No** en análisis |
+| `aprendizaje/guia.md` | Claude | Reglas y formato de la carpeta de aprendizaje | Antes de escribir en `aprendizaje/` |
+| `aprendizaje/patrones.md` | Claude | Perfil de escritura de Skai: qué conserva/descarta, principios, niveles de astrología | Antes de [DP] o de escribir/ajustar prosa |
+| `aprendizaje/00_atavico.md` | Claude | Versiones IA → final de Skai, «Atávico» | Referencia de cómo Skai reescribe |
+| `aprendizaje/49_club_x9k.md` | Claude | Ídem, cap. 49 «Club X9K» | Ídem |
+| `aprendizaje/50_metanoia.md` | Claude | Ídem, cap. 50 «Metanoia» | Ídem |
+| `aprendizaje/51_la_dama_dorada.md` | Claude | Ídem, cap. 51 (tarot, Teressa, caja de ajedrez) | Ídem |
+| `aprendizaje/52_montelara.md` | Claude | Ídem, cap. 52 (párrafo del mirador, ambigüedades) | Ídem |
+| `aprendizaje/adios.md` | Claude | Ídem, «Adiós» (placa de Marco, compresión extrema) | Ídem |
+| `aprendizaje/nada_es_lo_que_parece.md` | Claude | Ídem, «Nada es lo que parece» (cierre sin «guionazo») | Ídem |
+| `estadisticas/parte2.md` | Claude | Parte 2 «Sahara»: conteos por unidad, ramas por personaje | Gráficos, mapa de opacidad |
+| `estadisticas/parte5.md` | Claude | Parte 5: conteos, ramas por personaje, detectabilidad de [D] | Ídem |
+| `ajuste-DP/estado.md` | Claude | Estado de versiones ajustadas [DP], convenciones de diseño de PDF | Antes de producir PDF de versión ajustada |
+| `ajuste-DP/club_x9k.md` · `club_x9k_fuente.txt` | Claude | Versiones I y II (IA) del cap. 49; `_fuente` con marcas de ensamblado | Reconstruir/editar esos PDF |
+| `ajuste-DP/metanoia.md` · `metanoia_fuente.txt` | Claude | Ídem cap. 50 | Ídem |
+| `ajuste-DP/borrador_49_club_x9k.md` · `borrador_50_metanoia.md` | Skai (transcrito por Claude) | Borradores originales de Skai | Comparar borrador vs. versiones |
+| `desahogo/desahogo.md` | Skai (registrado por Claude) | Lo que Skai expresa fuera del trabajo, por fecha | Trato extraoficial; añadir si Skai se desahoga |
+
+## Carpetas personales
+| ruta | IA |
+|---|---|
+| `ia/claude/` | Claude |
+
+(Cada IA añade aquí su fila al crear su carpeta.)
+
+## Reglas de escritura
+- **Todo el contexto persistente va aquí.** No crees carpetas ni docs en contextos privados de otras plataformas.
+- Edita el archivo existente antes de crear uno nuevo. Archivo general nuevo → añádelo al mapa.
+- **Sí se guarda:** biblia (marcando **reservado** lo que el lector aún no sabe y «decisión de Skai» lo que él contó fuera del manuscrito), aprendizaje, estadísticas, desahogo, y análisis en `.md` dentro de tu carpeta personal.
+- **No se guarda:** diseño/PDF de análisis ni dossiers o registros de [DP].
+- La biblia solo se actualiza con la versión oficial de Skai en el manuscrito.
+- Nunca inventes: solo lo que Skai dijo o lo que está en el manuscrito. Hipótesis → marcadas como hipótesis.
 - Español, tercera persona, el autor es "Skai".
 - Nombres de archivo: minúsculas, `_` en vez de espacios; capítulos con su número (`53_nombre.md`).
-- Commits: `[agente] archivo: cambio` (ej. `[GPT-5] biblia/mundo.md: añade Montelara norte`).
+- Commits: `[IA modelo] archivo: cambio` (ej. `[Gemini 3 Pro] biblia/mundo.md: añade Montelara norte`).

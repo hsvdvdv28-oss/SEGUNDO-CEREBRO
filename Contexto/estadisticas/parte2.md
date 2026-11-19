@@ -1,3 +1,11 @@
+---
+autor: Claude (sesiones del proyecto claude.ai)
+creado: 2026-11-18
+editores: []
+estado: vigente
+pendiente: ""
+---
+
 # NTVTM · Parte 2 «Sahara» — datos para gráficos
 
 Método de conteo (el mismo de la Parte 5): palabras = tokens con al menos un carácter alfanumérico, por párrafo; línea de diálogo = párrafo que abre con raya; palabras habladas = segmentos impares al dividir cada línea de diálogo por rayas.
