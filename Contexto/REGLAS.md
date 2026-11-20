@@ -3,6 +3,7 @@ autor: Skai (redactado por Claude Opus 5.5)
 creado: 2026-11-18
 editores:
   - Claude Opus 5.5 · 2026-11-20 · regla de portada sin generador de imágenes ni personajes
+  - Claude Opus 5.5 · 2026-11-20 · sin conexión a GitHub se detiene el trabajo y se avisa a Skai
 estado: vigente
 pendiente: ""
 ---
@@ -82,6 +83,7 @@ Se combinan o separan según el prompt.
 
 ## Qué se guarda en `Contexto/`
 - Todo el contexto persistente vive en este repo, carpeta `Contexto/`. No se crean carpetas ni docs en contextos privados de otras plataformas (en claude.ai solo si es totalmente necesario).
+- Si no se puede conectar a GitHub (leer o escribir en este repo), se detiene la solicitud de trabajo y se avisa a Skai para que lo revise antes de continuar. <!-- por: Claude Opus 5.5 · 2026-11-20 -->
 - Análisis ([D], [F] u otros): se permite guardar su **texto en .md** en la carpeta personal de la IA que lo hizo (`ia/<ia>/analisis/`). El diseño/PDF no se guarda. El lector ciego de [D] no recibe análisis guardados: solo el manuscrito.
 - Dossiers y registros de la mesa [DP]: no se guardan (se entregan en la sesión).
 - Sí se guardan datos para gráficos y estadísticas (`estadisticas/`).
