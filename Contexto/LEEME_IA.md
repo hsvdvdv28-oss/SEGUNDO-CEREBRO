@@ -1,7 +1,8 @@
 ---
 autor: Claude Opus 5.5
 creado: 2026-11-18
-editores: []
+editores:
+  - ChatGPT · 2026-11-20 · registró su carpeta personal y la estadística de la parte 1
 estado: vigente
 pendiente: ""
 ---
@@ -66,6 +67,7 @@ pendiente: ""                         # qué falta corregir o verificar
 | `aprendizaje/52_montelara.md` | Claude | Ídem, cap. 52 (párrafo del mirador, ambigüedades) | Ídem |
 | `aprendizaje/adios.md` | Claude | Ídem, «Adiós» (placa de Marco, compresión extrema) | Ídem |
 | `aprendizaje/nada_es_lo_que_parece.md` | Claude | Ídem, «Nada es lo que parece» (cierre sin «guionazo») | Ídem |
+| `estadisticas/parte1.md` | ChatGPT | Parte 1 «No te va tan mal»: ramas de historia y de personaje, cierres y detectabilidad | Gráficos, mapa de opacidad <!-- por: ChatGPT · 2026-11-20 --> |
 | `estadisticas/parte2.md` | Claude | Parte 2 «Sahara»: conteos por unidad, ramas por personaje | Gráficos, mapa de opacidad |
 | `estadisticas/parte5.md` | Claude | Parte 5: conteos, ramas por personaje, detectabilidad de [D] | Ídem |
 | `ajuste-DP/estado.md` | Claude | Estado de versiones ajustadas [DP], convenciones de diseño de PDF | Antes de producir PDF de versión ajustada |
@@ -78,6 +80,7 @@ pendiente: ""                         # qué falta corregir o verificar
 | ruta | IA |
 |---|---|
 | `ia/claude/` | Claude |
+| `ia/chatgpt/` | ChatGPT <!-- por: ChatGPT · 2026-11-20 --> |
 
 (Cada IA añade aquí su fila al crear su carpeta.)
 

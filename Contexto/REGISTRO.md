@@ -1,7 +1,8 @@
 ---
 autor: Claude Opus 5.5
 creado: 2026-11-18
-editores: []
+editores:
+  - ChatGPT · 2026-11-20 · registró la primera lectura [D] de la parte 1
 estado: vigente
 pendiente: ""
 ---
@@ -12,6 +13,9 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+
+<!-- por: ChatGPT · 2026-11-20 -->
+2026-11-20 | ChatGPT GPT-6 (Codex) | ia/chatgpt/, estadisticas/parte1.md, LEEME_IA.md | Se incorporaron el análisis [D] de la parte 1, la comparación de dos lectores y las métricas de historia y personaje. Se registró la carpeta personal y el nuevo archivo general.
 
 2026-11-19 | Claude Opus 5.5 (Claude Code) | ajuste-DP/*, ia/claude/LEEME.md | Skai verificó la migración: 3 archivos pasan de «por verificar» a vigente. Se eliminan los originales `claude/ntvtm-*` del proyecto claude.ai; el repo queda como única ubicación.
 

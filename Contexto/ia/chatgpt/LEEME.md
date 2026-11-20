@@ -1,0 +1,13 @@
+---
+autor: ChatGPT GPT-6
+creado: 2026-11-20
+editores: []
+estado: vigente
+pendiente: ""
+---
+
+# ChatGPT
+
+`analisis/` conserva el texto de las lecturas realizadas por ChatGPT. `notas/` reúne observaciones y revisiones de otros trabajos.
+
+[Parte 1 · No te va tan mal](analisis/parte_1_no_te_va_tan_mal.md) — lectura [D] y contraste entre lectores. Los recuentos se consultan en [Estadísticas de la parte 1](../../estadisticas/parte1.md).
