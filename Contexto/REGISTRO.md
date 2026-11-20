@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT GPT-6.2 Astra · 2026-11-20 · registró la nueva ilustración de Sahara
   - Claude Opus 5.5 · 2026-11-20 · registró el detalle completo de REGLAS.md
   - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Diente de león y sus métricas
   - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Iceberg y sus métricas
@@ -20,6 +21,9 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+
+<!-- por: ChatGPT GPT-6.2 Astra · 2026-11-20 -->
+2026-11-20 | ChatGPT GPT-6.2 Astra | NTVTM_Parte_2_Analisis_D.pdf (entregable externo) | Se actualizó la portada con una ilustración vectorial de la canastilla de «Hazel» y el semáforo conforme a REGLAS.md.
 
 2026-11-20 | Claude Opus 5.5 (Claude Code) | REGLAS.md | Se iguala el nivel de detalle con las instrucciones originales de Skai: portada de [D] (tipo de ilustración, paleta y formato decididos desde el análisis; sin croquis), peso según cuánto sostiene la página, criterios completos de lectura sólida, biblia/aprendizaje/desahogo, final de [DP] y regla general «incluida ella misma». Sin cambios de fondo.
 
