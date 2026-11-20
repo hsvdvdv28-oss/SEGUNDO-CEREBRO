@@ -1,0 +1,965 @@
+{
+ "unidad": "Parte 1",
+ "ramas": [
+  {
+   "id": "P1-A",
+   "pregunta": "P1",
+   "tipo": "historia",
+   "personajes": [
+    "El",
+    "Irene",
+    "Margaret",
+    "Héctor",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 1",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P1-B",
+   "pregunta": "P1",
+   "tipo": "historia",
+   "personajes": [
+    "El",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Prólogo",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P1-C",
+   "pregunta": "P1",
+   "tipo": "historia",
+   "personajes": [
+    "El",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 4",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P2-A",
+   "pregunta": "P2",
+   "tipo": "historia",
+   "personajes": [
+    "Alejandro",
+    "Daniel",
+    "Florinda",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 12",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P2-B",
+   "pregunta": "P2",
+   "tipo": "historia",
+   "personajes": [
+    "Alejandro",
+    "Daniel",
+    "Florinda",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 12",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P2-C",
+   "pregunta": "P2",
+   "tipo": "historia",
+   "personajes": [
+    "Daniel",
+    "Alejandro"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 12",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P3-A",
+   "pregunta": "P3",
+   "tipo": "personaje",
+   "personajes": [
+    "Oscar",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Prólogo",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true
+  },
+  {
+   "id": "P3-B",
+   "pregunta": "P3",
+   "tipo": "personaje",
+   "personajes": [
+    "Oscar"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 2",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P3-C",
+   "pregunta": "P3",
+   "tipo": "personaje",
+   "personajes": [
+    "Oscar",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 11",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P4-A",
+   "pregunta": "P4",
+   "tipo": "personaje",
+   "personajes": [
+    "Anna",
+    "Lizbeth"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 2",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true
+  },
+  {
+   "id": "P4-B",
+   "pregunta": "P4",
+   "tipo": "personaje",
+   "personajes": [
+    "Anna",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 10",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P5-A",
+   "pregunta": "P5",
+   "tipo": "personaje",
+   "personajes": [
+    "Lizbeth",
+    "Oscar"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 3",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P5-B",
+   "pregunta": "P5",
+   "tipo": "personaje",
+   "personajes": [
+    "Lizbeth",
+    "Anna",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 3",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P6-A",
+   "pregunta": "P6",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Héctor"
+   ],
+   "estado": "viva",
+   "nace_en": "Prólogo",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": true
+  },
+  {
+   "id": "P6-B",
+   "pregunta": "P6",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Sara"
+   ],
+   "estado": "viva",
+   "nace_en": "Prólogo",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P7-A",
+   "pregunta": "P7",
+   "tipo": "personaje",
+   "personajes": [
+    "Héctor",
+    "Ismael",
+    "Margaret"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 4",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true
+  },
+  {
+   "id": "P7-B",
+   "pregunta": "P7",
+   "tipo": "personaje",
+   "personajes": [
+    "Héctor"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 6",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P8-A",
+   "pregunta": "P8",
+   "tipo": "personaje",
+   "personajes": [
+    "Margaret",
+    "Ismael",
+    "El"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 4",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P8-B",
+   "pregunta": "P8",
+   "tipo": "personaje",
+   "personajes": [
+    "Margaret",
+    "Ismael",
+    "Oscar"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 7",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P9-A",
+   "pregunta": "P9",
+   "tipo": "personaje",
+   "personajes": [
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 12",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true
+  },
+  {
+   "id": "P9-B",
+   "pregunta": "P9",
+   "tipo": "personaje",
+   "personajes": [
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 4",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true
+  },
+  {
+   "id": "P10-A",
+   "pregunta": "P10",
+   "tipo": "historia",
+   "personajes": [
+    "Sara",
+    "Alondra",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 8",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P10-B",
+   "pregunta": "P10",
+   "tipo": "historia",
+   "personajes": [
+    "Alondra",
+    "Ismael",
+    "Oscar"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 8",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P10-C",
+   "pregunta": "P10",
+   "tipo": "historia",
+   "personajes": [
+    "Alondra",
+    "Anna"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 8",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P11-A",
+   "pregunta": "P11",
+   "tipo": "historia",
+   "personajes": [
+    "Alejandra",
+    "Esteban",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 5",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P11-B",
+   "pregunta": "P11",
+   "tipo": "historia",
+   "personajes": [
+    "Alejandra",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 5",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P12-A",
+   "pregunta": "P12",
+   "tipo": "personaje",
+   "personajes": [
+    "Esteban",
+    "Carla",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 12",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P12-B",
+   "pregunta": "P12",
+   "tipo": "personaje",
+   "personajes": [
+    "Esteban",
+    "Carla",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 12",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "C-1",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Leo",
+    "Oscar"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Prólogo",
+   "cierra_en": "Prólogo",
+   "peso": "alto",
+   "solida": false,
+   "nota": "¿Quién es el verdadero líder del cártel? El Prólogo lo declara: Ismael, no Leo/Sol."
+  },
+  {
+   "id": "C-2",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Oscar"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Cap 3",
+   "cierra_en": "Cap 10",
+   "peso": "alto",
+   "solida": false,
+   "nota": "¿Irá Ismael a la fiesta de Anna? Llega a las 23:23."
+  },
+  {
+   "id": "C-3",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Anna",
+    "Ismael"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Cap 3",
+   "cierra_en": "Cap 11",
+   "peso": "alto",
+   "solida": false,
+   "nota": "¿Le dirá Anna lo que siente? Lo hace con un beso a las 02:51."
+  },
+  {
+   "id": "C-4",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Carla",
+    "Esteban"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Cap 12",
+   "cierra_en": "Cap 12",
+   "peso": "alto",
+   "solida": false,
+   "nota": "¿Qué significa el título '…205'? Son las últimas cifras de la placa del auto."
+  },
+  {
+   "id": "C-5",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Liliana",
+    "Ismael"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Cap 7",
+   "cierra_en": "Cap 8",
+   "peso": "alto",
+   "solida": false,
+   "nota": "¿Quién mira desde la escalera con ojos pequeños? Lili, su hermana."
+  },
+  {
+   "id": "C-6",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Carla",
+    "Esteban"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Cap 12",
+   "cierra_en": "Cap 12",
+   "peso": "alto",
+   "solida": false,
+   "nota": "¿A quién atropellan Carla y Esteban? A Ismael, vivo y borracho."
+  },
+  {
+   "id": "C-7",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Cap 12",
+   "cierra_en": "Cap 13",
+   "peso": "alto",
+   "solida": false,
+   "nota": "¿Adónde lo llevan? A Massaul, la ciudad de las fotos de vacaciones de Oscar."
+  },
+  {
+   "id": "C-8",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Héctor",
+    "Ismael"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Cap 7",
+   "cierra_en": "Cap 7",
+   "peso": "alto",
+   "solida": false,
+   "nota": "¿Duerme Héctor en el sofá? No: se levanta sin desperezarse."
+  },
+  {
+   "id": "C-9",
+   "pregunta": "cerrada",
+   "tipo": "personaje",
+   "personajes": [
+    "Ismael",
+    "Oscar",
+    "Anna"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Cap 2",
+   "cierra_en": "Cap 2",
+   "peso": "alto",
+   "solida": false,
+   "nota": "¿Es Ismael ciego ante el interés de Anna? No: 'Claro que sí…', simplemente no actúa."
+  }
+ ],
+ "por_personaje": {
+  "Alejandra": {
+   "nacidas": 2,
+   "cerradas": 0,
+   "vivas": 2,
+   "historia": 2,
+   "personaje": 0
+  },
+  "Alejandro": {
+   "nacidas": 3,
+   "cerradas": 0,
+   "vivas": 3,
+   "historia": 3,
+   "personaje": 0
+  },
+  "Alondra": {
+   "nacidas": 3,
+   "cerradas": 0,
+   "vivas": 3,
+   "historia": 3,
+   "personaje": 0
+  },
+  "Anna": {
+   "nacidas": 6,
+   "cerradas": 2,
+   "vivas": 4,
+   "historia": 2,
+   "personaje": 4
+  },
+  "Carla": {
+   "nacidas": 4,
+   "cerradas": 2,
+   "vivas": 2,
+   "historia": 2,
+   "personaje": 2
+  },
+  "Daniel": {
+   "nacidas": 3,
+   "cerradas": 0,
+   "vivas": 3,
+   "historia": 3,
+   "personaje": 0
+  },
+  "El": {
+   "nacidas": 4,
+   "cerradas": 0,
+   "vivas": 4,
+   "historia": 3,
+   "personaje": 1
+  },
+  "Esteban": {
+   "nacidas": 5,
+   "cerradas": 2,
+   "vivas": 3,
+   "historia": 3,
+   "personaje": 2
+  },
+  "Florinda": {
+   "nacidas": 2,
+   "cerradas": 0,
+   "vivas": 2,
+   "historia": 2,
+   "personaje": 0
+  },
+  "Héctor": {
+   "nacidas": 5,
+   "cerradas": 1,
+   "vivas": 4,
+   "historia": 3,
+   "personaje": 2
+  },
+  "Irene": {
+   "nacidas": 1,
+   "cerradas": 0,
+   "vivas": 1,
+   "historia": 1,
+   "personaje": 0
+  },
+  "Ismael": {
+   "nacidas": 31,
+   "cerradas": 9,
+   "vivas": 22,
+   "historia": 19,
+   "personaje": 12
+  },
+  "Leo": {
+   "nacidas": 1,
+   "cerradas": 1,
+   "vivas": 0,
+   "historia": 1,
+   "personaje": 0
+  },
+  "Liliana": {
+   "nacidas": 1,
+   "cerradas": 1,
+   "vivas": 0,
+   "historia": 1,
+   "personaje": 0
+  },
+  "Lizbeth": {
+   "nacidas": 3,
+   "cerradas": 0,
+   "vivas": 3,
+   "historia": 0,
+   "personaje": 3
+  },
+  "Margaret": {
+   "nacidas": 4,
+   "cerradas": 0,
+   "vivas": 4,
+   "historia": 1,
+   "personaje": 3
+  },
+  "Oscar": {
+   "nacidas": 9,
+   "cerradas": 3,
+   "vivas": 6,
+   "historia": 3,
+   "personaje": 6
+  },
+  "Sara": {
+   "nacidas": 2,
+   "cerradas": 0,
+   "vivas": 2,
+   "historia": 2,
+   "personaje": 0
+  }
+ },
+ "por_parte": {
+  "Parte 1": {
+   "nacidas": 37,
+   "cerradas": 9,
+   "vivas": 28,
+   "historia": 21,
+   "personaje": 16
+  }
+ },
+ "deteccion": {
+  "ambos": [
+   [
+    "Prólogo",
+    "Oscar, agente, arresta a Ismael: el verdadero líder no es Leo, alias Sol"
+   ],
+   [
+    "Prólogo",
+    "Héctor llega con bastón y abogado; el poder que «se estira debajo de las mesas»"
+   ],
+   [
+    "Prólogo",
+    "«A mi padre», cuando en realidad quería dirigirse a su amigo"
+   ],
+   [
+    "Prólogo",
+    "«Nada es lo que parece» como frase de cierre"
+   ],
+   [
+    "Cap 1",
+    "«¿Cuándo volveré a ver a El?»"
+   ],
+   [
+    "Cap 1",
+    "La culpa que contamina el recuerdo del pan de la madre"
+   ],
+   [
+    "Cap 2",
+    "La «tercera falta-presente» al pasar lista"
+   ],
+   [
+    "Cap 2",
+    "CR03, la misión del espía y el grito del plot twist"
+   ],
+   [
+    "Cap 2",
+    "La mejilla de Lizbeth: ¿tatuaje real o delineador?"
+   ],
+   [
+    "Cap 3",
+    "Lizbeth rebautiza a Oscar como «Omar»"
+   ],
+   [
+    "Cap 4",
+    "«Lo tendré sin que me dé cuenta», en boca de Ismael y de El"
+   ],
+   [
+    "Cap 4",
+    "El se va con Irene y Bastián; el cubo de Rubik se queda"
+   ],
+   [
+    "Cap 4",
+    "El sollozo ahogado en clase"
+   ],
+   [
+    "Cap 5",
+    "«Salúdame a tus papás»: el saludo que no llegará"
+   ],
+   [
+    "Cap 5",
+    "La cena de 2020: Alejandra, Marco y el «llegaras con nosotros»"
+   ],
+   [
+    "Cap 6",
+    "Dinero para cerveza con el refrigerador lleno de botellas"
+   ],
+   [
+    "Cap 6",
+    "Margaret, recién llegada al país"
+   ],
+   [
+    "Cap 6",
+    "El pellizco y el helado de mazapán que cae"
+   ],
+   [
+    "Cap 7",
+    "Margaret le dice «Alejandro»"
+   ],
+   [
+    "Cap 7",
+    "La foto de Héctor joven escondida dentro del cubo"
+   ],
+   [
+    "Cap 8",
+    "La bufanda azul y gris que tejió Lili"
+   ],
+   [
+    "Estrellas",
+    "El diario de Alondra y su cambio de voz"
+   ],
+   [
+    "Cap 9",
+    "Imagiland y Provinents en el cuarto de Oscar"
+   ],
+   [
+    "Cap 10",
+    "«Oscar, de la clase de alado», repetido como prueba"
+   ],
+   [
+    "Rojo, verde y amarillo",
+    "Los colores del semáforo; «el amarillo es ella»; los dulces con piedras"
+   ],
+   [
+    "Cap 11",
+    "«Irse.» / «Vámonos juntos»"
+   ],
+   [
+    "Cap 12",
+    "…205: el título, la placa y el susurro"
+   ],
+   [
+    "Costo de entrada",
+    "La familia de Daniel, Florinda y Alejandro rumbo a Massaul"
+   ],
+   [
+    "Cap 13",
+    "La mendiga de ojos verdes en el cruce"
+   ],
+   [
+    "Cap 13",
+    "Massaul reconocida por las fotos vacacionales de Oscar"
+   ]
+  ],
+  "solo_atento": [
+   [
+    "Prólogo",
+    "«JR» no vuelve a aparecer en toda la Parte"
+   ],
+   [
+    "Prólogo",
+    "Leo / Sol: signo y astro regente en una sola línea"
+   ],
+   [
+    "Prólogo",
+    "«Nada es lo que parece» se dijo entre 2017 y 2020, no en 2017"
+   ],
+   [
+    "Cap 1",
+    "El protagonista no tiene nombre hasta que la profesora lo pronuncia"
+   ],
+   [
+    "Cap 1",
+    "Cámaras fuera de servicio: la escuela no lo ve llegar"
+   ],
+   [
+    "Cap 1",
+    "«Fíjate, imbécil»: la calle y Margaret usan las mismas palabras"
+   ],
+   [
+    "Cap 1",
+    "«¡Ya quiero ver a mi hermanito!» justo antes de pensar en El"
+   ],
+   [
+    "Cap 2",
+    "El cíclope poeta y su ojo melancólico"
+   ],
+   [
+    "Cap 2",
+    "Oscar se piensa «personaje terciario»"
+   ],
+   [
+    "Cap 4",
+    "El nombre de El: «cuatro letras» que nunca se escriben"
+   ],
+   [
+    "Cap 4",
+    "«Castigado… por malo» y el niño que se congela en el balcón"
+   ],
+   [
+    "Cap 4",
+    "Héctor llama «bastardo» a El"
+   ],
+   [
+    "Cap 5",
+    "«Café descafeinado» y Alejandra que «intentaba cavar»"
+   ],
+   [
+    "Cap 5",
+    "La pregunta de Ismael a Alejandra se omite"
+   ],
+   [
+    "Cap 6",
+    "«Otra vez al buzón»"
+   ],
+   [
+    "Cap 7",
+    "El reloj de oro, lo único que reluce en la casa"
+   ],
+   [
+    "Cap 7",
+    "El padre «dormido» se levanta sin desperezarse"
+   ],
+   [
+    "Cap 8",
+    "Las voces en cursiva sin dueño: «ERES UN ESTORBO»"
+   ],
+   [
+    "Estrellas",
+    "La tía de Alondra que «trabajó turno extra»; el lector implícito del diario"
+   ],
+   [
+    "Cap 9",
+    "Examen «de mañana» en un viernes que acaba en «¿nos vemos el lunes?»"
+   ],
+   [
+    "Cap 10",
+    "23:23 y 23:24: la misma fiesta desde dos lados"
+   ],
+   [
+    "Cap 10",
+    "El vaso llevado «para ver si le hizo efecto»"
+   ],
+   [
+    "Cap 11",
+    "«Mi mamá me marcó»: nadie le había marcado"
+   ],
+   [
+    "Cap 11",
+    "Lizbeth cierra la puerta con Ismael afuera"
+   ],
+   [
+    "Cap 12",
+    "La placa recitada «sin intentar mirar» y la ventana con luz"
+   ],
+   [
+    "Costo de entrada",
+    "«Reunión, firmar, volver»; Berenice; el tráiler orillado"
+   ],
+   [
+    "Cap 13",
+    "«Hijo…», una sola palabra de Esteban"
+   ],
+   [
+    "Cap 13",
+    "«¡Nunca seré como tú!», dicho en sueños"
+   ],
+   [
+    "Cap 13",
+    "La demarcación Arturo Mondragon"
+   ]
+  ],
+  "solo_rapido": [
+   [
+    "Cap 2",
+    "La bolita de papel sobre Naya y el juego"
+   ],
+   [
+    "Cap 3",
+    "La fiesta es a las diez"
+   ],
+   [
+    "Cap 5",
+    "«De verdad quiere que se la pongas»"
+   ],
+   [
+    "Cap 6",
+    "Margaret, hoy consumida por las drogas"
+   ],
+   [
+    "Cap 8",
+    "Lili también tiene marcas, en las muñecas"
+   ],
+   [
+    "Cap 8",
+    "Bernadette ebria: «¡Ishmael, cariño!»"
+   ],
+   [
+    "Cap 11",
+    "Ismael solo en el patio a las tres de la mañana"
+   ],
+   [
+    "Cap 11",
+    "Oscar ve el beso: «¿qué carajo fue eso?»"
+   ],
+   [
+    "Cap 13",
+    "Esteban: «¿dejarlo tirado en la carretera?»"
+   ]
+  ]
+ },
+ "_autor": "Claude Opus 5.5 · 2026-11-20"
+}

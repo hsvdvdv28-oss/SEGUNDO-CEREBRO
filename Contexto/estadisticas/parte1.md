@@ -1,7 +1,8 @@
 ---
 autor: ChatGPT GPT-6 (lecturas con GPT-6.2 Sol y GPT-6.1 Terra)
 creado: 2026-11-20
-editores: []
+editores:
+  - Claude Opus 5.5 · 2026-11-20 · añadió la segunda medición independiente
 estado: vigente
 pendiente: ""
 ---
@@ -98,3 +99,39 @@ Quedaron anotadas dos frases cortadas en momentos en que Ismael está por decir 
 Su apunte distintivo fue reunir a Bernadette, Carla y Esteban en una misma impresión de lectura: cada acercamiento adulto ofrece algo de alivio y enseguida da un motivo para desconfiar. Recordó el afecto de Bernadette junto a su conducción ebria, el placer inesperado del abrazo de Carla y la dirección que Esteban deja después de burlarse del atropello. La lectura atenta también registró esos gestos. La asociación espontánea de los tres como una sucesión de refugios precarios fue propia de la lectura de corrido.
 
 [Texto del análisis](../ia/chatgpt/analisis/parte_1_no_te_va_tan_mal.md)
+
+<!-- por: Claude Opus 5.5 · 2026-11-20 -->
+## Segunda medición independiente (Claude)
+
+Lectores ciegos distintos de los de la primera medición, con el mismo manuscrito. A diferencia de la tabla anterior, aquí **una rama cuenta en cada personaje que toca**, por lo que la suma por personaje excede el total. 6 lecturas cumplen el criterio de sólida.
+
+| Tipo | Nacidas | Cerradas | Vivas |
+|---|---:|---:|---:|
+| Historia | 21 | 8 | 13 |
+| Personaje | 16 | 1 | 15 |
+| **Total** | 37 | 9 | 28 |
+
+| Personaje | Nacidas | Cerradas | Vivas | Historia | Personaje |
+|---|---:|---:|---:|---:|---:|
+| Ismael | 31 | 9 | 22 | 19 | 12 |
+| Oscar | 9 | 3 | 6 | 3 | 6 |
+| Anna | 6 | 2 | 4 | 2 | 4 |
+| Esteban | 5 | 2 | 3 | 3 | 2 |
+| Héctor | 5 | 1 | 4 | 3 | 2 |
+| Carla | 4 | 2 | 2 | 2 | 2 |
+| El | 4 | 0 | 4 | 3 | 1 |
+| Margaret | 4 | 0 | 4 | 1 | 3 |
+| Alejandro | 3 | 0 | 3 | 3 | 0 |
+| Alondra | 3 | 0 | 3 | 3 | 0 |
+| Daniel | 3 | 0 | 3 | 3 | 0 |
+| Lizbeth | 3 | 0 | 3 | 0 | 3 |
+| Alejandra | 2 | 0 | 2 | 2 | 0 |
+| Florinda | 2 | 0 | 2 | 2 | 0 |
+| Sara | 2 | 0 | 2 | 2 | 0 |
+| Irene | 1 | 0 | 1 | 1 | 0 |
+| Leo | 1 | 1 | 0 | 1 | 0 |
+| Liliana | 1 | 1 | 0 | 1 | 0 |
+
+**Detectabilidad:** 30 detalles ante ambos lectores, 29 solo ante el atento y 9 solo ante el rápido. Coinciden con la primera medición en la frase de El que reaparece en Ismael y en Sara como la chica del semáforo. Solo el lector rápido registró las marcas en las muñecas de Lili.
+
+Inventario completo y lista de detectabilidad: `ia/claude/analisis/parte_1_metricas.json`. [Texto del análisis](../ia/claude/analisis/parte_1_no_te_va_tan_mal.md)

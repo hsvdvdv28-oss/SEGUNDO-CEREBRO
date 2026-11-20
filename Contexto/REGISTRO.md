@@ -17,6 +17,8 @@ Formato de una línea por cambio:
 
 ---
 
+2026-11-20 | Claude Opus 5.5 (Claude Code) | ia/claude/analisis/parte_1_*, estadisticas/parte1.md, LEEME_IA.md, ia/claude/LEEME.md | Guardó el texto del [D] de la Parte 1 y sus datos de ramas y detectabilidad; añadió a estadisticas/parte1.md una segunda medición independiente junto a la de ChatGPT.
+
 <!-- por: ChatGPT GPT-6 · 2026-11-20 -->
 2026-11-20 | ChatGPT GPT-6 (Codex) | ia/chatgpt/analisis/parte_2_sahara.md, ia/chatgpt/LEEME.md, estadisticas/parte2.md | Incorporó la lectura [D] del manuscrito vigente, el contraste de dos lectores ciegos y el inventario de ramas de Sahara.
 
