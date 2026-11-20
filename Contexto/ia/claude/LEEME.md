@@ -3,6 +3,7 @@ autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
   - Claude Opus 5.5 · 2026-11-20 · añade índice de análisis e instrucción de memoria compartida
+  - Claude Opus 5.5 · 2026-11-20 · registra el [D] de la Parte 3
 estado: vigente
 pendiente: ""
 ---
@@ -19,6 +20,7 @@ Trabajo propio de Claude (cualquier modelo/sesión). Abierto a lectura de todas 
 
 ## Análisis guardados
 - `analisis/parte_1_no_te_va_tan_mal.md` · [D] Parte 1, «Lista de asistencia a una noche larga» (2026-11-20). Datos: `analisis/parte_1_metricas.json`.
+- `analisis/parte_3_iceberg.md` · [D] Parte 3, «Lo que sostiene la casa blanca» (2026-11-20). Datos: `analisis/parte_3_metricas.json`; resumen en `estadisticas/parte3.md`.
 
 ## Pendientes
 - (ninguno)

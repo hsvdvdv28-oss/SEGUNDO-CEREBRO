@@ -1,0 +1,1203 @@
+{
+ "unidad": "Parte 3",
+ "ramas": [
+  {
+   "id": "P1-A",
+   "pregunta": "P1",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Ismael",
+    "Sahara",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "31 Arriba",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true,
+   "pregunta_texto": "¿Por qué Marco recoge a Ismael?"
+  },
+  {
+   "id": "P1-B",
+   "pregunta": "P1",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Ismael",
+    "Sahara",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "31 Arriba",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Por qué Marco recoge a Ismael?"
+  },
+  {
+   "id": "P1-C",
+   "pregunta": "P1",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Ismael",
+    "Sahara",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "31 Arriba",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Por qué Marco recoge a Ismael?"
+  },
+  {
+   "id": "P2-A",
+   "pregunta": "P2",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Alejandra",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "33",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Qué significa ser un Montelara y por qué Marco fue exiliado?"
+  },
+  {
+   "id": "P2-B",
+   "pregunta": "P2",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Alejandra",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "33",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Qué significa ser un Montelara y por qué Marco fue exiliado?"
+  },
+  {
+   "id": "P2-C",
+   "pregunta": "P2",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Alejandra",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "33",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false,
+   "pregunta_texto": "¿Qué significa ser un Montelara y por qué Marco fue exiliado?"
+  },
+  {
+   "id": "P3-A",
+   "pregunta": "P3",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Lili",
+    "Sahara",
+    "Víctor Larios"
+   ],
+   "estado": "viva",
+   "nace_en": "37",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Con quién se reencontró Ismael en el callejón?"
+  },
+  {
+   "id": "P3-B",
+   "pregunta": "P3",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Lili",
+    "Sahara",
+    "Víctor Larios"
+   ],
+   "estado": "viva",
+   "nace_en": "37",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Con quién se reencontró Ismael en el callejón?"
+  },
+  {
+   "id": "P3-C",
+   "pregunta": "P3",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Lili",
+    "Sahara",
+    "Víctor Larios"
+   ],
+   "estado": "viva",
+   "nace_en": "37",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false,
+   "pregunta_texto": "¿Con quién se reencontró Ismael en el callejón?"
+  },
+  {
+   "id": "P4-A",
+   "pregunta": "P4",
+   "tipo": "personaje",
+   "personajes": [
+    "Marco"
+   ],
+   "estado": "viva",
+   "nace_en": "27 Rojo",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true,
+   "pregunta_texto": "Marco: el padre del pastel y el que mata a un niño"
+  },
+  {
+   "id": "P4-B",
+   "pregunta": "P4",
+   "tipo": "personaje",
+   "personajes": [
+    "Marco"
+   ],
+   "estado": "viva",
+   "nace_en": "27 Rojo",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "Marco: el padre del pastel y el que mata a un niño"
+  },
+  {
+   "id": "P4-C",
+   "pregunta": "P4",
+   "tipo": "personaje",
+   "personajes": [
+    "Marco"
+   ],
+   "estado": "viva",
+   "nace_en": "27 Rojo",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "Marco: el padre del pastel y el que mata a un niño"
+  },
+  {
+   "id": "P5-A",
+   "pregunta": "P5",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Leo",
+    "Mauricio"
+   ],
+   "estado": "viva",
+   "nace_en": "Cuarto creciente",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": false,
+   "pregunta_texto": "¿Quién hirió a Marco y por qué no vuelve?"
+  },
+  {
+   "id": "P5-B",
+   "pregunta": "P5",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Leo",
+    "Mauricio"
+   ],
+   "estado": "viva",
+   "nace_en": "Cuarto creciente",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Quién hirió a Marco y por qué no vuelve?"
+  },
+  {
+   "id": "P5-C",
+   "pregunta": "P5",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Leo",
+    "Mauricio"
+   ],
+   "estado": "viva",
+   "nace_en": "Cuarto creciente",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Quién hirió a Marco y por qué no vuelve?"
+  },
+  {
+   "id": "P5-D",
+   "pregunta": "P5",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Leo",
+    "Mauricio"
+   ],
+   "estado": "viva",
+   "nace_en": "Cuarto creciente",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false,
+   "pregunta_texto": "¿Quién hirió a Marco y por qué no vuelve?"
+  },
+  {
+   "id": "P6-A",
+   "pregunta": "P6",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Marco",
+    "Westties",
+    "Leo",
+    "Víctor Larios"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 17",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": false,
+   "pregunta_texto": "¿A quién terminará matando Ismael?"
+  },
+  {
+   "id": "P6-B",
+   "pregunta": "P6",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Marco",
+    "Westties",
+    "Leo",
+    "Víctor Larios"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 17",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿A quién terminará matando Ismael?"
+  },
+  {
+   "id": "P6-C",
+   "pregunta": "P6",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Marco",
+    "Westties",
+    "Leo",
+    "Víctor Larios"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 17",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false,
+   "pregunta_texto": "¿A quién terminará matando Ismael?"
+  },
+  {
+   "id": "P6-D",
+   "pregunta": "P6",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Marco",
+    "Westties",
+    "Leo",
+    "Víctor Larios"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 17",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false,
+   "pregunta_texto": "¿A quién terminará matando Ismael?"
+  },
+  {
+   "id": "P7-A",
+   "pregunta": "P7",
+   "tipo": "historia",
+   "personajes": [
+    "Mauricio",
+    "Marco",
+    "Ismael",
+    "Tostado"
+   ],
+   "estado": "viva",
+   "nace_en": "34 Etiquetas",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true,
+   "pregunta_texto": "¿Qué mueve el camión del cerdo?"
+  },
+  {
+   "id": "P7-B",
+   "pregunta": "P7",
+   "tipo": "historia",
+   "personajes": [
+    "Mauricio",
+    "Marco",
+    "Ismael",
+    "Tostado"
+   ],
+   "estado": "viva",
+   "nace_en": "34 Etiquetas",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Qué mueve el camión del cerdo?"
+  },
+  {
+   "id": "P7-C",
+   "pregunta": "P7",
+   "tipo": "historia",
+   "personajes": [
+    "Mauricio",
+    "Marco",
+    "Ismael",
+    "Tostado"
+   ],
+   "estado": "viva",
+   "nace_en": "34 Etiquetas",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false,
+   "pregunta_texto": "¿Qué mueve el camión del cerdo?"
+  },
+  {
+   "id": "P8-A",
+   "pregunta": "P8",
+   "tipo": "personaje",
+   "personajes": [
+    "Alejandra",
+    "Marianne",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "32 Alejandra",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": false,
+   "pregunta_texto": "Alejandra: lo que dice y lo que hace"
+  },
+  {
+   "id": "P8-B",
+   "pregunta": "P8",
+   "tipo": "personaje",
+   "personajes": [
+    "Alejandra",
+    "Marianne",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "32 Alejandra",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "Alejandra: lo que dice y lo que hace"
+  },
+  {
+   "id": "P8-C",
+   "pregunta": "P8",
+   "tipo": "personaje",
+   "personajes": [
+    "Alejandra",
+    "Marianne",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "32 Alejandra",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "Alejandra: lo que dice y lo que hace"
+  },
+  {
+   "id": "P9-A",
+   "pregunta": "P9",
+   "tipo": "personaje",
+   "personajes": [
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "31 Arriba",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true,
+   "pregunta_texto": "Ismael: lo que dice frente a lo que hace"
+  },
+  {
+   "id": "P9-B",
+   "pregunta": "P9",
+   "tipo": "personaje",
+   "personajes": [
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "31 Arriba",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "Ismael: lo que dice frente a lo que hace"
+  },
+  {
+   "id": "P9-C",
+   "pregunta": "P9",
+   "tipo": "personaje",
+   "personajes": [
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "31 Arriba",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "Ismael: lo que dice frente a lo que hace"
+  },
+  {
+   "id": "P10-A",
+   "pregunta": "P10",
+   "tipo": "historia",
+   "personajes": [
+    "Víctor Larios",
+    "Marco",
+    "Ismael",
+    "Leo"
+   ],
+   "estado": "viva",
+   "nace_en": "38",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Qué pasó con Víctor y qué sabrá Ismael del caso Larios?"
+  },
+  {
+   "id": "P10-B",
+   "pregunta": "P10",
+   "tipo": "historia",
+   "personajes": [
+    "Víctor Larios",
+    "Marco",
+    "Ismael",
+    "Leo"
+   ],
+   "estado": "viva",
+   "nace_en": "38",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false,
+   "pregunta_texto": "¿Qué pasó con Víctor y qué sabrá Ismael del caso Larios?"
+  },
+  {
+   "id": "P10-C",
+   "pregunta": "P10",
+   "tipo": "historia",
+   "personajes": [
+    "Víctor Larios",
+    "Marco",
+    "Ismael",
+    "Leo"
+   ],
+   "estado": "viva",
+   "nace_en": "38",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Qué pasó con Víctor y qué sabrá Ismael del caso Larios?"
+  },
+  {
+   "id": "P11-A",
+   "pregunta": "P11",
+   "tipo": "personaje",
+   "personajes": [
+    "Leo",
+    "Marco"
+   ],
+   "estado": "viva",
+   "nace_en": "27 Rojo",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "Leo: el que objeta y el que remata"
+  },
+  {
+   "id": "P11-B",
+   "pregunta": "P11",
+   "tipo": "personaje",
+   "personajes": [
+    "Leo",
+    "Marco"
+   ],
+   "estado": "viva",
+   "nace_en": "27 Rojo",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "Leo: el que objeta y el que remata"
+  },
+  {
+   "id": "P11-C",
+   "pregunta": "P11",
+   "tipo": "personaje",
+   "personajes": [
+    "Leo",
+    "Marco"
+   ],
+   "estado": "viva",
+   "nace_en": "27 Rojo",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false,
+   "pregunta_texto": "Leo: el que objeta y el que remata"
+  },
+  {
+   "id": "P12-A",
+   "pregunta": "P12",
+   "tipo": "historia",
+   "personajes": [
+    "Sahara",
+    "Julieta",
+    "Julian",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 29",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": false,
+   "pregunta_texto": "¿Qué fue de Sahara?"
+  },
+  {
+   "id": "P12-B",
+   "pregunta": "P12",
+   "tipo": "historia",
+   "personajes": [
+    "Sahara",
+    "Julieta",
+    "Julian",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 29",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Qué fue de Sahara?"
+  },
+  {
+   "id": "P12-C",
+   "pregunta": "P12",
+   "tipo": "historia",
+   "personajes": [
+    "Sahara",
+    "Julieta",
+    "Julian",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 29",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": true,
+   "pregunta_texto": "¿Qué fue de Sahara?"
+  },
+  {
+   "id": "P13-A",
+   "pregunta": "P13",
+   "tipo": "historia",
+   "personajes": [
+    "Sahara",
+    "Marco",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 26 Prioridad",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": false,
+   "pregunta_texto": "¿Qué valor tiene Sahara para Marco?"
+  },
+  {
+   "id": "P13-B",
+   "pregunta": "P13",
+   "tipo": "historia",
+   "personajes": [
+    "Sahara",
+    "Marco",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 26 Prioridad",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Qué valor tiene Sahara para Marco?"
+  },
+  {
+   "id": "P13-C",
+   "pregunta": "P13",
+   "tipo": "historia",
+   "personajes": [
+    "Sahara",
+    "Marco",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 26 Prioridad",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Qué valor tiene Sahara para Marco?"
+  },
+  {
+   "id": "P14-A",
+   "pregunta": "P14",
+   "tipo": "historia",
+   "personajes": [
+    "Fernanda",
+    "Ismael",
+    "Sahara"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 29",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Cómo murió Fernanda?"
+  },
+  {
+   "id": "P14-B",
+   "pregunta": "P14",
+   "tipo": "historia",
+   "personajes": [
+    "Fernanda",
+    "Ismael",
+    "Sahara"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 29",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Cómo murió Fernanda?"
+  },
+  {
+   "id": "P14-C",
+   "pregunta": "P14",
+   "tipo": "historia",
+   "personajes": [
+    "Fernanda",
+    "Ismael",
+    "Sahara"
+   ],
+   "estado": "viva",
+   "nace_en": "Cap 29",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false,
+   "pregunta_texto": "¿Cómo murió Fernanda?"
+  },
+  {
+   "id": "C-1",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Marco"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Cap 26",
+   "cierra_en": "Cap 31",
+   "peso": null,
+   "solida": false,
+   "nota": "Marco Montelara.",
+   "pregunta_texto": "¿Quién es «El Señor»?"
+  },
+  {
+   "id": "C-2",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Marco"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Cap 30",
+   "cierra_en": "Cap 31",
+   "peso": null,
+   "solida": false,
+   "nota": "Con Marco.",
+   "pregunta_texto": "¿Adónde irá Ismael tras la muerte de Fernanda?"
+  },
+  {
+   "id": "C-3",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Sahara",
+    "Julieta",
+    "Ismael"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Cap 29",
+   "cierra_en": "Cap 31",
+   "peso": null,
+   "solida": false,
+   "nota": "Ismael se lo entrega a Julieta.",
+   "pregunta_texto": "¿Qué pasó con el lienzo de Sahara?"
+  },
+  {
+   "id": "C-4",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Sahara",
+    "Julieta"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Fragmentos",
+   "cierra_en": "Cap 31",
+   "peso": null,
+   "solida": false,
+   "nota": "No existía, y Julieta lo sabía.",
+   "pregunta_texto": "¿Existía el comedor comunitario?"
+  },
+  {
+   "id": "C-5",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Alejandra",
+    "Marco"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Cap 5",
+   "cierra_en": "Cap 32",
+   "peso": null,
+   "solida": false,
+   "nota": "Hija de Marco.",
+   "pregunta_texto": "¿Quién es Alejandra (Parte 1, «Postre y café descafeinado»)?"
+  },
+  {
+   "id": "C-6",
+   "pregunta": "cerrada",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Alejandra"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Cap 5",
+   "cierra_en": "Cap 36",
+   "peso": null,
+   "solida": false,
+   "nota": "«¿Cómo se llamaba tu hermana?»",
+   "pregunta_texto": "¿Qué pregunta le hizo Ismael a Alejandra antes de salir?"
+  }
+ ],
+ "capitulos": [
+  "NADA",
+  "31 Arriba",
+  "32 Alejandra",
+  "33 Sí o no",
+  "34 Etiquetas",
+  "35 La Cromática",
+  "36 Diecisiete",
+  "37 Día ordinario",
+  "38 El caso de la familia Larios",
+  "Cuarto creciente",
+  "39 Flama"
+ ],
+ "por_personaje": {
+  "Alejandra": {
+   "nacidas": 14,
+   "cerradas": 2,
+   "vivas": 12,
+   "historia": 11,
+   "personaje": 3
+  },
+  "Fernanda": {
+   "nacidas": 3,
+   "cerradas": 0,
+   "vivas": 3,
+   "historia": 3,
+   "personaje": 0
+  },
+  "Ismael": {
+   "nacidas": 34,
+   "cerradas": 3,
+   "vivas": 31,
+   "historia": 28,
+   "personaje": 6
+  },
+  "Julian": {
+   "nacidas": 3,
+   "cerradas": 0,
+   "vivas": 3,
+   "historia": 3,
+   "personaje": 0
+  },
+  "Julieta": {
+   "nacidas": 5,
+   "cerradas": 2,
+   "vivas": 3,
+   "historia": 5,
+   "personaje": 0
+  },
+  "Leo": {
+   "nacidas": 14,
+   "cerradas": 0,
+   "vivas": 14,
+   "historia": 11,
+   "personaje": 3
+  },
+  "Lili": {
+   "nacidas": 3,
+   "cerradas": 0,
+   "vivas": 3,
+   "historia": 3,
+   "personaje": 0
+  },
+  "Marco": {
+   "nacidas": 32,
+   "cerradas": 3,
+   "vivas": 29,
+   "historia": 26,
+   "personaje": 6
+  },
+  "Marianne": {
+   "nacidas": 3,
+   "cerradas": 0,
+   "vivas": 3,
+   "historia": 0,
+   "personaje": 3
+  },
+  "Mauricio": {
+   "nacidas": 7,
+   "cerradas": 0,
+   "vivas": 7,
+   "historia": 7,
+   "personaje": 0
+  },
+  "Sahara": {
+   "nacidas": 17,
+   "cerradas": 2,
+   "vivas": 15,
+   "historia": 17,
+   "personaje": 0
+  },
+  "Tostado": {
+   "nacidas": 3,
+   "cerradas": 0,
+   "vivas": 3,
+   "historia": 3,
+   "personaje": 0
+  },
+  "Víctor Larios": {
+   "nacidas": 10,
+   "cerradas": 0,
+   "vivas": 10,
+   "historia": 10,
+   "personaje": 0
+  },
+  "Westties": {
+   "nacidas": 4,
+   "cerradas": 0,
+   "vivas": 4,
+   "historia": 4,
+   "personaje": 0
+  }
+ },
+ "por_parte": {
+  "Parte 3": {
+   "nacidas": 50,
+   "cerradas": 6,
+   "vivas": 44,
+   "historia": 38,
+   "personaje": 12
+  }
+ },
+ "solidas": [
+  "P1-A",
+  "P4-A",
+  "P7-A",
+  "P9-A",
+  "P12-C"
+ ],
+ "deteccion": {
+  "ambos": [
+   [
+    "NADA",
+    "Ismael inmóvil bajo el puente, del amanecer al alumbrado"
+   ],
+   [
+    "31 Arriba",
+    "Julieta admite que el comedor comunitario nunca existió; «un tal Julian»"
+   ],
+   [
+    "32–33",
+    "El «papi… papá» de Alejandra y la pastilla de la «ocasión especial»"
+   ],
+   [
+    "33 Sí o no",
+    "La cámara de la sala con su luz roja: Marco lo vio llegar"
+   ],
+   [
+    "33 Sí o no",
+    "El tiro fallado y el gorro rojo: «Ahora eres un Montelara»"
+   ],
+   [
+    "34 Etiquetas",
+    "El camión con el cerdo estampado y sus cajas"
+   ],
+   [
+    "34 Etiquetas",
+    "«López» rayoneado en la etiqueta del cuaderno de Alejandra"
+   ],
+   [
+    "35 La Cromática",
+    "El sol partido en blanco y negro; cada uno cae en un color"
+   ],
+   [
+    "35 La Cromática",
+    "«En realidad no somos novios», dicho ante Marianne"
+   ],
+   [
+    "36 Diecisiete",
+    "La Glock 17 y la promesa de usarla «si llega ese día»"
+   ],
+   [
+    "36 Diecisiete",
+    "El pastel de mazapán"
+   ],
+   [
+    "38 Larios",
+    "Marco le quita el arma a Leo y mata al niño tras el «¡Es un niño!»"
+   ],
+   [
+    "Cuarto creciente",
+    "Marco llega herido de bala y rechaza el hospital"
+   ],
+   [
+    "39 Flama",
+    "El colgante de flama, guardado sin ponérselo"
+   ],
+   [
+    "39 Flama",
+    "El celular de Marco, «fuera de servicio»"
+   ]
+  ],
+  "solo_atento": [
+   [
+    "NADA",
+    "Sin número ni fecha: el título abre «Nada es lo que parece»"
+   ],
+   [
+    "31 Arriba",
+    "«Iba de paso cuando te vi» frente a la camioneta de la Parte 2"
+   ],
+   [
+    "31 Arriba",
+    "El cambio de unidad: Leo y Patrulla se van y Tostado ya espera"
+   ],
+   [
+    "31 Arriba",
+    "La ropa «meticulosamente seleccionada» y el corte de pelo"
+   ],
+   [
+    "31 Arriba",
+    "La prueba del «motel Acosta», respondida sin preguntar"
+   ],
+   [
+    "31 Arriba",
+    "El lienzo de Sahara cambia de manos sin transición"
+   ],
+   [
+    "31 Arriba",
+    "«Un zumbido con eco» en la casa del «amigo»"
+   ],
+   [
+    "32 Alejandra",
+    "Pendientes de media luna con piedra roja"
+   ],
+   [
+    "32 Alejandra",
+    "«No me interesa nada de ti» y el conteo de las marcas de labial"
+   ],
+   [
+    "33 Sí o no",
+    "El toque de queda de la una, roto a la una y cuarto"
+   ],
+   [
+    "33 Sí o no",
+    "El smartwatch: «Once cuarenta y cinco»"
+   ],
+   [
+    "33 Sí o no",
+    "La respiración errática, la licorera y el acúfeno"
+   ],
+   [
+    "33 Sí o no",
+    "Fumar «es de idiotas», y bebe en pleno campo"
+   ],
+   [
+    "33 Sí o no",
+    "«Exiliado»: «nos llamamos como el estado»"
+   ],
+   [
+    "34 Etiquetas",
+    "La Sexta, el cruce de venta de la Parte 2"
+   ],
+   [
+    "34 Etiquetas",
+    "La caja de jamón y el calor en las orejas"
+   ],
+   [
+    "34 Etiquetas",
+    "«Pagaron la mitad»; «Cuidado con El Aljibe»"
+   ],
+   [
+    "36 Diecisiete",
+    "El salto de tres años, sin marca"
+   ],
+   [
+    "36 Diecisiete",
+    "«Diecisiete»: Michelle, la pistola, el Prólogo"
+   ],
+   [
+    "36 Diecisiete",
+    "El mazapán, mencionado una sola vez y a Sahara"
+   ],
+   [
+    "36 Diecisiete",
+    "«No quiero tener un arma propia»; la pistola junto a la caja de Sahara"
+   ],
+   [
+    "36 Diecisiete",
+    "Chloe, nombrada y sin explicar"
+   ],
+   [
+    "37 Día ordinario",
+    "Marianne y Ale en la reja de la escuela de Sara"
+   ],
+   [
+    "37 Día ordinario",
+    "La niña de ojos iluminados y los seguros que bajan solos"
+   ],
+   [
+    "37 Día ordinario",
+    "«NO CREERÁS CON QUIEN ME REENC…»"
+   ],
+   [
+    "38 Larios",
+    "La mesa de cuatro platos, gemela de la del pastel"
+   ],
+   [
+    "38 Larios",
+    "El foco que pasa de Marco a Leo sin corte"
+   ],
+   [
+    "38 Larios",
+    "Víctor sin bala: «Tu padre debió odiarte en vida»"
+   ],
+   [
+    "Cuarto creciente",
+    "La luna parte la sala: Ismael en la luz, Marco en la sombra"
+   ],
+   [
+    "Cuarto creciente",
+    "«Creo… que siempre lo he sabido»"
+   ],
+   [
+    "Cuarto creciente",
+    "Sangre en el sofá, «Katerine se molesta», «Es hombre muerto»"
+   ],
+   [
+    "39 Flama",
+    "Ausentes en toda la Parte: Óscar, Lili y la bufanda"
+   ],
+   [
+    "39 Flama",
+    "El plazo «para el desayuno» se vence en un puesto de comida"
+   ]
+  ],
+  "solo_rapido": [
+   [
+    "NADA",
+    "Don Lázaro y Julieta, nombrados y dejados atrás"
+   ],
+   [
+    "NADA",
+    "El «cortocircuito» como imagen central"
+   ],
+   [
+    "31 Arriba",
+    "La oferta: acompañar a su hija a unos quince años"
+   ],
+   [
+    "31 Arriba",
+    "El trato se cierra con un apretón de manos"
+   ],
+   [
+    "31 Arriba",
+    "Julieta: estará «mejor con ustedes»"
+   ],
+   [
+    "32 Alejandra",
+    "La casa en las colinas del suroeste, cerca del alcalde"
+   ],
+   [
+    "32 Alejandra",
+    "Alejandra se cambia de ropa en el jardín, delante de él"
+   ],
+   [
+    "32 Alejandra",
+    "El chaperón como trato ya acordado"
+   ],
+   [
+    "32 Alejandra",
+    "Alcohol en casa de Marianne; Ismael con refresco"
+   ],
+   [
+    "32 Alejandra",
+    "«Gran aguante»"
+   ],
+   [
+    "34 Etiquetas",
+    "La «escuela» ofrecida como un hecho"
+   ],
+   [
+    "37 Día ordinario",
+    "Marianne lo besa en el pasillo; Víctor se congela y se va"
+   ],
+   [
+    "37 Día ordinario",
+    "La golpiza en el callejón"
+   ],
+   [
+    "38 Larios",
+    "«Golpeó a mi hijo… se metió con uno de mis activos»"
+   ],
+   [
+    "Cuarto creciente",
+    "«¿La cuidarás? —Siempre»"
+   ]
+  ]
+ },
+ "_autor": "Claude Opus 5.5 · 2026-11-20"
+}

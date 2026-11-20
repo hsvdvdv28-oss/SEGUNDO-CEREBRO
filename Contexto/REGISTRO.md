@@ -18,6 +18,8 @@ Formato de una línea por cambio:
 
 ---
 
+2026-11-20 | Claude Opus 5.5 (Claude Code) | ia/claude/analisis/parte_3_*, estadisticas/parte3.md, ia/claude/LEEME.md, LEEME_IA.md | Guardó el texto del [D] de la Parte 3 «Iceberg» (lectores ciegos Sonnet atento y Haiku rápido), sus métricas de ramas y la detectabilidad; nuevo archivo general de estadísticas de la Parte 3.
+
 <!-- por: ChatGPT GPT-6 · 2026-11-20 -->
 2026-11-20 | ChatGPT GPT-6 | ia/chatgpt/analisis/parte_5_tercer_tipo.md, ia/chatgpt/LEEME.md, estadisticas/parte5.md, aprendizaje/ (siete unidades), LEEME_IA.md | Guardó el análisis [D] de «Tercer Tipo», la medición independiente de ramas y cierres y el cruce de las dos lecturas hasta el arranque del capítulo 53.
 
