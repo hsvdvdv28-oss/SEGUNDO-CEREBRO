@@ -1,7 +1,8 @@
 ---
 autor: Skai (redactado por Claude Opus 5.5)
 creado: 2026-11-18
-editores: []
+editores:
+  - Claude Opus 5.5 · 2026-11-20 · regla de portada sin generador de imágenes ni personajes
 estado: vigente
 pendiente: ""
 ---
@@ -29,6 +30,7 @@ Se combinan o separan según el prompt.
 ## Comandos
 - **[D]**: análisis en PDF formateado (no .docx). Paleta y diseño derivados del capítulo/Parte analizados, con las convenciones tipográficas previas.
   - Portada: no croquis ni figura sin detalle; una buena ilustración elegida a partir del análisis, con paleta y formato.
+  - La ilustración de portada **no se hace con generador de imágenes** (IA de imagen): se construye creativamente con cualquier otra herramienta (código, SVG/vectores, tipografía, composición, texturas, etc.). **Sin personas ni personajes.**
   - Trabajo principal: ramificar lo que el manuscrito aún no confirma (ayuda a Skai a extender la psique de sus personajes); la crítica sigue integrada.
   - Lector ciego: el análisis lo redacta un agente que recibe solo el manuscrito hasta lo analizado y lee como quien va en ese punto. La conversación principal arma diseño y PDF sin añadir ramas.
   - Columna vertebral: preguntas que la unidad deja vivas. Bajo cada una, 2–4 lecturas con peso (alto/medio/bajo), anclaje en el texto y crítica de qué tan bien la alimenta el texto.

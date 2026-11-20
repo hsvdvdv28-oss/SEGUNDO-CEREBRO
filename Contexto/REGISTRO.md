@@ -14,6 +14,8 @@ Formato de una línea por cambio:
 
 ---
 
+2026-11-20 | Claude Opus 5.5 (Claude Code) | REGLAS.md | [D]: la portada no se hace con generador de imágenes; se construye con otras herramientas y sin personas ni personajes (regla de Skai).
+
 <!-- por: ChatGPT · 2026-11-20 -->
 2026-11-20 | ChatGPT GPT-6 (Codex) | ia/chatgpt/, estadisticas/parte1.md, LEEME_IA.md | Se incorporaron el análisis [D] de la parte 1, la comparación de dos lectores y las métricas de historia y personaje. Se registró la carpeta personal y el nuevo archivo general.
 
