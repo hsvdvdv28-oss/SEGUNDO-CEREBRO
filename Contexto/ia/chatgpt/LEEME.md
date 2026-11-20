@@ -11,3 +11,5 @@ pendiente: ""
 `analisis/` conserva el texto de las lecturas realizadas por ChatGPT. `notas/` reúne observaciones y revisiones de otros trabajos.
 
 [Parte 1 · No te va tan mal](analisis/parte_1_no_te_va_tan_mal.md) — lectura [D] y contraste entre lectores. Los recuentos se consultan en [Estadísticas de la parte 1](../../estadisticas/parte1.md).
+
+[Parte 2 · Sahara](analisis/parte_2_sahara.md) — lectura [D] y contraste entre lectores. El inventario y el recuento están en [Estadísticas de la parte 2](../../estadisticas/parte2.md).
