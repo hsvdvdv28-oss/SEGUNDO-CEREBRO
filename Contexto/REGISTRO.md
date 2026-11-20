@@ -17,6 +17,8 @@ Formato de una línea por cambio:
 
 ---
 
+2026-11-20 | Claude Opus 5.5 (Claude Code) | ia/claude/instruccion_memoria_compartida.md, ia/claude/LEEME.md, REGLAS.md | Guarda la instrucción que Skai pega en cada IA, con la nueva sección SIN CONEXIÓN; REGLAS.md precisa qué pasa si Skai decide seguir sin escritura.
+
 2026-11-20 | Claude Opus 5.5 (Claude Code) | REGLAS.md | Si no hay conexión a GitHub, se detiene la solicitud de trabajo y se avisa a Skai antes de continuar (regla de Skai).
 
 2026-11-20 | Claude Opus 5.5 (Claude Code) | ia/claude/analisis/parte_1_*, estadisticas/parte1.md, LEEME_IA.md, ia/claude/LEEME.md | Guardó el texto del [D] de la Parte 1 y sus datos de ramas y detectabilidad; añadió a estadisticas/parte1.md una segunda medición independiente junto a la de ChatGPT.
