@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - Claude Opus 5.5 · 2026-11-20 · registró el detalle completo de REGLAS.md
   - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Diente de león y sus métricas
   - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Iceberg y sus métricas
   - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Tercer Tipo
@@ -19,6 +20,8 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+
+2026-11-20 | Claude Opus 5.5 (Claude Code) | REGLAS.md | Se iguala el nivel de detalle con las instrucciones originales de Skai: portada de [D] (tipo de ilustración, paleta y formato decididos desde el análisis; sin croquis), peso según cuánto sostiene la página, criterios completos de lectura sólida, biblia/aprendizaje/desahogo, final de [DP] y regla general «incluida ella misma». Sin cambios de fondo.
 
 2026-11-20 | Claude Opus 5.5 (Claude Code) | ia/claude/analisis/parte_4_*, estadisticas/parte4.md (segunda medición), ia/claude/LEEME.md, LEEME_IA.md | Guardó el texto del [D] de la Parte 4 «Diente de león» (lectores ciegos Sonnet atento y Haiku rápido; citas cotejadas con el manuscrito), sus métricas de ramas y la detectabilidad; añadió a estadisticas/parte4.md una segunda medición independiente junto a la de ChatGPT.
 
