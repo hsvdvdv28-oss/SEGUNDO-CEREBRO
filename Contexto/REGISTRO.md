@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT GPT-6 · 2026-11-20 · registró la actualización de la portada [D] de la parte 1
   - ChatGPT · 2026-11-20 · registró la primera lectura [D] de la parte 1
   - ChatGPT GPT-6 · 2026-11-20 · registró el cotejo de la geografía y el capítulo 52
 estado: vigente
@@ -14,6 +15,9 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+
+<!-- por: ChatGPT · 2026-11-20 -->
+2026-11-20 | ChatGPT GPT-6 (Codex) | NTVTM_Parte_1_Analisis_D.pdf (entregable externo) | Se actualizó la portada del análisis [D] de la parte 1 para aplicar la nueva regla de ilustración de Skai.
 
 <!-- por: ChatGPT GPT-6 · 2026-11-20 -->
 2026-11-20 | ChatGPT GPT-6 (Codex) | biblia/mundo.md, biblia/historia.md | Cotejó topónimos y referencias espaciales con el manuscrito de Drive, cerró el pendiente de Omahed en el 48 y actualizó la llegada al encuentro con Rogelio en el 52.
