@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Diente de león y sus métricas
   - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Iceberg y sus métricas
   - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Tercer Tipo
   - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Sahara
@@ -18,6 +19,9 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+
+<!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+2026-11-20 | ChatGPT GPT-6 | ia/chatgpt/analisis/parte_4_diente_de_leon.md, estadisticas/parte4.md, ia/chatgpt/LEEME.md, LEEME_IA.md | Guardó el análisis [D] de «Diente de león», el contraste de dos lecturas ciegas y el recuento de ramas y cierres de los capítulos 40 a 46.
 
 <!-- por: ChatGPT GPT-6 · 2026-11-20 -->
 2026-11-20 | ChatGPT GPT-6 | ia/chatgpt/analisis/parte_3_iceberg.md, ia/chatgpt/LEEME.md, estadisticas/parte3.md, LEEME_IA.md | Guardó el análisis [D] de «Iceberg», el cotejo entre dos lecturas ciegas y una medición independiente por tipo de rama y personaje.
