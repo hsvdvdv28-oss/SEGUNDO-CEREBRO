@@ -1,9 +1,10 @@
 ---
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-26
-editores: []
+editores:
+  - ChatGPT GPT-6 · 2026-11-20 · cotejó referencias geográficas con el manuscrito
 estado: vigente
-pendiente: ""
+pendiente: "Conciliar el lado de la brecha de Nueva Luria y la descripción de los avisos de Brevena."
 ---
 
 # NTVTM · Mundo
@@ -25,7 +26,7 @@ Biblia del proyecto: mapa, organizaciones y lugares. Se actualiza solo con la ve
     - colonia Palmera, con la casa de Alejandro, «a nombre de Ezequiel Jimenez» (44);
     - la nevería (51).
   - **Cendra**: el centro y el palacio de la alcaldía (43); la KoalaCash, al sureste del sector (20).
-  - **Leandro Salcedo**: calle Quito y Tarot Marigold (18, 51, 52); colonia Solidaridad (51); territorio de Teressa, «jefa de la plaza del noreste» (52).
+  - **Leandro Salcedo**: alcaldía del noreste (18); calle Quito y Tarot Marigold (18, 51, 52); colonia Solidaridad (51); territorio de Teressa, «jefa de la plaza del noreste» (52). <!-- por: ChatGPT GPT-6 · 2026-11-20 -->
   - **Lerena**: La Avellana (28); el campo de tiro, en su contorno sureste (46).
   - **Garma**: casas de seguridad (43).
   - **Ignacio Valdivia**:
@@ -64,7 +65,7 @@ Biblia del proyecto: mapa, organizaciones y lugares. Se actualiza solo con la ve
   - **Zona industrial.** Ahí opera Leo: sus hombres son «los del almacén del Norte» (52). Ismael la llama «la zona industrial en desalojó» y Oscar dice que tiene «casi cien naves» («Nada es lo que parece»).
 - **Montelara.** Estado vecino; empieza en el arco de la nueva salida (33).
   - «Mi humilde padre prefiere decir que nos llamamos como el estado» (Marco, 33).
-  - A tres o cuatro minutos de salir de la ciudad, un letrero en lo alto anuncia «Montelara» (52).
+  - En el 52, el letrero de Montelara aparece al salir de Massaul, unos tres o cuatro minutos después de pasar por la rotonda. El aviso de Brevena viene después. <!-- por: ChatGPT GPT-6 · 2026-11-20 -->
   - La carretera se estrecha entre maleza seca y caminos de terrenos; es «igual de solitaria» que cuando Ismael iba con Marco, «hace dos meses» (52).
   - La vieja carretera quedó «clausurada décadas atrás». Los árboles cierran sus copas en «un túnel natural por el que ya nadie tenía permitido pasar» (52).
   - En su bosque, junto a un brazo de la laguna de Sairán, Marco lleva a Ismael de caza. Se entra a la derecha, por un camino de tierra, poco después del aviso de Brevena (33).
@@ -79,13 +80,14 @@ Biblia del proyecto: mapa, organizaciones y lugares. Se actualiza solo con la ve
 - **Dankiro** (estado de San Zenaro): Fernanda cree que Ismael viene de ahí (14). San Zenaro da nombre a la facción a la que Leo culpa por Marco («HADO», 46).
 - **Kalics.** Ciudad de Alondra, de noches estrelladas («Estrellas», 48).
   - Decisión de Skai (16 nov 2026): está en el estado de los De la Villa, que domina Teressa. El nombre de ese estado está por decidir.
-  - El 48 dice «como era Ohamed» al hablar de las ciudades. Es un desliz: debía ser Omahed, la ciudad de Liliana.
+  - En el 37, en Massaul, estiman que Kalics queda a cuatro o cinco horas. En el 48, Liliana habla de Omahed y Alondra recuerda las noches estrelladas de Kalics. <!-- por: ChatGPT GPT-6 · 2026-11-20 -->
 - **Omahed ('Oma').** Ciudad donde vivía Liliana y donde viven Enel, Irene y Bastián (40, «Sensorial azul»). Decisión de Skai: «Oma» es la abreviatura de Omahed.
-- **Ohamed.** Decisión de Skai (16 nov 2026):
-  - Es una ciudad muy pequeña, casi un pueblo, a unos treinta minutos de Omahed.
-  - Hace décadas, un problema meteorológico obligó a mudar a su gente a Omahed, que prosperó; muy pocos regresaron.
-  - Su cielo está casi siempre cubierto de nubes.
-  - Es la ciudad natal de Sahara.
+- **Ohamed.** Ciudad de Nárdava, según el parte fiscal de «HADO». <!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+  - Decisiones de Skai (16 nov 2026):
+    - Es una ciudad muy pequeña, casi un pueblo, a unos treinta minutos de Omahed.
+    - Hace décadas, un problema meteorológico obligó a mudar a su gente a Omahed, que prosperó; muy pocos regresaron.
+    - Su cielo está casi siempre cubierto de nubes.
+    - Es la ciudad natal de Sahara.
 - **Nárdava.** Aparece en «HADO». Decisión de Skai (16 nov 2026): es el estado del norte, y Omahed y Ohamed son dos de sus ciudades. Lo domina la facción de San Zenaro.
 - **Jelindur.** Ciudad de la familia de Alejandro («Costo de entrada»).
 - **Climas** (decisión de Skai): Váldria, la ciudad fría; Massaul, la calurosa; Kalics, la de las noches estrelladas; Ohamed, la nublada.
@@ -215,7 +217,7 @@ Es conocimiento del proyecto, no del lector, y se revelará mucho después. Todo
     - Kalics y su estado;
     - Omahed y Ohamed;
     - la historia del noreste y el trato con Teressa.
-  - Pendiente en el manuscrito: el 48 dice «Ohamed» donde debía decir Omahed.
+  - El 48 ya usa «Omahed» en la conversación de Liliana y Alondra, según el cotejo del 20 nov 2026. <!-- por: ChatGPT GPT-6 · 2026-11-20 -->
   - Por decidir:
     - el nombre del estado de Kalics;
     - los eventos que llevan a Marco a matar al padre de Teressa.

@@ -1,7 +1,8 @@
 ---
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-26
-editores: []
+editores:
+  - ChatGPT GPT-6 · 2026-11-20 · actualizó la hora estimada de llegada al encuentro con Rogelio
 estado: vigente
 pendiente: ""
 ---
@@ -102,7 +103,7 @@ Skai lo explicó el 16 nov 2026. No hay fechas exactas: el ancla es la edad de A
     - Se llevan a Ismael encapuchado y matan a los hombres del puerto.
     - A los demás los mandan de regreso con la Oruga: «Sabías las reglas».
   - *Rogelio.*
-    - Tras cerca de media hora de trayecto, «alrededor de las dieciséis horas y media», Ismael queda frente a él.
+    - Tras cerca de media hora de trayecto, Ismael estima que llegan alrededor de las 17:00, con un redondeo amplio. <!-- por: ChatGPT GPT-6 · 2026-11-20 -->
     - «Soy tu abuelo». Le pide «poner orden» en la ciudad y, ante su silencio, amenaza con pedírselo a Alejandra.
     - Ismael: «Lo haré». Rogelio: «Y saludame a Alecita».
   - *La rotonda.*

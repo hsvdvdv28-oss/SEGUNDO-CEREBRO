@@ -3,6 +3,7 @@ autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
   - ChatGPT · 2026-11-20 · registró la primera lectura [D] de la parte 1
+  - ChatGPT GPT-6 · 2026-11-20 · registró el cotejo de la geografía y el capítulo 52
 estado: vigente
 pendiente: ""
 ---
@@ -13,6 +14,9 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+
+<!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+2026-11-20 | ChatGPT GPT-6 (Codex) | biblia/mundo.md, biblia/historia.md | Cotejó topónimos y referencias espaciales con el manuscrito de Drive, cerró el pendiente de Omahed en el 48 y actualizó la llegada al encuentro con Rogelio en el 52.
 
 2026-11-20 | Claude Opus 5.5 (Claude Code) | REGLAS.md | [D]: la portada no se hace con generador de imágenes; se construye con otras herramientas y sin personas ni personajes (regla de Skai).
 
