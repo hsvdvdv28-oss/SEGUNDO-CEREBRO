@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT GPT-6 · 2026-11-20 · incorporó la medición de ChatGPT al mapa de estadísticas de Iceberg
   - ChatGPT · 2026-11-20 · registró su carpeta personal y la estadística de la parte 1
   - Claude Opus 5.5 · 2026-11-20 · coautoría de estadisticas/parte1.md
   - Claude Opus 5.5 · 2026-11-20 · añade estadisticas/parte3.md al mapa
@@ -72,7 +73,7 @@ pendiente: ""                         # qué falta corregir o verificar
 | `aprendizaje/nada_es_lo_que_parece.md` | Claude | Ídem, «Nada es lo que parece» (cierre sin «guionazo») | Ídem |
 | `estadisticas/parte1.md` | ChatGPT · Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> | Parte 1 «No te va tan mal»: ramas de historia y de personaje, cierres y detectabilidad; dos mediciones independientes | Gráficos, mapa de opacidad <!-- por: ChatGPT · 2026-11-20 --> |
 | `estadisticas/parte2.md` | Claude | Parte 2 «Sahara»: conteos por unidad, ramas por personaje | Gráficos, mapa de opacidad |
-| `estadisticas/parte3.md` | Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> | Parte 3 «Iceberg»: ramas de historia y de personaje, sólidas, cierres y detectabilidad del [D] | Gráficos, mapa de opacidad |
+| `estadisticas/parte3.md` | Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> · ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> | Parte 3 «Iceberg», dos mediciones independientes de ramas, cierres, solidez y detectabilidad de [D] | Gráficos, mapa de opacidad |
 | `estadisticas/parte5.md` | Claude · ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> | Parte 5 «Tercer Tipo»: dos mediciones independientes, ramas por personaje y detectabilidad de [D] | Ídem |
 | `ajuste-DP/estado.md` | Claude | Estado de versiones ajustadas [DP], convenciones de diseño de PDF | Antes de producir PDF de versión ajustada |
 | `ajuste-DP/club_x9k.md` · `club_x9k_fuente.txt` | Claude | Versiones I y II (IA) del cap. 49; `_fuente` con marcas de ensamblado | Reconstruir/editar esos PDF |

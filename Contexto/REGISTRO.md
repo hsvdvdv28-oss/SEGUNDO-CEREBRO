@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Iceberg y sus métricas
   - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Tercer Tipo
   - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Sahara
   - ChatGPT GPT-6 · 2026-11-20 · registró la actualización de la portada [D] de la parte 1
@@ -17,6 +18,9 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+
+<!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+2026-11-20 | ChatGPT GPT-6 | ia/chatgpt/analisis/parte_3_iceberg.md, ia/chatgpt/LEEME.md, estadisticas/parte3.md, LEEME_IA.md | Guardó el análisis [D] de «Iceberg», el cotejo entre dos lecturas ciegas y una medición independiente por tipo de rama y personaje.
 
 2026-11-20 | Claude Opus 5.5 (Claude Code) | ia/claude/analisis/parte_3_*, estadisticas/parte3.md, ia/claude/LEEME.md, LEEME_IA.md | Guardó el texto del [D] de la Parte 3 «Iceberg» (lectores ciegos Sonnet atento y Haiku rápido), sus métricas de ramas y la detectabilidad; nuevo archivo general de estadísticas de la Parte 3.
 

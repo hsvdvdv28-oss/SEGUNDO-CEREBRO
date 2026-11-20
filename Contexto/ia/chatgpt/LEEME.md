@@ -14,4 +14,6 @@ pendiente: ""
 
 [Parte 2 · Sahara](analisis/parte_2_sahara.md) — lectura [D] y contraste entre lectores. El inventario y el recuento están en [Estadísticas de la parte 2](../../estadisticas/parte2.md).
 
+[Parte 3 · Iceberg](analisis/parte_3_iceberg.md) — diez preguntas y cotejo de las dos lecturas. Véase la [medición de ramas y cierres](../../estadisticas/parte3.md).
+
 [Parte 5 · Tercer Tipo](analisis/parte_5_tercer_tipo.md) — diez preguntas abiertas y contraste de dos lecturas. Véase también [el recuento de ramas y cierres](../../estadisticas/parte5.md).
