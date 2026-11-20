@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT GPT-6 · 2026-11-20 · registró la preferencia personal sobre las etiquetas de gradación
   - ChatGPT GPT-6.2 Astra · 2026-11-20 · registró la nueva ilustración de Sahara
   - Claude Opus 5.5 · 2026-11-20 · registró el detalle completo de REGLAS.md
   - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Diente de león y sus métricas
@@ -21,6 +22,9 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+
+<!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+2026-11-20 | ChatGPT GPT-6 | ia/chatgpt/LEEME.md | Se guardó por petición de Skai la clave visual para expresar la gradación dentro del análisis sin repetir las etiquetas en la prosa.
 
 <!-- por: ChatGPT GPT-6.2 Astra · 2026-11-20 -->
 2026-11-20 | ChatGPT GPT-6.2 Astra | NTVTM_Parte_2_Analisis_D.pdf (entregable externo) | Se actualizó la portada con una ilustración vectorial de la canastilla de «Hazel» y el semáforo conforme a REGLAS.md.
