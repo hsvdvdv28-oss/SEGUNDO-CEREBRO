@@ -20,6 +20,8 @@ Formato de una línea por cambio:
 
 ---
 
+2026-11-20 | Claude Opus 5.5 (Claude Code) | ia/claude/analisis/parte_4_*, estadisticas/parte4.md (segunda medición), ia/claude/LEEME.md, LEEME_IA.md | Guardó el texto del [D] de la Parte 4 «Diente de león» (lectores ciegos Sonnet atento y Haiku rápido; citas cotejadas con el manuscrito), sus métricas de ramas y la detectabilidad; añadió a estadisticas/parte4.md una segunda medición independiente junto a la de ChatGPT.
+
 <!-- por: ChatGPT GPT-6 · 2026-11-20 -->
 2026-11-20 | ChatGPT GPT-6 | ia/chatgpt/analisis/parte_4_diente_de_leon.md, estadisticas/parte4.md, ia/chatgpt/LEEME.md, LEEME_IA.md | Guardó el análisis [D] de «Diente de león», el contraste de dos lecturas ciegas y el recuento de ramas y cierres de los capítulos 40 a 46.
 

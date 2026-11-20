@@ -1,7 +1,8 @@
 ---
 autor: ChatGPT GPT-6
 creado: 2026-11-20
-editores: []
+editores:
+  - Claude Opus 5.5 · 2026-11-20 · añade una segunda medición independiente
 estado: vigente
 pendiente: ""
 ---
@@ -86,3 +87,75 @@ Los conteos corresponden a indicios comparados en estas dos lecturas. Un mismo s
 | Solo el de corrido | 3 | El calor, el carro y el ramo, A quién dejan libre, El agujero y el accidente |
 
 El texto de las lecturas y sus anclajes está en [el análisis personal de ChatGPT](../ia/chatgpt/analisis/parte_4_diente_de_leon.md).
+
+<!-- por: Claude Opus 5.5 · 2026-11-20 -->
+## Segunda medición independiente (Claude)
+
+Unidades: 40 1ᵉʳᵃ Visita, Sensorial azul, 41 2ᵈᵃ Visita, 42 Volvemos y recomenzamos, 43 Alto, 44 3ᵉʳᵃ Visita, OTRORA, 45 Peregrinos, HADO, 46 Duelistas. Fuente: `ia/claude/analisis/parte_4_metricas.json` (lector ciego atento con Claude Sonnet 5.5; lector rápido con Claude Haiku 5.5).
+
+Método (el mismo de las Partes 1 y 3): cada lectura abierta es una rama; las preguntas que venían abiertas y se cierran en la Parte cuentan como ramas cerradas. En la tabla por personaje, una rama cuenta para cada personaje que involucra, así que las filas no suman el total.
+
+### Parte y tipo
+
+| Tipo | Nacidas | Cerradas | Vivas |
+|---|---:|---:|---:|
+| Historia | 36 | 5 | 31 |
+| Personaje | 12 | 0 | 12 |
+| **Total** | 48 | 5 | 43 |
+
+Lecturas sólidas: P1-A, P7-A, P8-A, P8-B, P14-A (5 de 43 abiertas).
+
+### Por personaje
+
+| Personaje | Nacidas | Cerradas | Vivas | Historia | Personaje |
+|---|---:|---:|---:|---:|---:|
+| Ismael | 43 | 5 | 38 | 31 | 12 |
+| Marco | 33 | 3 | 30 | 27 | 6 |
+| Alejandra | 26 | 1 | 25 | 14 | 12 |
+| Alejandro | 20 | 2 | 18 | 14 | 6 |
+| Leo | 19 | 1 | 18 | 13 | 6 |
+| Lili | 8 | 2 | 6 | 8 | 0 |
+| Saúl | 7 | 0 | 7 | 7 | 0 |
+| Oruga | 6 | 0 | 6 | 3 | 3 |
+| Tostado | 5 | 0 | 5 | 2 | 3 |
+| Enel | 4 | 1 | 3 | 4 | 0 |
+| Alondra | 4 | 0 | 4 | 4 | 0 |
+| Óscar | 3 | 0 | 3 | 3 | 0 |
+| Florinda | 3 | 0 | 3 | 3 | 0 |
+| Mauricio | 3 | 0 | 3 | 3 | 0 |
+| Patrulla | 3 | 0 | 3 | 3 | 0 |
+| Margaret | 1 | 1 | 0 | 1 | 0 |
+| Irene | 1 | 1 | 0 | 1 | 0 |
+
+### Preguntas
+
+| Pregunta | Tipo | Lecturas | Peso máx. | Sólida |
+|---|---|---:|---|---|
+| P1 · Ismael: el duelo que no llega y la silla que ocupa | personaje | 3 | alto | P1-A |
+| P2 · Lili: ¿refugio o flanco? | historia | 3 | medio | — |
+| P3 · La promesa de los dieciocho: ¿Marco cumplió, mintió o no pudo? | historia | 3 | medio | — |
+| P4 · Saúl: ¿títere, jefe o desvío? | historia | 3 | medio | — |
+| P5 · El nombre de Óscar en el parte | historia | 3 | medio | — |
+| P6 · Leo: el que informa con cuidado y el que dice «son todas» | personaje | 3 | medio | — |
+| P7 · Alejandra: la que sabe desde los ocho y la que acusa | personaje | 3 | alto | P7-A |
+| P8 · Alejandro: de dónde viene y qué cargó antes de llegar | historia | 3 | alto | P8-A, P8-B |
+| P9 · Alejandro: el que confiesa y el que bromea | personaje | 3 | medio | — |
+| P10 · Tostado: ¿de Leo, de Marco o desaparecido? | historia | 2 | medio | — |
+| P11 · Mauricio: ¿proveedor, tapadera o carnicero? | historia | 3 | medio | — |
+| P12 · ¿Quiénes son los dos cuerpos bajo el refrigerador? | historia | 3 | alto | — |
+| P13 · ¿Quién mató a Marco? | historia | 4 | medio | — |
+| P14 · Alondra: quién es, de qué huye y qué trae | historia | 4 | alto | P14-A |
+
+### Cerradas en la Parte
+
+| Pregunta | Nace | Cierra | Cómo |
+|---|---|---|---|
+| ¿Dónde está Lili y quién la tiene? | Parte 1 | 40 | Adoptada por Prado-Tamato; paradero de Margaret sigue abierto |
+| ¿Qué fue de Enel y se reencontrarán los hermanos? | Parte 1 | Sensorial azul | Reencuentro con reproche y abrazo en la sala |
+| ¿Dónde está Marco tras su desaparición? | Parte 3 (cap. 39) | 46 | Urna con fecha 25 agosto 2020; causa sin aclarar |
+| ¿Es real el apellido Montelara? | Parte 3 | 46 | Placa dice López Santacruz; origen del nombre sin explicar |
+| ¿Qué era el zumbido con eco de la casa del patio? | Parte 3 | OTRORA | Cámara bajo el refrigerador; contenido de entonces sin confirmar |
+
+### Detectabilidad
+
+Notaron ambos: 22 · solo el atento: 26 · solo el rápido: 15. Lista completa en el JSON (`deteccion`).

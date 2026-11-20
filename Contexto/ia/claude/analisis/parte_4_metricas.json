@@ -1,0 +1,1233 @@
+{
+ "unidad": "Parte 4",
+ "capitulos": [
+  "40 1ᵉʳᵃ Visita",
+  "Sensorial azul",
+  "41 2ᵈᵃ Visita",
+  "42 Volvemos y recomenzamos",
+  "43 Alto",
+  "44 3ᵉʳᵃ Visita",
+  "OTRORA",
+  "45 Peregrinos",
+  "HADO",
+  "46 Duelistas"
+ ],
+ "ramas": [
+  {
+   "id": "P1-A",
+   "pregunta": "P1",
+   "pregunta_texto": "Ismael: el duelo que no llega y la silla que ocupa",
+   "tipo": "personaje",
+   "personajes": [
+    "Ismael",
+    "Marco",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true
+  },
+  {
+   "id": "P1-B",
+   "pregunta": "P1",
+   "pregunta_texto": "Ismael: el duelo que no llega y la silla que ocupa",
+   "tipo": "personaje",
+   "personajes": [
+    "Ismael",
+    "Marco",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P1-C",
+   "pregunta": "P1",
+   "pregunta_texto": "Ismael: el duelo que no llega y la silla que ocupa",
+   "tipo": "personaje",
+   "personajes": [
+    "Ismael",
+    "Marco",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P2-A",
+   "pregunta": "P2",
+   "pregunta_texto": "Lili: ¿refugio o flanco?",
+   "tipo": "historia",
+   "personajes": [
+    "Lili",
+    "Ismael",
+    "Alejandro",
+    "Enel"
+   ],
+   "estado": "viva",
+   "nace_en": "40",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P2-B",
+   "pregunta": "P2",
+   "pregunta_texto": "Lili: ¿refugio o flanco?",
+   "tipo": "historia",
+   "personajes": [
+    "Lili",
+    "Ismael",
+    "Alejandro",
+    "Enel"
+   ],
+   "estado": "viva",
+   "nace_en": "40",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P2-C",
+   "pregunta": "P2",
+   "pregunta_texto": "Lili: ¿refugio o flanco?",
+   "tipo": "historia",
+   "personajes": [
+    "Lili",
+    "Ismael",
+    "Alejandro",
+    "Enel"
+   ],
+   "estado": "viva",
+   "nace_en": "40",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P3-A",
+   "pregunta": "P3",
+   "pregunta_texto": "La promesa de los dieciocho: ¿Marco cumplió, mintió o no pudo?",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Ismael",
+    "Lili"
+   ],
+   "estado": "viva",
+   "nace_en": "45",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P3-B",
+   "pregunta": "P3",
+   "pregunta_texto": "La promesa de los dieciocho: ¿Marco cumplió, mintió o no pudo?",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Ismael",
+    "Lili"
+   ],
+   "estado": "viva",
+   "nace_en": "45",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P3-C",
+   "pregunta": "P3",
+   "pregunta_texto": "La promesa de los dieciocho: ¿Marco cumplió, mintió o no pudo?",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Ismael",
+    "Lili"
+   ],
+   "estado": "viva",
+   "nace_en": "45",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P4-A",
+   "pregunta": "P4",
+   "pregunta_texto": "Saúl: ¿títere, jefe o desvío?",
+   "tipo": "historia",
+   "personajes": [
+    "Saúl",
+    "Marco",
+    "Leo",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P4-B",
+   "pregunta": "P4",
+   "pregunta_texto": "Saúl: ¿títere, jefe o desvío?",
+   "tipo": "historia",
+   "personajes": [
+    "Saúl",
+    "Marco",
+    "Leo",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P4-C",
+   "pregunta": "P4",
+   "pregunta_texto": "Saúl: ¿títere, jefe o desvío?",
+   "tipo": "historia",
+   "personajes": [
+    "Saúl",
+    "Marco",
+    "Leo",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P5-A",
+   "pregunta": "P5",
+   "pregunta_texto": "El nombre de Óscar en el parte",
+   "tipo": "historia",
+   "personajes": [
+    "Óscar",
+    "Ismael",
+    "Marco",
+    "Alejandro"
+   ],
+   "estado": "viva",
+   "nace_en": "HADO",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P5-B",
+   "pregunta": "P5",
+   "pregunta_texto": "El nombre de Óscar en el parte",
+   "tipo": "historia",
+   "personajes": [
+    "Óscar",
+    "Ismael",
+    "Marco",
+    "Alejandro"
+   ],
+   "estado": "viva",
+   "nace_en": "HADO",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P5-C",
+   "pregunta": "P5",
+   "pregunta_texto": "El nombre de Óscar en el parte",
+   "tipo": "historia",
+   "personajes": [
+    "Óscar",
+    "Ismael",
+    "Marco",
+    "Alejandro"
+   ],
+   "estado": "viva",
+   "nace_en": "HADO",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P6-A",
+   "pregunta": "P6",
+   "pregunta_texto": "Leo: el que informa con cuidado y el que dice «son todas»",
+   "tipo": "personaje",
+   "personajes": [
+    "Leo",
+    "Ismael",
+    "Alejandra",
+    "Tostado",
+    "Alejandro"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P6-B",
+   "pregunta": "P6",
+   "pregunta_texto": "Leo: el que informa con cuidado y el que dice «son todas»",
+   "tipo": "personaje",
+   "personajes": [
+    "Leo",
+    "Ismael",
+    "Alejandra",
+    "Tostado",
+    "Alejandro"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P6-C",
+   "pregunta": "P6",
+   "pregunta_texto": "Leo: el que informa con cuidado y el que dice «son todas»",
+   "tipo": "personaje",
+   "personajes": [
+    "Leo",
+    "Ismael",
+    "Alejandra",
+    "Tostado",
+    "Alejandro"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P7-A",
+   "pregunta": "P7",
+   "pregunta_texto": "Alejandra: la que sabe desde los ocho y la que acusa",
+   "tipo": "personaje",
+   "personajes": [
+    "Alejandra",
+    "Ismael",
+    "Marco",
+    "Leo"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true
+  },
+  {
+   "id": "P7-B",
+   "pregunta": "P7",
+   "pregunta_texto": "Alejandra: la que sabe desde los ocho y la que acusa",
+   "tipo": "personaje",
+   "personajes": [
+    "Alejandra",
+    "Ismael",
+    "Marco",
+    "Leo"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P7-C",
+   "pregunta": "P7",
+   "pregunta_texto": "Alejandra: la que sabe desde los ocho y la que acusa",
+   "tipo": "personaje",
+   "personajes": [
+    "Alejandra",
+    "Ismael",
+    "Marco",
+    "Leo"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P8-A",
+   "pregunta": "P8",
+   "pregunta_texto": "Alejandro: de dónde viene y qué cargó antes de llegar",
+   "tipo": "historia",
+   "personajes": [
+    "Alejandro",
+    "Marco",
+    "Florinda",
+    "Oruga"
+   ],
+   "estado": "viva",
+   "nace_en": "44",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true
+  },
+  {
+   "id": "P8-B",
+   "pregunta": "P8",
+   "pregunta_texto": "Alejandro: de dónde viene y qué cargó antes de llegar",
+   "tipo": "historia",
+   "personajes": [
+    "Alejandro",
+    "Marco",
+    "Florinda",
+    "Oruga"
+   ],
+   "estado": "viva",
+   "nace_en": "44",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true
+  },
+  {
+   "id": "P8-C",
+   "pregunta": "P8",
+   "pregunta_texto": "Alejandro: de dónde viene y qué cargó antes de llegar",
+   "tipo": "historia",
+   "personajes": [
+    "Alejandro",
+    "Marco",
+    "Florinda",
+    "Oruga"
+   ],
+   "estado": "viva",
+   "nace_en": "44",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P9-A",
+   "pregunta": "P9",
+   "pregunta_texto": "Alejandro: el que confiesa y el que bromea",
+   "tipo": "personaje",
+   "personajes": [
+    "Alejandro",
+    "Ismael",
+    "Alejandra",
+    "Oruga"
+   ],
+   "estado": "viva",
+   "nace_en": "44",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P9-B",
+   "pregunta": "P9",
+   "pregunta_texto": "Alejandro: el que confiesa y el que bromea",
+   "tipo": "personaje",
+   "personajes": [
+    "Alejandro",
+    "Ismael",
+    "Alejandra",
+    "Oruga"
+   ],
+   "estado": "viva",
+   "nace_en": "44",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P9-C",
+   "pregunta": "P9",
+   "pregunta_texto": "Alejandro: el que confiesa y el que bromea",
+   "tipo": "personaje",
+   "personajes": [
+    "Alejandro",
+    "Ismael",
+    "Alejandra",
+    "Oruga"
+   ],
+   "estado": "viva",
+   "nace_en": "44",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P10-A",
+   "pregunta": "P10",
+   "pregunta_texto": "Tostado: ¿de Leo, de Marco o desaparecido?",
+   "tipo": "historia",
+   "personajes": [
+    "Tostado",
+    "Leo",
+    "Marco",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P10-B",
+   "pregunta": "P10",
+   "pregunta_texto": "Tostado: ¿de Leo, de Marco o desaparecido?",
+   "tipo": "historia",
+   "personajes": [
+    "Tostado",
+    "Leo",
+    "Marco",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "41",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P11-A",
+   "pregunta": "P11",
+   "pregunta_texto": "Mauricio: ¿proveedor, tapadera o carnicero?",
+   "tipo": "historia",
+   "personajes": [
+    "Mauricio",
+    "Marco",
+    "Alejandra",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "42",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P11-B",
+   "pregunta": "P11",
+   "pregunta_texto": "Mauricio: ¿proveedor, tapadera o carnicero?",
+   "tipo": "historia",
+   "personajes": [
+    "Mauricio",
+    "Marco",
+    "Alejandra",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "42",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P11-C",
+   "pregunta": "P11",
+   "pregunta_texto": "Mauricio: ¿proveedor, tapadera o carnicero?",
+   "tipo": "historia",
+   "personajes": [
+    "Mauricio",
+    "Marco",
+    "Alejandra",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "42",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P12-A",
+   "pregunta": "P12",
+   "pregunta_texto": "¿Quiénes son los dos cuerpos bajo el refrigerador?",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Patrulla",
+    "Leo",
+    "Alejandro",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "OTRORA",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": false
+  },
+  {
+   "id": "P12-B",
+   "pregunta": "P12",
+   "pregunta_texto": "¿Quiénes son los dos cuerpos bajo el refrigerador?",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Patrulla",
+    "Leo",
+    "Alejandro",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "OTRORA",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P12-C",
+   "pregunta": "P12",
+   "pregunta_texto": "¿Quiénes son los dos cuerpos bajo el refrigerador?",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Patrulla",
+    "Leo",
+    "Alejandro",
+    "Ismael"
+   ],
+   "estado": "viva",
+   "nace_en": "OTRORA",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P13-A",
+   "pregunta": "P13",
+   "pregunta_texto": "¿Quién mató a Marco?",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Leo",
+    "Saúl",
+    "Ismael",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "40",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P13-B",
+   "pregunta": "P13",
+   "pregunta_texto": "¿Quién mató a Marco?",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Leo",
+    "Saúl",
+    "Ismael",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "40",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P13-C",
+   "pregunta": "P13",
+   "pregunta_texto": "¿Quién mató a Marco?",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Leo",
+    "Saúl",
+    "Ismael",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "40",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P13-D",
+   "pregunta": "P13",
+   "pregunta_texto": "¿Quién mató a Marco?",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Leo",
+    "Saúl",
+    "Ismael",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "40",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "P14-A",
+   "pregunta": "P14",
+   "pregunta_texto": "Alondra: quién es, de qué huye y qué trae",
+   "tipo": "historia",
+   "personajes": [
+    "Alondra",
+    "Ismael",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "46",
+   "cierra_en": null,
+   "peso": "alto",
+   "solida": true
+  },
+  {
+   "id": "P14-B",
+   "pregunta": "P14",
+   "pregunta_texto": "Alondra: quién es, de qué huye y qué trae",
+   "tipo": "historia",
+   "personajes": [
+    "Alondra",
+    "Ismael",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "46",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P14-C",
+   "pregunta": "P14",
+   "pregunta_texto": "Alondra: quién es, de qué huye y qué trae",
+   "tipo": "historia",
+   "personajes": [
+    "Alondra",
+    "Ismael",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "46",
+   "cierra_en": null,
+   "peso": "medio",
+   "solida": false
+  },
+  {
+   "id": "P14-D",
+   "pregunta": "P14",
+   "pregunta_texto": "Alondra: quién es, de qué huye y qué trae",
+   "tipo": "historia",
+   "personajes": [
+    "Alondra",
+    "Ismael",
+    "Alejandra"
+   ],
+   "estado": "viva",
+   "nace_en": "46",
+   "cierra_en": null,
+   "peso": "bajo",
+   "solida": false
+  },
+  {
+   "id": "C-1",
+   "pregunta": "cerrada",
+   "pregunta_texto": "¿Dónde está Lili y quién la tiene?",
+   "tipo": "historia",
+   "personajes": [
+    "Lili",
+    "Ismael",
+    "Margaret",
+    "Irene"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Parte 1",
+   "cierra_en": "40",
+   "peso": null,
+   "solida": false,
+   "nota": "Adoptada por Prado-Tamato; paradero de Margaret sigue abierto"
+  },
+  {
+   "id": "C-2",
+   "pregunta": "cerrada",
+   "pregunta_texto": "¿Qué fue de Enel y se reencontrarán los hermanos?",
+   "tipo": "historia",
+   "personajes": [
+    "Enel",
+    "Ismael",
+    "Lili"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Parte 1",
+   "cierra_en": "Sensorial azul",
+   "peso": null,
+   "solida": false,
+   "nota": "Reencuentro con reproche y abrazo en la sala"
+  },
+  {
+   "id": "C-3",
+   "pregunta": "cerrada",
+   "pregunta_texto": "¿Dónde está Marco tras su desaparición?",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Alejandra",
+    "Ismael",
+    "Leo"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Parte 3 (cap. 39)",
+   "cierra_en": "46",
+   "peso": null,
+   "solida": false,
+   "nota": "Urna con fecha 25 agosto 2020; causa sin aclarar"
+  },
+  {
+   "id": "C-4",
+   "pregunta": "cerrada",
+   "pregunta_texto": "¿Es real el apellido Montelara?",
+   "tipo": "historia",
+   "personajes": [
+    "Marco",
+    "Ismael",
+    "Alejandro"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Parte 3",
+   "cierra_en": "46",
+   "peso": null,
+   "solida": false,
+   "nota": "Placa dice López Santacruz; origen del nombre sin explicar"
+  },
+  {
+   "id": "C-5",
+   "pregunta": "cerrada",
+   "pregunta_texto": "¿Qué era el zumbido con eco de la casa del patio?",
+   "tipo": "historia",
+   "personajes": [
+    "Ismael",
+    "Marco",
+    "Alejandro"
+   ],
+   "estado": "cerrada",
+   "nace_en": "Parte 3",
+   "cierra_en": "OTRORA",
+   "peso": null,
+   "solida": false,
+   "nota": "Cámara bajo el refrigerador; contenido de entonces sin confirmar"
+  }
+ ],
+ "solidas": [
+  "P1-A",
+  "P7-A",
+  "P8-A",
+  "P8-B",
+  "P14-A"
+ ],
+ "por_personaje": {
+  "Ismael": {
+   "nacidas": 43,
+   "cerradas": 5,
+   "vivas": 38,
+   "historia": 31,
+   "personaje": 12
+  },
+  "Marco": {
+   "nacidas": 33,
+   "cerradas": 3,
+   "vivas": 30,
+   "historia": 27,
+   "personaje": 6
+  },
+  "Alejandra": {
+   "nacidas": 26,
+   "cerradas": 1,
+   "vivas": 25,
+   "historia": 14,
+   "personaje": 12
+  },
+  "Alejandro": {
+   "nacidas": 20,
+   "cerradas": 2,
+   "vivas": 18,
+   "historia": 14,
+   "personaje": 6
+  },
+  "Leo": {
+   "nacidas": 19,
+   "cerradas": 1,
+   "vivas": 18,
+   "historia": 13,
+   "personaje": 6
+  },
+  "Lili": {
+   "nacidas": 8,
+   "cerradas": 2,
+   "vivas": 6,
+   "historia": 8,
+   "personaje": 0
+  },
+  "Saúl": {
+   "nacidas": 7,
+   "cerradas": 0,
+   "vivas": 7,
+   "historia": 7,
+   "personaje": 0
+  },
+  "Oruga": {
+   "nacidas": 6,
+   "cerradas": 0,
+   "vivas": 6,
+   "historia": 3,
+   "personaje": 3
+  },
+  "Tostado": {
+   "nacidas": 5,
+   "cerradas": 0,
+   "vivas": 5,
+   "historia": 2,
+   "personaje": 3
+  },
+  "Enel": {
+   "nacidas": 4,
+   "cerradas": 1,
+   "vivas": 3,
+   "historia": 4,
+   "personaje": 0
+  },
+  "Alondra": {
+   "nacidas": 4,
+   "cerradas": 0,
+   "vivas": 4,
+   "historia": 4,
+   "personaje": 0
+  },
+  "Óscar": {
+   "nacidas": 3,
+   "cerradas": 0,
+   "vivas": 3,
+   "historia": 3,
+   "personaje": 0
+  },
+  "Florinda": {
+   "nacidas": 3,
+   "cerradas": 0,
+   "vivas": 3,
+   "historia": 3,
+   "personaje": 0
+  },
+  "Mauricio": {
+   "nacidas": 3,
+   "cerradas": 0,
+   "vivas": 3,
+   "historia": 3,
+   "personaje": 0
+  },
+  "Patrulla": {
+   "nacidas": 3,
+   "cerradas": 0,
+   "vivas": 3,
+   "historia": 3,
+   "personaje": 0
+  },
+  "Margaret": {
+   "nacidas": 1,
+   "cerradas": 1,
+   "vivas": 0,
+   "historia": 1,
+   "personaje": 0
+  },
+  "Irene": {
+   "nacidas": 1,
+   "cerradas": 1,
+   "vivas": 0,
+   "historia": 1,
+   "personaje": 0
+  }
+ },
+ "por_parte": {
+  "Parte 4": {
+   "nacidas": 48,
+   "cerradas": 5,
+   "vivas": 43,
+   "historia": 36,
+   "personaje": 12
+  }
+ },
+ "deteccion": {
+  "ambos": [
+   [
+    "40",
+    "Lili lo tiene guardado como «Hermanito»"
+   ],
+   [
+    "40",
+    "Margaret perdió la custodia; Irene avisó al DIF"
+   ],
+   [
+    "40",
+    "Enel llega como «el regalo» de cumpleaños atrasado"
+   ],
+   [
+    "Sensorial azul",
+    "«¡Me asomaba! ¡Todos los malditos días!» frente a «Éramos niños»"
+   ],
+   [
+    "41",
+    "El noticiero de los Larios y el vómito en el baño"
+   ],
+   [
+    "41",
+    "«Como si fueran exactamente la misma persona»: Alejandra se siente a salvo"
+   ],
+   [
+    "41",
+    "Leo: «insubordinación, con el alcalde»"
+   ],
+   [
+    "41",
+    "La carpeta azul de casas de seguridad en el despacho"
+   ],
+   [
+    "43",
+    "Leo: «Son todas»; el alcalde como «títere»"
+   ],
+   [
+    "43",
+    "Saúl por altavoz: «mocoso», «el dueño del circo»"
+   ],
+   [
+    "43",
+    "«Asesino»: la bofetada rompe la montura"
+   ],
+   [
+    "OTRORA",
+    "«Solo soy huérfano… Los maté» y la broma de Batman"
+   ],
+   [
+    "OTRORA",
+    "Leo no reconoce a Alejandro: «¿Quién chingados eres?»"
+   ],
+   [
+    "45",
+    "Alejandro en el hospital: «Mamá», Florinda entubada, el pitido"
+   ],
+   [
+    "45",
+    "Ismael no necesitaba los lentes"
+   ],
+   [
+    "45",
+    "La promesa de Marco: a los dieciocho, buscar a la hermana"
+   ],
+   [
+    "45",
+    "«Marco murió», escrito a sus hermanos por chat"
+   ],
+   [
+    "HADO",
+    "«Oscar Iván Gómez Prieto» en la lista de agentes"
+   ],
+   [
+    "46",
+    "La placa: «Marco López Santacruz»"
+   ],
+   [
+    "46",
+    "El revólver 686 Plus: «A base de esfuerzo, mami»"
+   ],
+   [
+    "46",
+    "Leo le prometió a Alejandra «traerme al asesino de mi padre»"
+   ],
+   [
+    "46",
+    "Llega Alondra; Ismael susurra «¿Westt?»"
+   ]
+  ],
+  "solo_atento": [
+   [
+    "40",
+    "«Ayer, 14:31» retoma la frase cortada del capítulo 37"
+   ],
+   [
+    "Sensorial azul",
+    "Herecio ocupa en Grupo Vernal la vacante del padre de Marianne"
+   ],
+   [
+    "Sensorial azul",
+    "Ismael miente sobre la paliza: «un tipo obsesionado con una amiga»"
+   ],
+   [
+    "41",
+    "Marco no contesta desde ayer; Patrulla tampoco se reporta"
+   ],
+   [
+    "41",
+    "Tostado dice «solecito» mirando al sol; Leo tensa la mandíbula"
+   ],
+   [
+    "41",
+    "Frasco de pastillas sin etiqueta y llave fobik en el despacho"
+   ],
+   [
+    "42",
+    "Flores blancas y amarillas atadas con rafia; el vivero de Lili"
+   ],
+   [
+    "42",
+    "Westties escribe en alerta desde el 25"
+   ],
+   [
+    "42",
+    "Mauricio: «el osicon me lo soltó en una borrachera»"
+   ],
+   [
+    "42",
+    "Enel nombra «¿Sara?» y Ismael niega con la cabeza"
+   ],
+   [
+    "43",
+    "El octágono despintado: el «Alto» del título hecho señal"
+   ],
+   [
+    "44",
+    "La casa de Valcera a nombre de Ezequiel Jimenez; el calendario tachado"
+   ],
+   [
+    "44",
+    "El Challenger verde guardado para el «próximo cumpleaños»"
+   ],
+   [
+    "OTRORA",
+    "El «zumbido con eco» de la Parte 3 era la cámara bajo el refrigerador"
+   ],
+   [
+    "OTRORA",
+    "«Si es el patrón», con el sombrero en la mano"
+   ],
+   [
+    "45",
+    "Margaret llamaba «Alejandro» a Ismael; ahora hay otro Alejandro"
+   ],
+   [
+    "45",
+    "El helado de mazapán vuelve de la infancia"
+   ],
+   [
+    "HADO",
+    "La fisura circular de luz que avanza un palmo"
+   ],
+   [
+    "HADO",
+    "El parte de la Fiscalía, con copia al alcalde Saúl Villanes Palomino"
+   ],
+   [
+    "HADO",
+    "«Abuja», nombre nuevo sin presentar"
+   ],
+   [
+    "HADO",
+    "Tostado al buzón: la prueba de Alejandro"
+   ],
+   [
+    "HADO",
+    "Oruga: «Fue un accidente»"
+   ],
+   [
+    "46",
+    "Ismael cita a Fernanda: «la cuenta llega»"
+   ],
+   [
+    "46",
+    "21:33: «Última vez en línea: hace siete horas»"
+   ],
+   [
+    "46",
+    "Alondra se cubre la mejilla derecha: la «mosca» del diario"
+   ],
+   [
+    "Toda la Parte",
+    "Ausentes: Héctor, Anna, el cubo de Rubik; Margaret sin paradero"
+   ]
+  ],
+  "solo_rapido": [
+   [
+    "40",
+    "El sofá manchado, reemplazado; Katerine frotando"
+   ],
+   [
+    "40",
+    "Alejandra ignora la mano de Lili y sube sin girarse"
+   ],
+   [
+    "Sensorial azul",
+    "Hilda, madre de la ex de Enel, y sus casas enormes"
+   ],
+   [
+    "41",
+    "La asamblea obligatoria por un «lamentable incidente»"
+   ],
+   [
+    "42",
+    "La primera dirección, en el extremo opuesto de la ciudad"
+   ],
+   [
+    "42",
+    "Alejandra sube al carro: «Ire»; el aire acondicionado no sirve"
+   ],
+   [
+    "42",
+    "«Son mis hermanos», dicho sin pensarlo"
+   ],
+   [
+    "43",
+    "Alejandra despierta desde las cuatro, frente a un yogurt intacto"
+   ],
+   [
+    "44",
+    "El armazón roto, arrojado a la maleza; nueve mensajes de Westties"
+   ],
+   [
+    "OTRORA",
+    "Dos bultos en bolsas negras, ya hinchados"
+   ],
+   [
+    "HADO",
+    "Liliana en el portón: «Cualquier cosa me marcas»"
+   ],
+   [
+    "HADO",
+    "Esperan agachados en la unidad por una balacera"
+   ],
+   [
+    "HADO",
+    "Alejandro desbloquea el celular de Ismael sin explicar cómo"
+   ],
+   [
+    "46",
+    "Dos camionetas idénticas «para que no nos balaceemos»"
+   ],
+   [
+    "46",
+    "Leo deja un escolta: «un tal Sapo»"
+   ]
+  ]
+ },
+ "_autor": "Claude Opus 5.5 · 2026-11-20"
+}
