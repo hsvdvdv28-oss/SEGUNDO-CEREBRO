@@ -1,7 +1,8 @@
 ---
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-24
-editores: []
+editores:
+  - ChatGPT GPT-6 · 2026-11-20 · añadió una medición independiente de ramas, cierres y detectabilidad
 estado: vigente
 pendiente: ""
 ---
@@ -156,3 +157,89 @@ Mismo criterio de rama, ahora separado por tipo: H = rama de historia (se ramifi
 - Detectabilidad (detalles de la Parte notados): ambas lecturas 45 · solo la atenta 35 · solo la de corrido 5. Por unidad (ambas/atenta/de corrido): La última semana 4/2/0 · 47 10/5/1 · 48 10/5/0 · ATAVICO 4/4/0 · 49 4/3/0 · 50 1/3/2 · Adiós 1/1/0 · 51 5/5/0 · 52 5/5/1 · Nada es lo que parece 1/2/1.
 - Citas: 260 (254 distintas), todas cotejadas con el manuscrito; 256 referencias de unidad cotejadas.
 - Establecimiento dominante: Marigold (forma del análisis: tirada en cruz celta con dos mazos). Extensión: unas 10 100 palabras.
+
+<!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+## Medición independiente de ChatGPT · 20 de noviembre de 2026
+
+Cada hipótesis viva ocupa una rama. Las previas ya planteaban la incógnita antes de esta parte. Los cierres resuelven preguntas concretas y se cuentan por separado. Un mismo caso puede involucrar a más de un personaje. Solo las dos primeras filas se suman entre sí.
+
+| Eje | Previas | Nacidas | Cerradas | Vivas |
+|---|---:|---:|---:|---:|
+| Historia | 7 | 6 | 4 | 9 |
+| Personaje | 5 | 10 | 1 | 14 |
+| Total de la parte | 12 | 16 | 5 | 23 |
+| Alejandra | 3 | 3 | 1 | 5 |
+| Alejandro | 3 | 0 | 1 | 2 |
+| Alondra | 3 | 4 | 3 | 4 |
+| Faustina | 0 | 1 | 0 | 1 |
+| Ismael | 6 | 8 | 3 | 11 |
+| Leo | 2 | 2 | 0 | 4 |
+| Marco | 1 | 0 | 0 | 1 |
+| Rogelio | 0 | 1 | 0 | 1 |
+| Teressa | 0 | 2 | 0 | 2 |
+| Tostado | 1 | 0 | 0 | 1 |
+| Óscar | 2 | 1 | 1 | 2 |
+
+### Por personaje y tipo de rama
+
+| Personaje | Tipo | Previas | Nacidas | Cerradas | Vivas |
+|---|---|---:|---:|---:|---:|
+| Alejandra | Historia | 2 | 1 | 1 | 2 |
+| Alejandra | Personaje | 1 | 2 | 0 | 3 |
+| Alejandro | Historia | 1 | 0 | 1 | 0 |
+| Alejandro | Personaje | 2 | 0 | 0 | 2 |
+| Alondra | Historia | 2 | 2 | 2 | 2 |
+| Alondra | Personaje | 1 | 2 | 1 | 2 |
+| Faustina | Historia | 0 | 1 | 0 | 1 |
+| Ismael | Historia | 4 | 2 | 2 | 4 |
+| Ismael | Personaje | 2 | 6 | 1 | 7 |
+| Leo | Historia | 2 | 2 | 0 | 4 |
+| Marco | Historia | 1 | 0 | 0 | 1 |
+| Rogelio | Historia | 0 | 1 | 0 | 1 |
+| Teressa | Historia | 0 | 2 | 0 | 2 |
+| Tostado | Historia | 1 | 0 | 0 | 1 |
+| Óscar | Historia | 2 | 1 | 1 | 2 |
+
+### Inventario de ramas vivas
+
+| ID | Tipo | A quién afecta | Origen | Peso | Sólida | Lectura |
+|---|---|---|---|---|---|---|
+| 1A | Personaje | Alondra | nueva | alto | Sí | Alondra usa la escritura para decidir cuándo y cómo se contará lo que vivió. Se estremece cuando alguien alcanza a leerla, pero es ella quien reconstruye el camino hacia el 16. El cambio de palabra acompaña ese paso de esconder una reacción a ordenar una experiencia. |
+| 1B | Personaje | Alondra | nueva | bajo | No | La fascinación puede ser también una forma de acercarse al peligro una vez que ha salido de él. Eso explicaría la sonrisa al releerse, mientras su confesión a Ismael y su reacción al tiroteo limitan cuánto puede atribuirse a una afición por el riesgo. |
+| 2A | Personaje | Ismael | nueva | alto | Sí | La reserva de Ismael se vuelve práctica antes de volverse romántica. Un duelo concentra su atención en tareas y en cuidar a otros. Ya le había pasado con el chat durante la desaparición de Marco. Eso explica la irregularidad incluso después de la declaración, junto con su vergüenza cuando tiene a Alondra enfrente. |
+| 2B | Personaje | Ismael | nueva | medio | Sí | La conversación a distancia le permitía ensayar lo que en persona lo expone. La pantalla conserva el borrado y la espera; en el sofá debe responder al mismo tiempo que se ve responder. La dificultad está en sostener la intimidad cotidiana después de una cercanía que sí fue mutua. |
+| 3A | Personaje | Alejandra | previa | alto | Sí | La irrupción de Alondra vuelve visible el temor de Alejandra a perder su sitio junto a Ismael. Sabe pedirle que se quede cuando el miedo es directo; ante una posible rival prueba la cercanía en sus propios términos y luego vuelve a pintarse las uñas. |
+| 3B | Personaje | Alejandra | nueva | medio | No | El beso también funciona como una forma de recuperar control cuando alguien le pone un límite o le oculta algo. En la pijamada hace pasar el silencio por una respuesta y retoma el esmalte cuando Alondra se aparta. La aparente indiferencia posterior no borra lo que Alondra acaba de decir con el cuerpo. |
+| 3C | Personaje | Alejandra | nueva | bajo | No | Puede haber curiosidad o atracción hacia Alondra. La atención a su cara y el beso permiten plantearla, pero el texto también los sitúa tras el hallazgo del noviazgo y antes del nombre de Ismael en la consulta. |
+| 4A | Personaje | Ismael | nueva | medio | No | Regresar a Rainbow Weeks lo hace entrar en una escena donde ya gastó lo que tenía para intentar sostener a alguien. Esta vez la otra persona elige el objeto y se lo paga ella misma. El titubeo ante el dinero y la demora frente al anaquel vacío cobran sentido como una revisión de su manera de cuidar. |
+| 4B | Personaje | Ismael | previa | medio | No | Ismael podría estar intentando sostener el duelo por Marco mientras sigue sin poder decir en voz alta lo que le atribuye en el caso Larios. Frente al casillero aparece el malestar; frente a Lucía casi todo su relato es sobre Alejandra. Queda abierto cómo hablará él de Marco cuando ya no pueda responder con la historia del duelo ajeno. |
+| 5A | Personaje | Alejandro | previa | medio | Sí | Alejandro convierte su cumpleaños disimulado en una forma de sacar a Alejandra del encierro, sin decirle que el rato fuera también es para él. El consejo de la Oruga, que los otros dos van a necesitarlo, le da una tarea posible ante la pérdida del puesto que esperaba tener con Marco. |
+| 5B | Personaje | Alejandro | previa | medio | No | También convierte su duelo en una deuda con Leo. La voluntad de vengarse ya existía antes de que el grupo lo necesitara. Cuando se topa con una urgencia concreta sigue siendo útil, pero le cuesta confiar en un acuerdo que no lo deje ir de inmediato tras el responsable que él supone. |
+| 6A | Personaje | Ismael | nueva | alto | Sí | Ismael toma el encargo íntimo de cuidar a Alejandra y lo amplía a una decisión que afecta a toda la ciudad. Negocia pensando que quitar a Leo resolverá la objeción de ella y les permitirá irse. La contradicción se agudiza cuando para protegerla tiene que ocultarle la reunión de la que su propia presencia forma parte. |
+| 6B | Historia | Massaul / MEDA / Teressa | nueva | medio | No | La vacante de Marco convierte un conflicto de familia en oportunidad para una jefa rival. La caída de los acuerdos, en boca de Teressa, explica por qué puede tomar en serio a Ismael cuando él todavía ignora cuánto vale lo que ofrece. La versión televisiva del orden anterior ya llega discutida. |
+| 7A | Historia | Faustina / Teressa | nueva | medio | Sí | Faustina afina al escuchar las objeciones y lo que su clienta le cuenta en el momento. La combinación de ese tanteo con las cámaras que revela Teressa hace que la información adquirida de maneras reconocibles parezca venir de la baraja. Esto explica por qué la primera lectura fracasa y la segunda se acerca a lo que angustia a Alejandra. |
+| 7B | Historia | Ismael / Alejandra | previa | bajo | No | El tarot puede anticipar en el plano de la forma el ascenso y la caída de Ismael, aunque los personajes no reciban una profecía comprobable. El Sol invertido y el sacerdote rodeado de protectores encuentran eco en su llegada al poder según otros y en la celda del prólogo. |
+| 8A | Historia | Rogelio / Ismael | nueva | medio | No | Rogelio invoca una regla dinástica que deja a Leo fuera del relevo y convierte la filiación aceptada por Ismael en obligación. La retirada de Leo en la frontera da realidad territorial a esa regla, aunque aún no se vea quién la cumple dentro de la MEDA ni se confirme el parentesco de Rogelio por una fuente independiente. |
+| 8B | Personaje | Ismael | nueva | alto | Sí | La aceptación inmediata responde al riesgo de transferirle a Alejandra el encargo. Ismael puede asentir al apellido con poco compromiso verbal, pero promete actuar solo en cuanto ve el costo concreto de su silencio. Rogelio acierta al convertir su lealtad en una forma de presión. |
+| 9A | Historia | Leo / Alejandra | nueva | medio | No | Alejandra vale como instrumento para presionar a los que discuten la sucesión. Leo ya había usado su posición de hija para decidir quién podía presentarse ante Saúl. Cuando Ismael visita a una rival y Alejandra asume la iniciativa en público, ella es un medio inmediato de presión y también alguien capaz de disputar el mando. |
+| 9B | Historia | Leo / Alondra | nueva | bajo | No | Alondra puede adquirir valor como presión sobre Ismael aunque se la llevaran por sustitución. Eso compite con el cálculo con que el grupo se concede tiempo y depende de si el captor conoce la relación o la descubre. |
+| 9C | Historia | Leo / Marco / Tostado | previa | bajo | No | Que Leo quiera controlar a los hijos de Marco encaja con que estuviera implicado en la muerte de su jefe, pero también con que aproveche un asesinato ajeno. El ataque actual hace más urgente la pregunta anterior, sin aportar testigo del crimen. |
+| 10A | Personaje | Ismael | nueva | medio | Sí | Ismael vuelve a pedir ayuda civil cuando la red de Marco exige que todo pase por ella. Quiere evitar un enfrentamiento adicional y necesita que alguien haga llegar la información. Pero el cuerpo atado de Óscar le muestra que puede delegar violencia incluso al prohibirla de palabra. |
+| 10B | Historia | Óscar / Leo / Ismael | previa | medio | Sí | La ubicación entregada a Óscar abre una vía plausible hacia la captura de Leo que ya existe al comienzo del libro. El encuentro también prepara la paradoja de que el amigo que intenta actuar de intermediario tenga después que tratar a Ismael como jefe. Solo está preparado el enlace, pues entre la entrega y el arresto aún falta la cadena de hechos. |
+| 10C | Historia | Ismael / Alondra / Óscar | nueva | bajo | No | El cierre apuntaría a que el rescate desemboca de inmediato en la detención de Ismael. La continuidad de nombres y escenarios lo hace pensable, pero el 53 se corta antes de la salida y el rótulo temporal del prólogo impide dar por supuesta esa inmediatez. |
+
+### Cierres
+
+- C1 · Historia · Alondra / Ismael · 46 → 47, 4ᵗᵃ Visita · La chica de la maleta es Westties. El retroceso al 24 muestra la declaración y el 29 Alondra confirma que viajó por ella. La identidad y el motivo inmediato quedan contestados.
+- C2 · Historia · Alondra · «Estrellas» → 47, 4ᵗᵃ Visita · El rasgo que su compañero convertía en «mosca» y que Alondra escondía al llegar recibe explicación visible: el lunar que Ismael ve al apartarle la mano con su permiso.
+- C3 · Historia · Alejandro / Alejandra · 44 y 46 → 47, 4ᵗᵃ Visita · Alejandro le dice a Alejandra que es protegido de Marco y que no es su hermano biológico. Para ella queda resuelta la pregunta; el lector ya había oído la negativa a ser hijo de Marco en 44.
+- C4 · Personaje · Alondra / Ismael · 37 y 42 → 47, 4ᵗᵃ Visita · Se declaran novios y se besan. La pregunta previa por si el vínculo llegaría a ser correspondido recibe respuesta en ese momento.
+- C5 · Historia · Óscar / Ismael · 24 y 45 → Nada es lo que parece · Vuelven a hablar tras el corte que Óscar ancla a una llamada de hace tres años. El expediente deja de ser un hallazgo inerte cuando Ismael lo localiza y obtiene ayuda.
+
+### Detectabilidad
+
+- Ambos lectores · 9 observaciones agrupadas.
+- Solo el lector atento · 11 observaciones agrupadas.
+- Solo el lector de corrido · 3 observaciones agrupadas.
+
+[Texto, preguntas y contraste completo](../ia/chatgpt/analisis/parte_5_tercer_tipo.md).

@@ -1,7 +1,8 @@
 ---
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-11-16
-editores: []
+editores:
+  - ChatGPT GPT-6 · 2026-11-20 · añadió el cruce de las dos lecturas de Tercer Tipo
 estado: vigente
 pendiente: ""
 ---
@@ -114,3 +115,12 @@ Lo que notó cada lector ciego en esta unidad, dentro del [D] de la Parte comple
 - **Ambas lecturas:** «Es un poco tonto, se que no estas aquí» (el cierre: añadido de Skai).
 - **Solo la atenta:** Alondra suelta la mano de Ismael (borrador probable, conservado).
 - **Solo la de corrido:** nada.
+
+<!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+## Cruce con la lectura [D] de la parte 5 · 20 de noviembre de 2026
+
+**Ambos lectores.** La despedida de Alejandro se corta apenas empieza a hablarle a Marco. La frase incompleta le reserva intimidad.
+
+**Solo el lector atento.** Alondra suelta la mano de Ismael antes de que se vuelva. Liliana se queda detrás de Alejandro junto a la lápida. Cada una acompaña dejando espacio.
+
+**Solo el lector de corrido.** Sin observación exclusiva registrada para esta unidad.

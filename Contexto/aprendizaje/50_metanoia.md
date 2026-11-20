@@ -1,7 +1,8 @@
 ---
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-11-16
-editores: []
+editores:
+  - ChatGPT GPT-6 · 2026-11-20 · añadió el cruce de las dos lecturas de Tercer Tipo
 estado: vigente
 pendiente: ""
 ---
@@ -145,3 +146,12 @@ Lo que notó cada lector ciego en esta unidad, dentro del [D] de la Parte comple
 - **Solo la atenta:** Alondra, la única que sigue viendo el noticiero (I, conservado como idea); la otra cabecera (B + II, conservado); «Pues yo no pienso irme hasta entonces» (ambigüedad del borrador conservada frente a la lectura IA).
 - **Solo la de corrido:** los Villanes del noticiero (añadido de Skai); la letra del cierre con «un chico» tachado (I, transformada en documento), que esta lectura tomó por un poema de Westties.
 - Es la unidad de la Parte con más detalles que solo notó el lector de corrido (2), y los dos son material que Skai añadió o pasó a documento: el mundo político y la coda escrita.
+
+<!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+## Cruce con la lectura [D] de la parte 5 · 20 de noviembre de 2026
+
+**Ambos lectores.** La promesa de quedarse con Alejandra choca con el deseo de marcharse. A Alondra le alivia el plan de salir de la ciudad.
+
+**Solo el lector atento.** Alondra permanece sola ante el noticiero antes de seguirlos. Más tarde se acerca a Ismael cuando el comedor ya está oscuro. Su posición cambia según lo que alcanza a escuchar.
+
+**Solo el lector de corrido.** Sin observación exclusiva registrada para esta unidad.

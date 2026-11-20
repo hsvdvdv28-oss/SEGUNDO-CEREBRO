@@ -1,7 +1,8 @@
 ---
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-11-16
-editores: []
+editores:
+  - ChatGPT GPT-6 · 2026-11-20 · añadió el cruce de las dos lecturas de Tercer Tipo
 estado: vigente
 pendiente: ""
 ---
@@ -95,3 +96,12 @@ Lo que notó cada lector ciego en esta unidad, dentro del [D] de la Parte comple
 - **Solo la atenta:** la sudadera gris de Ismael (S?); «Supuso que debía reírse. Así que lo hizo.» (interioridad nombrada, añadido de Skai); «Qué mal lo de tu jefe» (pésames, S?); «Lopéz» en boca del prefecto (S?).
 - **Solo la de corrido:** nada. Esta vez ninguno de los dos anotó las sombras de los barrotes.
 - De lo que notaron ambos, dos de cuatro detalles vienen de la mesa o de la IA; de lo que solo notó el atento, ninguno.
+
+<!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+## Cruce con la lectura [D] de la parte 5 · 20 de noviembre de 2026
+
+**Ambos lectores.** Sin observación exclusiva registrada para esta unidad.
+
+**Solo el lector atento.** El trote matutino y el café reúnen a Ismael y Alondra. En el capítulo 34, quien trotaba al amanecer era Marco.
+
+**Solo el lector de corrido.** Ismael se detiene ante la puerta de Alejandra y decide dejarla tranquila. Más tarde, Alejandro sí intentará sacarla del cuarto.

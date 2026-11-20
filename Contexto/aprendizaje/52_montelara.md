@@ -1,7 +1,8 @@
 ---
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-11-16
-editores: []
+editores:
+  - ChatGPT GPT-6 · 2026-11-20 · añadió el cruce de las dos lecturas de Tercer Tipo
 estado: vigente
 pendiente: ""
 ---
@@ -322,3 +323,12 @@ Lo que notó cada lector ciego en esta unidad, dentro del [D] de la Parte comple
 - **Solo la de corrido:** la canción que Westties siempre escuchaba y cuyo nombre Ismael no sabe (fila 32, I+II con el reproche añadido por Skai).
 - Sobre la hipótesis de la sección 6: el parpadeo rojo, que el dossier reservaba al lector atento, lo notaron los dos lectores. Los silencios de Rogelio los trata el análisis (el sobresalto y la disculpa), pero no entraron en la lista del atento. El sol del mirador entró al análisis, no a las listas.
 - De lo que solo notó el atento, cuatro de cinco detalles son de Skai (B o S); de lo que notaron ambos, casi todo viene del dossier, transformado.
+
+<!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+## Cruce con la lectura [D] de la parte 5 · 20 de noviembre de 2026
+
+**Ambos lectores.** La revelación a Teressa enfrenta a Ismael con Leo. Rogelio obtiene su respuesta en cuanto menciona a Alejandra. Alondra termina en la camioneta después de que el atacante intenta llevarse a Alejandra.
+
+**Solo el lector atento.** Alejandro dice que nadie sabe conducir pese a la lección de Marco. El aviso que Leo atribuye al Sapo se discute. Un taconeo delata una presencia cuyo rostro sigue a oscuras.
+
+**Solo el lector de corrido.** La frase de la Oruga sobre el susto que necesitaban deja entrever un acuerdo previo. Queda sin aclarar lo que había pactado y con quién.

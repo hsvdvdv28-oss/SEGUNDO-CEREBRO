@@ -1,7 +1,8 @@
 ---
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-11-16
-editores: []
+editores:
+  - ChatGPT GPT-6 · 2026-11-20 · añadió el cruce de las dos lecturas de Tercer Tipo
 estado: vigente
 pendiente: ""
 ---
@@ -165,3 +166,12 @@ Primera lista por detalle de esta unidad, tal como preveía la sección 6. Viene
 - **Solo la atenta:** «Mi más sentido pésame» (D, conservado); el puño y la palma, corregidos al revés (K, D, conservado y desarrollado).
 - **Solo la de corrido:** la cicatriz de Oscar (añadido de Skai) y «Tres años sin saber de ti» (corrección de continuidad del dossier, conservada).
 - Lo que más se ve, en ambas lecturas, es la imagen corporal que Skai sacó de un recuerdo propuesto; el gesto de la despedida, que Skai desarrolló desde su propia corrección en la mesa, queda para el atento.
+
+<!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+## Cruce con la lectura [D] de la parte 5 · 20 de noviembre de 2026
+
+**Ambos lectores.** Ismael mira unas manos que le parecen ajenas y reconoce cuánto ha descuidado a Alondra. Pide que traigan a Óscar sin violencia y lo recibe atado. Después quiere adelantarse a la policía a la que acaba de pedir ayuda.
+
+**Solo el lector atento.** La cicatriz permite a Ismael identificar a Óscar de inmediato. A Óscar le cuesta reconocer a su amigo. La asimetría prolonga la extrañeza ante las manos.
+
+**Solo el lector de corrido.** Sin observación exclusiva registrada para esta unidad.

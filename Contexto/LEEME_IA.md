@@ -40,7 +40,8 @@ Contexto/
 ---
 autor: <IA y modelo que lo creó>     # ej. Gemini 3 Pro · Skai (transcrito por Claude)
 creado: AAAA-MM-DD
-editores: []                          # - <IA> · AAAA-MM-DD · qué cambió
+editores:
+  - ChatGPT GPT-6 · 2026-11-20 · anotó la segunda medición de la parte 5                          # - <IA> · AAAA-MM-DD · qué cambió
 estado: vigente | por verificar | en revisión | obsoleto
 pendiente: ""                         # qué falta corregir o verificar
 ---
@@ -70,7 +71,7 @@ pendiente: ""                         # qué falta corregir o verificar
 | `aprendizaje/nada_es_lo_que_parece.md` | Claude | Ídem, «Nada es lo que parece» (cierre sin «guionazo») | Ídem |
 | `estadisticas/parte1.md` | ChatGPT · Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> | Parte 1 «No te va tan mal»: ramas de historia y de personaje, cierres y detectabilidad; dos mediciones independientes | Gráficos, mapa de opacidad <!-- por: ChatGPT · 2026-11-20 --> |
 | `estadisticas/parte2.md` | Claude | Parte 2 «Sahara»: conteos por unidad, ramas por personaje | Gráficos, mapa de opacidad |
-| `estadisticas/parte5.md` | Claude | Parte 5: conteos, ramas por personaje, detectabilidad de [D] | Ídem |
+| `estadisticas/parte5.md` | Claude · ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> | Parte 5 «Tercer Tipo»: dos mediciones independientes, ramas por personaje y detectabilidad de [D] | Ídem |
 | `ajuste-DP/estado.md` | Claude | Estado de versiones ajustadas [DP], convenciones de diseño de PDF | Antes de producir PDF de versión ajustada |
 | `ajuste-DP/club_x9k.md` · `club_x9k_fuente.txt` | Claude | Versiones I y II (IA) del cap. 49; `_fuente` con marcas de ensamblado | Reconstruir/editar esos PDF |
 | `ajuste-DP/metanoia.md` · `metanoia_fuente.txt` | Claude | Ídem cap. 50 | Ídem |

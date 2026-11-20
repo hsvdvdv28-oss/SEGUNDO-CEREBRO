@@ -13,3 +13,5 @@ pendiente: ""
 [Parte 1 · No te va tan mal](analisis/parte_1_no_te_va_tan_mal.md) — lectura [D] y contraste entre lectores. Los recuentos se consultan en [Estadísticas de la parte 1](../../estadisticas/parte1.md).
 
 [Parte 2 · Sahara](analisis/parte_2_sahara.md) — lectura [D] y contraste entre lectores. El inventario y el recuento están en [Estadísticas de la parte 2](../../estadisticas/parte2.md).
+
+[Parte 5 · Tercer Tipo](analisis/parte_5_tercer_tipo.md) — diez preguntas abiertas y contraste de dos lecturas. Véase también [el recuento de ramas y cierres](../../estadisticas/parte5.md).

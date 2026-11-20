@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Tercer Tipo
   - ChatGPT GPT-6 · 2026-11-20 · registró el análisis [D] de Sahara
   - ChatGPT GPT-6 · 2026-11-20 · registró la actualización de la portada [D] de la parte 1
   - ChatGPT · 2026-11-20 · registró la primera lectura [D] de la parte 1
@@ -16,6 +17,9 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+
+<!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+2026-11-20 | ChatGPT GPT-6 | ia/chatgpt/analisis/parte_5_tercer_tipo.md, ia/chatgpt/LEEME.md, estadisticas/parte5.md, aprendizaje/ (siete unidades), LEEME_IA.md | Guardó el análisis [D] de «Tercer Tipo», la medición independiente de ramas y cierres y el cruce de las dos lecturas hasta el arranque del capítulo 53.
 
 2026-11-20 | Claude Opus 5.5 (Claude Code) | ia/claude/instruccion_memoria_compartida.md, ia/claude/LEEME.md, REGLAS.md | Guarda la instrucción que Skai pega en cada IA, con la nueva sección SIN CONEXIÓN; REGLAS.md precisa qué pasa si Skai decide seguir sin escritura.
 

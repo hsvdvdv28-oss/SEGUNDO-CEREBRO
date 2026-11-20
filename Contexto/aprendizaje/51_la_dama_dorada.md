@@ -1,7 +1,8 @@
 ---
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-11-16
-editores: []
+editores:
+  - ChatGPT GPT-6 · 2026-11-20 · añadió el cruce de las dos lecturas de Tercer Tipo
 estado: vigente
 pendiente: ""
 ---
@@ -166,3 +167,12 @@ Lo que notó cada lector ciego en esta unidad, dentro del [D] de la Parte comple
 - **Solo la atenta:** Tibo golpeando el vidrio (fila 7, B, con la seña de Teressa); piezas claras y oscuras, la cajita con escudo, ni una hebra de sol (fila 11: la caja, añadido por intención; el escudo y la cortina, sin registrar en la tabla); Teressa oculta media cara (fila 29, gesto añadido por Skai); el segundo mazo y la voz sin impostación (fila 26, B, y la lectura de la voz que venía de la I); «Jaque. No lo había pensado.» (fila 48, II, conservado).
 - **Solo la de corrido:** nada.
 - Todo el subtexto del ajedrez (la caja, las piezas, el jaque) quedó solo para el lector atento: la caja que Skai conservó por su función se lee como él la pensó, sin hacerse visible para quien va de corrido.
+
+<!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+## Cruce con la lectura [D] de la parte 5 · 20 de noviembre de 2026
+
+**Ambos lectores.** Ismael ofrece la ciudad a Teressa mientras Alejandra busca su lugar en la lectura de Faustina. La seguridad de la adivina excede lo comprobable. En la nevería, Alondra pone duración a la distancia entre ella e Ismael.
+
+**Solo el lector atento.** Las esfinges de El Carro recuerdan las mitades pintadas de «Boom». La invitación al té de la primera visita permite oír de otro modo la posterior «hora del té».
+
+**Solo el lector de corrido.** Sin observación exclusiva registrada para esta unidad.

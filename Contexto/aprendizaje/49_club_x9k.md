@@ -1,7 +1,8 @@
 ---
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-11-16
-editores: []
+editores:
+  - ChatGPT GPT-6 · 2026-11-20 · añadió el cruce de las dos lecturas de Tercer Tipo
 estado: vigente
 pendiente: ""
 ---
@@ -151,3 +152,12 @@ Lo que notó cada lector ciego en esta unidad, dentro del [D] de la Parte comple
 - **Solo la atenta:** el hombre que esculpe su puré de papa (I, conservado); la chuza al primer tiro (I, conservado); «Le zumbaba el oído» (I, transformado).
 - **Solo la de corrido:** nada.
 - Lo que solo notó el atento viene, en los tres casos, de imágenes de la I que sobrevivieron sueltas: llegan, pero quedan para el lector que vuelve sobre el texto.
+
+<!-- por: ChatGPT GPT-6 · 2026-11-20 -->
+## Cruce con la lectura [D] de la parte 5 · 20 de noviembre de 2026
+
+**Ambos lectores.** Alejandro quería llegar a ser la mano derecha de Marco y ahora se siente incapaz de sacar a Alejandra de su habitación. El tiroteo devuelve a Alondra la voz de su madre.
+
+**Solo el lector atento.** El encargado rocía los zapatos de alquiler. Sigue pesando la objeción de Alejandra, que había dicho que nadie los limpiaba.
+
+**Solo el lector de corrido.** Sin observación exclusiva registrada para esta unidad.
