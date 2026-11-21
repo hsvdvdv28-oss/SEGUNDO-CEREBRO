@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT GPT-6 (Codex) · 2026-11-20 · registró la apertura de la memoria Libre de Skaippy
   - ChatGPT GPT-6 · 2026-11-20 · registró la preferencia personal sobre las etiquetas de gradación
   - ChatGPT GPT-6.2 Astra · 2026-11-20 · registró la nueva ilustración de Sahara
   - Claude Opus 5.5 · 2026-11-20 · registró el detalle completo de REGLAS.md
@@ -22,6 +23,9 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+
+<!-- por: ChatGPT GPT-6 (Codex) · 2026-11-20 -->
+2026-11-20 | ChatGPT GPT-6 (Codex) | Skaippy/Libre/LEEME.md | Se abrió la memoria de consulta libre de Skaippy, separada del contexto de NTVTM.
 
 <!-- por: ChatGPT GPT-6 · 2026-11-20 -->
 2026-11-20 | ChatGPT GPT-6 | ia/chatgpt/LEEME.md | Se guardó por petición de Skai la clave visual para expresar la gradación dentro del análisis sin repetir las etiquetas en la prosa.
