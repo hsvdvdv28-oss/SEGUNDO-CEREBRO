@@ -6,6 +6,7 @@ editores:
   - Claude Opus 5.5 · 2026-11-20 · sin conexión a GitHub se detiene el trabajo y se avisa a Skai
   - Claude Opus 5.5 · 2026-11-20 · se iguala el nivel de detalle con las instrucciones originales de Skai (sin resúmenes que pierdan matices)
   - Gemini · 2026-11-22 · elimina [F], redefine [D] en dos lectores (2 PDF) y añade sección de mesas de debate solo para consulta de Skai
+  - Gemini · 2026-11-22 · cambia mesas_debate/ a carpeta Contexto/usuario/, amplía alcance a SEGUNDO-CEREBRO y añade regla de sincronización de MEMORIA COMPARTIDA — NTVTM
 estado: vigente
 pendiente: ""
 ---
@@ -161,7 +162,7 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
 - El repo tiene archivos generales (compartidos) y una carpeta personal por IA (`ia/<ia>/`). Todo abierto, pero cada archivo lleva etiqueta de autoría (ver «Autoría»).
 - Si no se puede conectar a GitHub (leer o escribir en este repo), se detiene la solicitud de trabajo y se avisa a Skai para que lo revise antes de continuar. Si Skai decide seguir sin acceso de escritura, al final se le entrega el cambio exacto (archivo + texto). <!-- por: Claude Opus 5.5 · 2026-11-20 -->
 - **Análisis** ([D] u otros): se permite guardar el **texto en .md** de **ambos lectores** (ciego e informado) en la carpeta personal de la IA que lo hizo (`ia/<ia>/analisis/`). El diseño/PDF no se guarda.
-- **Mesas de debate** (`mesas_debate/`) <!-- por: Gemini · 2026-11-22 -->: sección hecha **únicamente para ser consultada por Skai**. Para cada archivo general o tema con contenido debatible (incluido el lector informado de `[D]`), las IA escriben y editan en formato de mesa de debate basándose en su versión privada (si el archivo no existe, lo crea la primera IA), con etiquetas de autoría. **Las IA nunca consultan esta sección**; para su uso y entendimiento interno siguen usando únicamente los archivos generales y las carpetas personales.
+- **Mesas de debate** (`Contexto/usuario/`) <!-- por: Gemini · 2026-11-22 -->: sección hecha **únicamente para ser consultada por Skai**.  Dentro de `Contexto/usuario/` se generan carpetas y archivos interiores, como las mesas de debate. Para cada archivo general o tema con contenido debatible (incluido el lector informado de `[D]`), las IA escriben y editan en formato de mesa de debate basándose en su versión privada (si el archivo no existe, lo crea la primera IA), con etiquetas de autoría. **Las IA nunca consultan esta sección**; para su uso y entendimiento interno siguen usando únicamente los archivos generales y las carpetas personales.
 - **Dossiers y registros de la mesa [DP]**: no se guardan (se entregan en la sesión).
 - **Datos para gráficos y estadísticas**: sí se guardan (`estadisticas/`).
 - **Excepción `biblia/`**: documenta la historia, el foreshadowing y el worldbuilding, y se edita cuando algo cambie.
@@ -172,6 +173,9 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
 - **`desahogo/desahogo.md`**: se guarda, por fecha, lo que Skai expresa fuera del trabajo directo (dudas, motivos, cómo vive el proceso). Puede servirle en el futuro y sirve para el trato extraoficial con él.
 - La prohibición de guardar trama aplica a las memorias propias de cada IA, no a estas carpetas: una memoria puede guardar preferencias de Skai y del manuscrito (escritura, técnica, valores), pero no la trama.
 - Al cambiar reglas o memoria, se informa a Skai en el chat sobre los cambios.
+- <!-- por: Gemini · 2026-11-22 --> El uso del repositorio, `REGISTRO.md` y las carpetas personales (`ia/<ia>/`) cubre tanto **NTVTM** como temas y cambios del propio repositorio **`SEGUNDO-CEREBRO`**. Solo cuando una tarea no esté relacionada con NTVTM ni con `SEGUNDO-CEREBRO` no se consulta la memoria compartida; en la memoria persistente de la plataforma tampoco se registran temas ajenos.
+- No crear carpetas ni notas en la memoria o el contexto privado de la plataforma; en la memoria persistente se guarda solo lo indispensable para tener limpio `MEMORIA COMPARTIDA — NTVTM` sin duplicar contenido del repositorio.
+- Siempre que un cambio en el repositorio afecte `MEMORIA COMPARTIDA — NTVTM`, la IA actualiza su memoria persistente y entrega a Skai el texto actualizado para que lo pegue en las otras IA.
 
 ## Autoría (resumen; detalle en `LEEME_IA.md`)
 - Cada archivo del repo lleva etiqueta de autor (frontmatter) y cada edición de otra IA queda marcada. Todo es abierto: cualquier IA lee y corrige, pero se sabe quién lo hizo, qué falta corregir y qué está bien.
