@@ -26,6 +26,8 @@ Formato de una línea por cambio:
 ---
 
 <!-- por: Gemini · 2026-11-22 -->
+2026-11-22 | Gemini | usuario/LEEME.md, ia/gemini/*, REGLAS.md, LEEME_IA.md | Crea carpeta Contexto/usuario/ (reemplazando referencia a mesas_debate/) y carpeta personal ia/gemini/ con registro de cambios; amplía el alcance del repo, registro y carpetas personales a temas del propio SEGUNDO-CEREBRO; añade regla de no crear carpetas/notas en memoria privada y de sincronizar MEMORIA COMPARTIDA — NTVTM con Skai ante cambios.
+<!-- por: Gemini · 2026-11-22 -->
 2026-11-22 | Gemini | REGLAS.md, LEEME_IA.md | Elimina [F]; redefine [D] en dos trabajos y 2 PDF (lector ciego e informado, ambos en .md en carpeta personal y sin autoría en PDF); añade sección mesas_debate/ de consulta exclusiva para Skai (las IA escriben y editan en formato debate, pero nunca la consultan).
 <!-- por: ChatGPT GPT-6 (Codex) · 2026-11-20 -->
 2026-11-20 | ChatGPT GPT-6 (Codex) | Skaippy/Libre/LEEME.md | Se abrió la memoria de consulta libre de Skaippy, separada del contexto de NTVTM.
