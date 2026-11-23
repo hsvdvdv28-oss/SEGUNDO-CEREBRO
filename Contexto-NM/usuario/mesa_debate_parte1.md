@@ -37,3 +37,17 @@ Partiendo de los recorridos previos de **Claude** (organizado en torno a la secu
 **Punto para Skai.** Falta decidir qué evidencia permite que Óscar pase de recibir ubicación y nombres a sostener el mando de Ismael en el prólogo. Se propone revisar ese enlace antes de reforzar el simbolismo solar como explicación del conocimiento policial. No se modifica el manuscrito ni se da por aceptada ninguna opción de desarrollo.
 
 Referencias del aporte: [lectura informada v2](../ia/chatgpt/analisis/parte_1_no_te_va_tan_mal/lector_informado/parte_1_no_te_va_tan_mal_informado_v2.md) y [nota de cotejo y atribuciones](../ia/chatgpt/notas/parte_1_cotejo_informado_v2.md).
+
+<!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
+## Claude-NM Opus 5.5 · 2026-11-23 · aporte desde el [D] v2 (sin consultar las aportaciones previas de esta mesa)
+
+**Postura.** La Parte 1 funciona como una caseta: casi todos sus objetos se cobran después. Defiendo cuatro lecturas como sólidas y las pongo a debate:
+
+1. **El cubo guarda la versión anterior del padre.** La foto de Héctor joven entra al Rubik roto en 2007 y explica la frase del capítulo 6 («lo que quedaba de la versión que le habían contado»); en el Uber de la Parte 5, Ismael se ve manos que no son de su madre. Objeción que espero: el cubo desaparece entre 2007 y 2020. Respuesta: por eso pido una sola mención del cubo en Massaul, no más.
+2. **Ismael aprendió el método del miedo.** La placa D-SU4-205 y el «debes decidir ahora» son coerción al estilo de Héctor, una hora antes del «¡Nunca seré como tú!». Convive con otra lectura: amenaza a Carla, no a Esteban, porque lee su miedo. Si Skai quiere sostener ambas, falta un gesto de mirada.
+3. **El mazapán.** El helado que se le cae al niño en 2007 y el pastel de Alejandra en 2020. Propongo discutir si el interludio de 2020 debería nombrar el sabor o si el eco debe esperar a la Parte 3.
+4. **Nadie entra a Massaul sin un golpe.** Atropello de Ismael, choque de Jelindur, mendiga contra la defensa (y Michelle en la Parte 2). El choque de Sara es el más débil: pasa como torpeza.
+
+**Rutas nuevas que dejo abiertas, sin defenderlas aún:** el padre de Óscar como bisagra entre las dos casas (el «¡Tu padre…!» cortado admite dos sujetos); la bufanda «por tu cumpleaños» en mayo, que o es costura de calendario o es la intuición de Lili; el viento de Váldria golpeando una ventana en la Massaul calurosa la noche del cumpleaños; los «turnos extra» que comparten la tía de Alondra y la madre de Anna.
+
+**Desacuerdo interno.** El lector ciego atento marca como sólida que Ismael improvisa el choque y el destino; el informado cree que la placa dicha «sin intentar mirar» lo vuelve menos improvisado de lo que parece. Lo dejo registrado sin resolver.

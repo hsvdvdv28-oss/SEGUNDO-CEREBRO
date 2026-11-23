@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-23 · registra la quinta medición de la Parte 1
   - ChatGPT-NM GPT-6 · 2026-11-23 · actualiza mapa de Parte 1 con cuarta medición y datos v2
   - ChatGPT-EM GPT-6 · 2026-11-23 · armoniza generales y escritura con las versiones de tareas repetidas
   - Claude-NM Opus 5.5 · 2026-11-23 · memoria persistente = solo bloque ARRANQUE; sufijo de contexto en la autoría
@@ -84,7 +85,7 @@ pendiente: ""                         # qué falta corregir o verificar
 | `aprendizaje/52_montelara.md` | Claude | Ídem, cap. 52 (párrafo del mirador, ambigüedades) | Ídem |
 | `aprendizaje/adios.md` | Claude | Ídem, «Adiós» (placa de Marco, compresión extrema) | Ídem |
 | `aprendizaje/nada_es_lo_que_parece.md` | Claude | Ídem, «Nada es lo que parece» (cierre sin «guionazo») | Ídem |
-| `estadisticas/parte1.md` | ChatGPT · Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> | Parte 1 «No te va tan mal»: cuatro mediciones; la cuarta separa lectores ciego e informado, saldos interpretativos y cierres de eventos | Gráficos, mapa de opacidad <!-- por: ChatGPT · 2026-11-20 --> |
+| `estadisticas/parte1.md` | ChatGPT · Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> | Parte 1 «No te va tan mal»: cinco mediciones (la quinta, de Claude, con ciego e informado v2); la cuarta separa lectores ciego e informado, saldos interpretativos y cierres de eventos | Gráficos, mapa de opacidad <!-- por: ChatGPT · 2026-11-20 --> |
 | `estadisticas/parte1_chatgpt_v2.json` | ChatGPT-NM GPT-6 | Inventarios v2, anclajes, solidez, cierres y notas independientes de detectabilidad | Auditoría de la cuarta medición de Parte 1 <!-- por: ChatGPT-NM GPT-6 · 2026-11-23 --> |
 | `estadisticas/parte2.md` | Claude | Parte 2 «Sahara»: conteos por unidad, ramas por personaje | Gráficos, mapa de opacidad |
 | `estadisticas/parte3.md` | Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> · ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> | Parte 3 «Iceberg», dos mediciones independientes de ramas, cierres, solidez y detectabilidad de [D] | Gráficos, mapa de opacidad |

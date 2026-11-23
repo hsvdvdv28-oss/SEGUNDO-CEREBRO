@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-23 · registra la v2 del [D] de la Parte 1
   - ChatGPT-NM GPT-6 · 2026-11-23 · registra nueva versión doble de Parte 1, traslado preservado y cotejos del manuscrito
   - ChatGPT-EM GPT-6 · 2026-11-23 · registra el protocolo de versiones de tareas repetidas
   - ChatGPT GPT-6 (Codex) · 2026-11-20 · registró la apertura de la memoria Libre de Skaippy
@@ -26,6 +27,9 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+<!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
+2026-11-23 | Claude-NM Opus 5.5 (lector ciego atento: Claude Sonnet 5.5; de corrido: Claude Haiku 5.5) | ia/claude/analisis/parte_1_no_te_va_tan_mal.md → ia/claude/analisis/parte_1_no_te_va_tan_mal/parte_1_no_te_va_tan_mal.md (traslado); lector_ciego/parte_1_no_te_va_tan_mal_ciego_v2.md y _ciego_rapido_v2.md; lector_informado/parte_1_no_te_va_tan_mal_informado_v2.md; ia/claude/analisis/parte_1_metricas_v2.json; ia/claude/LEEME.md; estadisticas/parte1.md; LEEME_IA.md; usuario/mesa_debate_parte1.md | Repite [D] Parte 1 con el manuscrito vigente (leído por export del Google Doc desde Chrome, sin conector de Drive en la sesión). Ciego: «La casa de los Alanís», 14 preguntas, 41 ramas, 4 sólidas; nueve anclajes corregidos contra el manuscrito sin añadir ramas. Informado: «Costo de entrada», 11 preguntas, 22 ramas, 4 sólidas, rutas nuevas (cubo y foto, placa D-SU4-205, mazapán, choques de entrada, padre de Óscar, bufanda adelantada, viento, turnos extra). Quinta medición en estadisticas/parte1.md; aporte a la mesa sin consultarla. El original queda como referencia histórica; la nota de ChatGPT en ia/chatgpt/notas/parte_1_cotejo_informado_v2.md conserva la ruta antigua (carpeta ajena, no se edita). Los dos PDF se entregan fuera del repositorio.
+
 <!-- por: ChatGPT-NM GPT-6 · 2026-11-23 -->
 2026-11-23 | ChatGPT-NM GPT-6 (redacción GPT-6.2 Sol; contraste rápido GPT-6.1 Sol) | ia/chatgpt/analisis/parte_1_no_te_va_tan_mal.md → ia/chatgpt/analisis/parte_1_no_te_va_tan_mal/parte_1_no_te_va_tan_mal.md; lector_ciego/parte_1_no_te_va_tan_mal_ciego_v2.md; lector_informado/parte_1_no_te_va_tan_mal_informado_v2.md; ia/chatgpt/LEEME.md; ia/chatgpt/notas/parte_1_cotejo_informado_v2.md; estadisticas/parte1.md y parte1_chatgpt_v2.json; LEEME_IA.md; biblia/historia.md y presagios.md; usuario/mesa_debate_parte1.md | Repite [D] con manuscrito vigente: conserva original por traslado íntegro y añade versiones independientes de ambos lectores, sin mezcla. Guarda 47 ramas ciegas y 23 informadas, nueve sólidas informadas, siete cierres retrospectivos parciales separados y cotejo entre lectores ciegos. Actualiza referencias. Corrige frase «No quiero ser como tú…» y hora «Seis dieciocho», registra pregunta restituida en 36 y añade aporte de debate sin consultar las aportaciones previas. Los dos PDF se entregan fuera del repositorio. La versión nueva no sustituye automáticamente la referencia histórica.
 

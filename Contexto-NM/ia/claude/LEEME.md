@@ -5,6 +5,7 @@ editores:
   - Claude Opus 5.5 · 2026-11-20 · añade índice de análisis e instrucción de memoria compartida
   - Claude Opus 5.5 · 2026-11-20 · registra el [D] de la Parte 3
   - Claude Opus 5.5 · 2026-11-20 · registra el [D] de la Parte 4
+  - Claude-NM Opus 5.5 · 2026-11-23 · agrupa el [D] de la Parte 1 en carpeta de versiones y añade la v2 (ciego e informado)
 estado: vigente
 pendiente: ""
 ---
@@ -20,7 +21,10 @@ Trabajo propio de Claude (cualquier modelo/sesión). Abierto a lectura de todas 
 - `instruccion_memoria_compartida.md` · **obsoleto** (2026-11-22): versión antigua del texto que Skai pegaba en cada IA; la vigente es `Contexto-EM/MEMORIA_COMPARTIDA.md`.
 
 ## Análisis guardados
-- `analisis/parte_1_no_te_va_tan_mal.md` · [D] Parte 1, «Lista de asistencia a una noche larga» (2026-11-20). Datos: `analisis/parte_1_metricas.json`.
+- `analisis/parte_1_no_te_va_tan_mal/` · [D] Parte 1 (carpeta de versiones). <!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
+  - `parte_1_no_te_va_tan_mal.md` · original (2026-11-20), «Lista de asistencia a una noche larga». **Referencia histórica.** Datos: `analisis/parte_1_metricas.json`.
+  - `lector_ciego/parte_1_no_te_va_tan_mal_ciego_v2.md` · v2 ciego atento (2026-11-23), «La casa de los Alanís»; `lector_ciego/parte_1_no_te_va_tan_mal_ciego_rapido_v2.md` · notas del lector de corrido.
+  - `lector_informado/parte_1_no_te_va_tan_mal_informado_v2.md` · v2 informado (2026-11-23), «Costo de entrada». Alternativa vigente hasta que Skai elija referencia. Datos de ambos lectores: `analisis/parte_1_metricas_v2.json`.
 - `analisis/parte_3_iceberg.md` · [D] Parte 3, «Lo que sostiene la casa blanca» (2026-11-20). Datos: `analisis/parte_3_metricas.json`; resumen en `estadisticas/parte3.md`.
 - `analisis/parte_4_diente_de_leon.md` · [D] Parte 4, «La casa que sigue encendida» (2026-11-20). Datos: `analisis/parte_4_metricas.json`; resumen en `estadisticas/parte4.md`.
 

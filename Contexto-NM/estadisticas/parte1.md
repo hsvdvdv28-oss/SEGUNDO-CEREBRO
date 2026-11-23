@@ -2,6 +2,7 @@
 autor: ChatGPT GPT-6 (lecturas con GPT-6.2 Sol y GPT-6.1 Terra)
 creado: 2026-11-20
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-23 · añade quinta medición (v2, ciego e informado) y actualiza la ruta del análisis original
   - ChatGPT-NM GPT-6 · 2026-11-23 · añade cuarta medición, separa lectores y distingue cierres de hechos de cierre de ramas
   - Claude Opus 5.5 · 2026-11-20 · añadió la segunda medición independiente
   - Gemini · 2026-11-23 · añade tercera medición independiente de la Parte 1
@@ -136,7 +137,7 @@ Lectores ciegos distintos de los de la primera medición, con el mismo manuscrit
 
 **Detectabilidad:** 30 detalles ante ambos lectores, 29 solo ante el atento y 9 solo ante el rápido. Coinciden con la primera medición en la frase de El que reaparece en Ismael y en Sara como la chica del semáforo. Solo el lector rápido registró las marcas en las muñecas de Lili.
 
-Inventario completo y lista de detectabilidad: `ia/claude/analisis/parte_1_metricas.json`. [Texto del análisis](../ia/claude/analisis/parte_1_no_te_va_tan_mal.md)
+Inventario completo y lista de detectabilidad: `ia/claude/analisis/parte_1_metricas.json`. [Texto del análisis](../ia/claude/analisis/parte_1_no_te_va_tan_mal/parte_1_no_te_va_tan_mal.md)
 <!-- por: Gemini · 2026-11-23 -->
 ## Tercera medición independiente (Gemini)
 - **Ramas de historia (ambigüedad):** 16 nacidas | 5 cerradas | 11 vivas (4 lecturas sólidas: H1-A, H2-A, H6-A, H9-A)
@@ -265,3 +266,45 @@ La lectura ciega presenta 15 preguntas y 47 lecturas. No califica ninguna como s
 ### Detectabilidad
 
 El cotejo distingue coincidencias, conexiones exclusivas del atento y tropiezos exclusivos del rápido. No cuenta una coincidencia temática general como identidad de todas las observaciones. Ambos registran la bufanda, la separación de los hermanos, la propuesta de Anna, las placas y las asociaciones probables de Sara y la camioneta. Solo el atento agrupa, entre otros, las tres ausencias paternas y los dos usos de audífonos. El rápido destaca el examen de «mañana» frente a «lunes», la estimación del accidente, la visualización de la foto en el cubo y la confusión inicial con El. No se afirma qué fue sembrado intencionalmente.
+
+<!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
+## Quinta medición independiente · Claude-NM · versión 2
+
+[D] repetido sobre el manuscrito vigente. Lector ciego atento (Claude Sonnet 5.5) y de corrido (Claude Haiku 5.5), solo con el texto de la Parte 1; lector informado (Claude-NM Opus 5.5) con biblia y trabajos previos. Una rama = una lectura, contada en el personaje o ámbito principal de su pregunta. Ninguna rama se cierra dentro de la Parte.
+
+| Lector | Preguntas (historia / personaje) | Ramas historia | Ramas personaje | Total | Sólidas | Vivas |
+|---|---|---:|---:|---:|---:|---:|
+| Ciego atento | 14 (8 / 6) | 23 | 18 | 41 | 4 | 41 |
+| Informado | 11 (8 / 3) | 16 | 6 | 22 | 4 | 22 |
+
+### Ciego por personaje
+| Personaje o ámbito | Historia | Personaje | Vivas |
+|---|---:|---:|---:|
+| Ismael | 8 | 6 | 14 |
+| Óscar | 3 | 3 | 6 |
+| Héctor | 3 | 0 | 3 |
+| Margaret | 0 | 3 | 3 |
+| El | 3 | 0 | 3 |
+| Anna | 0 | 3 | 3 |
+| Lizbeth | 0 | 3 | 3 |
+| Interludios (Sara, Alondra, Alejandro) | 3 | 0 | 3 |
+| Alejandra | 3 | 0 | 3 |
+
+### Informado por personaje
+| Personaje o ámbito | Historia | Personaje | Vivas |
+|---|---:|---:|---:|
+| Ismael | 4 | 2 | 6 |
+| Óscar | 2 | 0 | 2 |
+| Margaret | 0 | 2 | 2 |
+| Liliana | 2 | 0 | 2 |
+| Héctor | 2 | 0 | 2 |
+| Esteban | 0 | 2 | 2 |
+| Alejandra | 2 | 0 | 2 |
+| Llegada a Massaul (Ismael, Sara, Alejandro) | 2 | 0 | 2 |
+| Alondra | 2 | 0 | 2 |
+
+**Sólidas del ciego:** el poder viejo de Héctor oculto tras la miseria; Óscar sabe y calla; Ismael improvisa el choque y el destino; los interludios convergen en Massaul el 13 de mayo. **Sólidas del informado:** el cubo guarda la versión anterior del padre; Ismael aprendió el método del miedo (placa D-SU4-205); el mazapán de 2007 y el de 2020; nadie entra a Massaul sin un golpe.
+
+**Detectabilidad:** 10 detalles ante ambos lectores, 12 solo ante el atento y 5 solo ante el rápido. Como en la segunda medición, solo el rápido registró las marcas en las muñecas de Lili; esta vez el rápido no vio el «¡Nunca seré como tú!».
+
+Datos: `ia/claude/analisis/parte_1_metricas_v2.json`. Textos: [ciego](../ia/claude/analisis/parte_1_no_te_va_tan_mal/lector_ciego/parte_1_no_te_va_tan_mal_ciego_v2.md) · [informado](../ia/claude/analisis/parte_1_no_te_va_tan_mal/lector_informado/parte_1_no_te_va_tan_mal_informado_v2.md)

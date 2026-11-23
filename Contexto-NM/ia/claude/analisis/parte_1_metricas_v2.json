@@ -1,0 +1,280 @@
+{
+ "autor": "Claude-NM Opus 5.5",
+ "fecha": "2026-11-23",
+ "unidad": "Parte 1 · No te va tan mal (Prólogo–13 e interludios)",
+ "criterio": "Una rama = una lectura; se cuenta en el personaje o ámbito principal de su pregunta. Cerradas = cerradas dentro de la Parte.",
+ "lector_ciego": {
+  "establecimiento": "La casa de los Alanís",
+  "preguntas": [
+   {
+    "id": "Q1",
+    "tipo": "historia",
+    "principal": "Ismael",
+    "lecturas": 3,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "Q2",
+    "tipo": "historia",
+    "principal": "Héctor",
+    "lecturas": 3,
+    "solidas": 1,
+    "estado": "viva"
+   },
+   {
+    "id": "Q3",
+    "tipo": "personaje",
+    "principal": "Ismael",
+    "lecturas": 3,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "Q4",
+    "tipo": "personaje",
+    "principal": "Margaret",
+    "lecturas": 3,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "Q5",
+    "tipo": "historia",
+    "principal": "El",
+    "lecturas": 3,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "Q6",
+    "tipo": "historia",
+    "principal": "Ismael",
+    "lecturas": 3,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "Q7",
+    "tipo": "personaje",
+    "principal": "Ismael",
+    "lecturas": 3,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "Q8",
+    "tipo": "personaje",
+    "principal": "Óscar",
+    "lecturas": 3,
+    "solidas": 1,
+    "estado": "viva"
+   },
+   {
+    "id": "Q9",
+    "tipo": "historia",
+    "principal": "Óscar",
+    "lecturas": 3,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "Q10",
+    "tipo": "personaje",
+    "principal": "Anna",
+    "lecturas": 3,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "Q11",
+    "tipo": "personaje",
+    "principal": "Lizbeth",
+    "lecturas": 3,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "Q12",
+    "tipo": "historia",
+    "principal": "Ismael",
+    "lecturas": 2,
+    "solidas": 1,
+    "estado": "viva"
+   },
+   {
+    "id": "Q13",
+    "tipo": "historia",
+    "principal": "Interludios (Sara, Alondra, Alejandro)",
+    "lecturas": 3,
+    "solidas": 1,
+    "estado": "viva"
+   },
+   {
+    "id": "Q14",
+    "tipo": "historia",
+    "principal": "Alejandra",
+    "lecturas": 3,
+    "solidas": 0,
+    "estado": "viva"
+   }
+  ],
+  "solidas": [
+   "2.1 poder viejo de Héctor oculto tras la miseria",
+   "8.1 Óscar sabe y calla",
+   "12.1 Ismael improvisa el choque y el destino",
+   "13.1 los interludios convergen en Massaul el 13 de mayo"
+  ]
+ },
+ "lector_informado": {
+  "establecimiento": "La carretera Váldria–Massaul (caseta, fonda, retén)",
+  "preguntas": [
+   {
+    "id": "P1",
+    "tipo": "historia",
+    "principal": "Ismael",
+    "titulo": "Lo que guarda el cubo",
+    "lecturas": 2,
+    "solidas": 1,
+    "estado": "viva"
+   },
+   {
+    "id": "P2",
+    "tipo": "personaje",
+    "principal": "Ismael",
+    "titulo": "El que obedece y el que extorsiona",
+    "lecturas": 2,
+    "solidas": 1,
+    "estado": "viva"
+   },
+   {
+    "id": "P3",
+    "tipo": "historia",
+    "principal": "Óscar",
+    "titulo": "El problema que causó",
+    "lecturas": 2,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "P4",
+    "tipo": "personaje",
+    "principal": "Margaret",
+    "titulo": "«Mis hijos» y el nombre que usa",
+    "lecturas": 2,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "P5",
+    "tipo": "historia",
+    "principal": "Liliana",
+    "titulo": "La bufanda adelantada",
+    "lecturas": 2,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "P6",
+    "tipo": "historia",
+    "principal": "Héctor",
+    "titulo": "El reloj de oro",
+    "lecturas": 2,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "P7",
+    "tipo": "personaje",
+    "principal": "Esteban",
+    "titulo": "Burla y retrovisor",
+    "lecturas": 2,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "P8",
+    "tipo": "historia",
+    "principal": "Alejandra",
+    "titulo": "La versión descafeinada y el mazapán",
+    "lecturas": 2,
+    "solidas": 1,
+    "estado": "viva"
+   },
+   {
+    "id": "P9",
+    "tipo": "historia",
+    "principal": "Ismael",
+    "titulo": "El viento en una ciudad calurosa",
+    "lecturas": 2,
+    "solidas": 0,
+    "estado": "viva"
+   },
+   {
+    "id": "P10",
+    "tipo": "historia",
+    "principal": "Llegada a Massaul (Ismael, Sara, Alejandro)",
+    "titulo": "Nadie entra sin un golpe",
+    "lecturas": 2,
+    "solidas": 1,
+    "estado": "viva"
+   },
+   {
+    "id": "P11",
+    "tipo": "historia",
+    "principal": "Alondra",
+    "titulo": "La tía y los turnos extra",
+    "lecturas": 2,
+    "solidas": 0,
+    "estado": "viva"
+   }
+  ],
+  "solidas": [
+   "P1A el cubo guarda la versión anterior del padre",
+   "P2A Ismael aprendió el método del miedo",
+   "P8A el mazapán de 2007 y el de 2020",
+   "P10A nadie entra a Massaul sin un golpe"
+  ],
+  "confirmaciones_posteriores_de_hechos": {
+   "P5B": "la bufanda se va con Sara (29)",
+   "P8A": "pastel de mazapán (36)",
+   "P10A": "Michelle muere atropellada (27)"
+  }
+ },
+ "detectabilidad": {
+  "ambos": [
+   "frase de El repetida por Ismael",
+   "cubo de Rubik con la foto",
+   "bufanda azul y gris",
+   "reloj de oro",
+   "placa …205",
+   "mendiga de ojos verdes que choca",
+   "Margaret llama «Alejandro» a Ismael y el otro Alejandro",
+   "«Vámonos juntos»",
+   "saludo de Bernadette que no llegaría",
+   "horas exactas"
+  ],
+  "solo_atento": [
+   "frases de la calle repetidas 2007/2017",
+   "estrellas como leyenda urbana y alias Sol",
+   "viento del cap. 1 y de 2020",
+   "audífonos apagados de Lizbeth",
+   "cicatriz de Óscar",
+   "personaje terciario",
+   "«supuesto» jefe",
+   "turnos extra de la tía de Alondra y la madre de Anna",
+   "gesto hacia el callejón",
+   "23:23 y 23:24",
+   "Margaret llama a Héctor antes del golpe",
+   "«¡Nunca seré como tú!»"
+  ],
+  "solo_rapido": [
+   "marcas en las muñecas de Lili",
+   "nombres torcidos («Omar», «Ishmael»)",
+   "juegos de Óscar (CR03, Provinents, Imagiland) y nota de Naya",
+   "incomodidad de «Eres tan lindo»",
+   "la «mamá» de Esteban"
+  ],
+  "notas": "El lector rápido dudó si la camioneta estrellada era la de Jelindur y confundió figuras (abuelas, quién rebautiza a Óscar)."
+ }
+}
