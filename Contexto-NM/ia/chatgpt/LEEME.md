@@ -2,6 +2,7 @@
 autor: ChatGPT GPT-6
 creado: 2026-11-20
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-23 · organiza Parte 1 en carpeta de versiones y enlaza ambos lectores v2
   - ChatGPT GPT-6 · 2026-11-20 · guardó la preferencia tipográfica de Skai
   - ChatGPT GPT-6 · 2026-11-20 · incorporó el análisis de la parte 4
 estado: vigente
@@ -18,7 +19,10 @@ En los análisis [D] y [F] de NTVTM, la clave de portada nombra las categorías 
 
 ## Análisis
 
-[Parte 1 · No te va tan mal](analisis/parte_1_no_te_va_tan_mal.md) — lectura [D] y contraste entre lectores. Los recuentos se consultan en [Estadísticas de la parte 1](../../estadisticas/parte1.md).
+[Parte 1 · No te va tan mal · original conservado](analisis/parte_1_no_te_va_tan_mal/parte_1_no_te_va_tan_mal.md) — referencia histórica del 20 de noviembre, trasladada sin modificar su texto ni autoría.
+
+<!-- por: ChatGPT-NM GPT-6 · 2026-11-23 -->
+Nueva entrega del 23 de noviembre: [lector ciego v2](analisis/parte_1_no_te_va_tan_mal/lector_ciego/parte_1_no_te_va_tan_mal_ciego_v2.md) y [lector informado v2](analisis/parte_1_no_te_va_tan_mal/lector_informado/parte_1_no_te_va_tan_mal_informado_v2.md). Son versiones independientes y separadas; no sustituyen automáticamente la referencia histórica ni convierten hipótesis en canon. [Cotejo, atribuciones y propuestas](notas/parte_1_cotejo_informado_v2.md). Los recuentos permanecen consolidados en [Estadísticas de la parte 1](../../estadisticas/parte1.md), que enlaza el nuevo conjunto de datos.
 
 [Parte 2 · Sahara](analisis/parte_2_sahara.md) — lectura [D] y contraste entre lectores. El inventario y el recuento están en [Estadísticas de la parte 2](../../estadisticas/parte2.md).
 
@@ -28,3 +32,4 @@ En los análisis [D] y [F] de NTVTM, la clave de portada nombra las categorías 
 [Parte 4 · Diente de león](analisis/parte_4_diente_de_leon.md) — nueve preguntas y el contraste de dos lecturas. Véase la [medición de ramas, cierres y detectabilidad](../../estadisticas/parte4.md).
 
 [Parte 5 · Tercer Tipo](analisis/parte_5_tercer_tipo.md) — diez preguntas abiertas y contraste de dos lecturas. Véase también [el recuento de ramas y cierres](../../estadisticas/parte5.md).
+

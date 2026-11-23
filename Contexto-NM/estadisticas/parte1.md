@@ -2,6 +2,7 @@
 autor: ChatGPT GPT-6 (lecturas con GPT-6.2 Sol y GPT-6.1 Terra)
 creado: 2026-11-20
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-23 · añade cuarta medición, separa lectores y distingue cierres de hechos de cierre de ramas
   - Claude Opus 5.5 · 2026-11-20 · añadió la segunda medición independiente
   - Gemini · 2026-11-23 · añade tercera medición independiente de la Parte 1
 estado: vigente
@@ -99,7 +100,7 @@ Quedaron anotadas dos frases cortadas en momentos en que Ismael está por decir 
 
 Su apunte distintivo fue reunir a Bernadette, Carla y Esteban en una misma impresión de lectura: cada acercamiento adulto ofrece algo de alivio y enseguida da un motivo para desconfiar. Recordó el afecto de Bernadette junto a su conducción ebria, el placer inesperado del abrazo de Carla y la dirección que Esteban deja después de burlarse del atropello. La lectura atenta también registró esos gestos. La asociación espontánea de los tres como una sucesión de refugios precarios fue propia de la lectura de corrido.
 
-[Texto del análisis](../ia/chatgpt/analisis/parte_1_no_te_va_tan_mal.md)
+[Texto del análisis](../ia/chatgpt/analisis/parte_1_no_te_va_tan_mal/parte_1_no_te_va_tan_mal.md)
 
 <!-- por: Claude Opus 5.5 · 2026-11-20 -->
 ## Segunda medición independiente (Claude)
@@ -143,3 +144,124 @@ Inventario completo y lista de detectabilidad: `ia/claude/analisis/parte_1_metri
 - **Totales Parte 1:** **28 nacidas | 7 cerradas | 21 vivas** (**8 lecturas sólidas** en total)
 - **Detectabilidad (lector atento vs. lector rápido):** 15 elementos notados por ambos lectores, 11 solo por el lector atento (reloj de oro, matrimonio de conveniencia/bastardo, apagón vocal de Alejandra, pregunta omitida, omisión de Óscar ante la bufanda, sonrisa pícara final, metal hasta asientos delanteros, rictus de Esteban, patrón de abrazos, cielo sin estrellas/turnos extra, edad de Ismael) y 6 solo por el lector rápido (fricción por homonimia de Alejandro, saturación de nueve nombres en Cap. 10, sujetos tácitos, impacto del olvido de Liliana en Caps. 11-13, caída del helado de mazapán, erratas puntuales).
 - **Referencia:** `ia/gemini/analisis/parte_1_no_te_va_tan_mal_ciego.md` y `ia/gemini/analisis/parte_1_no_te_va_tan_mal_informado.md`.
+
+
+<!-- por: ChatGPT-NM GPT-6 · 2026-11-23 -->
+## Cuarta medición independiente · ChatGPT · nueva versión 2
+
+Se preservan las tres mediciones anteriores. Esta nueva selección trabaja preguntas vivas y cuenta lecturas interpretativas, no cada pregunta transitoria de la acción. Por eso sus ramas aparecen vivas; no significa que la Parte 1 carezca de cierres. Los hechos cerrados de la lectura ciega y las siete resoluciones parciales retrospectivas del informado se registran en apartados separados del conjunto de datos. No se recodificaron como ramas cerradas para aumentar artificialmente esa columna.
+
+La lectura ciega terminó en «Massaul» y la informada cotejó la continuación disponible. Sus universos no se suman ni se presentan como dos mediciones del mismo saldo de conocimiento. Cada rama cuenta una vez por tipo y por personaje principal; los otros personajes relacionados permanecen en el inventario. El principal de las ramas ciegas es el primero de su lista de participantes.
+
+| Lectura | Tipo | Nacidas en la selección | Cerradas | Vivas |
+|---|---|---:|---:|---:|
+| Ciega | historia | 12 | 0 | 12 |
+| Ciega | personaje | 35 | 0 | 35 |
+| **Ciega** | **Total** | **47** | **0** | **47** |
+| Informada | historia | 11 | 0 | 11 |
+| Informada | personaje | 12 | 0 | 12 |
+| **Informada** | **Total** | **23** | **0** | **23** |
+
+### Personaje principal
+
+| Lectura | Personaje | Historia | Personaje | Nacidas | Cerradas | Vivas |
+|---|---|---:|---:|---:|---:|---:|
+| Ciega | Alejandra | 0 | 1 | 1 | 0 | 1 |
+| Ciega | Alejandro | 1 | 0 | 1 | 0 | 1 |
+| Ciega | Alondra | 1 | 2 | 3 | 0 | 3 |
+| Ciega | Anna | 1 | 2 | 3 | 0 | 3 |
+| Ciega | Bernadette | 1 | 0 | 1 | 0 | 1 |
+| Ciega | Carla | 0 | 2 | 2 | 0 | 2 |
+| Ciega | Emmanuel | 1 | 0 | 1 | 0 | 1 |
+| Ciega | Esteban | 1 | 0 | 1 | 0 | 1 |
+| Ciega | Florinda | 1 | 1 | 2 | 0 | 2 |
+| Ciega | Héctor | 1 | 1 | 2 | 0 | 2 |
+| Ciega | Ismael | 3 | 14 | 17 | 0 | 17 |
+| Ciega | Lizbeth | 0 | 3 | 3 | 0 | 3 |
+| Ciega | Margaret | 0 | 2 | 2 | 0 | 2 |
+| Ciega | Rosa | 0 | 1 | 1 | 0 | 1 |
+| Ciega | Sara | 1 | 1 | 2 | 0 | 2 |
+| Ciega | Óscar | 0 | 5 | 5 | 0 | 5 |
+| Informada | Alejandro | 2 | 0 | 2 | 0 | 2 |
+| Informada | Alondra | 0 | 2 | 2 | 0 | 2 |
+| Informada | Esteban | 2 | 0 | 2 | 0 | 2 |
+| Informada | Héctor | 2 | 0 | 2 | 0 | 2 |
+| Informada | Ismael | 5 | 4 | 9 | 0 | 9 |
+| Informada | Margaret | 0 | 2 | 2 | 0 | 2 |
+| Informada | Sara | 0 | 2 | 2 | 0 | 2 |
+| Informada | Óscar | 0 | 2 | 2 | 0 | 2 |
+
+### Solidez y trazabilidad
+
+La lectura ciega presenta 15 preguntas y 47 lecturas. No califica ninguna como sólida: no dispone de una unidad exterior a la Parte analizada para satisfacer íntegramente la regla. La informada presenta 11 preguntas y 23 lecturas; nueve satisfacen los cuatro requisitos y catorce no. No equivale a nueve hechos confirmados: siguen siendo interpretaciones, con sus anclajes, justificación y posibles coexistencias.
+
+[Datos verificables, anclajes, cierres y notas independientes](parte1_chatgpt_v2.json). [Lector ciego v2](../ia/chatgpt/analisis/parte_1_no_te_va_tan_mal/lector_ciego/parte_1_no_te_va_tan_mal_ciego_v2.md). [Lector informado v2](../ia/chatgpt/analisis/parte_1_no_te_va_tan_mal/lector_informado/parte_1_no_te_va_tan_mal_informado_v2.md).
+
+### Cierres retrospectivos registrados por el informado
+
+```json
+{
+  "pregunta_id": "I01",
+  "unidad": "24 y 40",
+  "cierra": "Margaret se marchó con Liliana y perdió la custodia poco después; la niña fue adoptada tras la intervención de Irene.",
+  "sigue_abierto": "El peso relativo de cuidado, control, miedo y vergüenza en 2007 y 2017."
+}
+```
+
+```json
+{
+  "pregunta_id": "I02",
+  "unidad": "40",
+  "cierra": "El reencuentro con Liliana y también con El desmiente que la separación equivalga a no volver a verlos.",
+  "sigue_abierto": "Cuánto modifica esa experiencia la idea de Ismael de que cuidar requiere estar presente."
+}
+```
+
+```json
+{
+  "pregunta_id": "I03",
+  "unidad": "14 y 17",
+  "cierra": "La dirección conduce a Fernanda. Esteban dice que no podrá volver pronto a Massaul.",
+  "sigue_abierto": "Las razones exactas de Esteban y el origen de los detalles discordantes sobre el huésped."
+}
+```
+
+```json
+{
+  "pregunta_id": "I05",
+  "unidad": "15, 26, 29 y 31",
+  "cierra": "La chica del semáforo es Sara, el hombre es Emmanuel y el nombre de origen de ella es Sahara. La historia del comedor queda desmentida.",
+  "sigue_abierto": "El destino de Sara, quién tomó la bufanda y la naturaleza del trato con Julian."
+}
+```
+
+```json
+{
+  "pregunta_id": "I06",
+  "unidad": "32, 36 y 40",
+  "cierra": "Marco es el padre de Alejandra y figura paterna adoptiva para Ismael. En el cumpleaños diecisiete, Ismael pregunta cómo se llamaba la supuesta hermana de Alejandra.",
+  "sigue_abierto": "Qué oyó, qué entendió y si hay alguien real a quien nombra sin saberlo."
+}
+```
+
+```json
+{
+  "pregunta_id": "I07",
+  "unidad": "47 y Nada es lo que parece",
+  "cierra": "Alondra e Ismael acuerdan ser pareja y él la presenta como novia ante Óscar.",
+  "sigue_abierto": "Qué siente Ismael, qué esperaba reconocer y cómo interpreta lo que ya comparte con ella."
+}
+```
+
+```json
+{
+  "pregunta_id": "I09",
+  "unidad": "24",
+  "cierra": "Óscar sí escucha una explicación de la violencia en la casa y de la fuga en 2017.",
+  "sigue_abierto": "Qué efecto tuvo en su comprensión de la amistad y cómo adquiere lo que cree saber en el prólogo."
+}
+```
+
+### Detectabilidad
+
+El cotejo distingue coincidencias, conexiones exclusivas del atento y tropiezos exclusivos del rápido. No cuenta una coincidencia temática general como identidad de todas las observaciones. Ambos registran la bufanda, la separación de los hermanos, la propuesta de Anna, las placas y las asociaciones probables de Sara y la camioneta. Solo el atento agrupa, entre otros, las tres ausencias paternas y los dos usos de audífonos. El rápido destaca el examen de «mañana» frente a «lunes», la estimación del accidente, la visualización de la foto en el cubo y la confusión inicial con El. No se afirma qué fue sembrado intencionalmente.

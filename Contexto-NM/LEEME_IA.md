@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-23 · actualiza mapa de Parte 1 con cuarta medición y datos v2
   - ChatGPT-EM GPT-6 · 2026-11-23 · armoniza generales y escritura con las versiones de tareas repetidas
   - Claude-NM Opus 5.5 · 2026-11-23 · memoria persistente = solo bloque ARRANQUE; sufijo de contexto en la autoría
   - ChatGPT GPT-6 · 2026-11-20 · añadió al mapa las estadísticas de Diente de león
@@ -83,7 +84,8 @@ pendiente: ""                         # qué falta corregir o verificar
 | `aprendizaje/52_montelara.md` | Claude | Ídem, cap. 52 (párrafo del mirador, ambigüedades) | Ídem |
 | `aprendizaje/adios.md` | Claude | Ídem, «Adiós» (placa de Marco, compresión extrema) | Ídem |
 | `aprendizaje/nada_es_lo_que_parece.md` | Claude | Ídem, «Nada es lo que parece» (cierre sin «guionazo») | Ídem |
-| `estadisticas/parte1.md` | ChatGPT · Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> | Parte 1 «No te va tan mal»: ramas de historia y de personaje, cierres y detectabilidad; dos mediciones independientes | Gráficos, mapa de opacidad <!-- por: ChatGPT · 2026-11-20 --> |
+| `estadisticas/parte1.md` | ChatGPT · Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> | Parte 1 «No te va tan mal»: cuatro mediciones; la cuarta separa lectores ciego e informado, saldos interpretativos y cierres de eventos | Gráficos, mapa de opacidad <!-- por: ChatGPT · 2026-11-20 --> |
+| `estadisticas/parte1_chatgpt_v2.json` | ChatGPT-NM GPT-6 | Inventarios v2, anclajes, solidez, cierres y notas independientes de detectabilidad | Auditoría de la cuarta medición de Parte 1 <!-- por: ChatGPT-NM GPT-6 · 2026-11-23 --> |
 | `estadisticas/parte2.md` | Claude | Parte 2 «Sahara»: conteos por unidad, ramas por personaje | Gráficos, mapa de opacidad |
 | `estadisticas/parte3.md` | Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> · ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> | Parte 3 «Iceberg», dos mediciones independientes de ramas, cierres, solidez y detectabilidad de [D] | Gráficos, mapa de opacidad |
 | `estadisticas/parte4.md` | ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> · Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> | Parte 4 «Diente de león»: dos mediciones independientes de ramas, cierres, solidez y detectabilidad de [D] | Gráficos y mapa de opacidad |
@@ -115,3 +117,4 @@ pendiente: ""                         # qué falta corregir o verificar
 - Commits: `[IA modelo] archivo: cambio` (ej. `[Gemini 3 Pro] biblia/mundo.md: añade Montelara norte`). Si una IA trabaja desde espacios separados por contexto, firma con sufijo: `Claude-EM` (repositorio) / `Claude-NM` (novela). <!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
 - **`usuario/`:** las IA escriben y editan ahí en formato debate y con autoría, pero nunca la consultan; es de consulta exclusiva para Skai. <!-- por: Gemini · 2026-11-22 -->
 - <!-- por: Gemini · 2026-11-22 --> **Alcance y memoria compartida:** todo lo de NTVTM va en `Contexto-NM/` (incluido `Contexto-NM/REGISTRO.md` y las carpetas personales) y todo lo del propio `SEGUNDO-CEREBRO` va en `Contexto-EM/` (incluida la versión canónica `Contexto-EM/MEMORIA_COMPARTIDA.md`). No se crean carpetas ni notas en la memoria o contexto privado de la plataforma; en la memoria persistente va solo el bloque ARRANQUE de `Contexto-EM/MEMORIA_COMPARTIDA.md` (y algo más solo si es realmente necesario, sin duplicar el repo); si ese bloque cambia, se actualiza y se da a Skai un resumen. <!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
+

@@ -1,7 +1,8 @@
 ---
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-26
-editores: []
+editores:
+  - ChatGPT-NM GPT-6 · 2026-11-23 · distingue las dos frases sobre el padre y registra la pregunta del cumpleaños restituida en 36
 estado: vigente
 pendiente: ""
 ---
@@ -60,6 +61,9 @@ Hilos abiertos y dónde se sembraron. Se actualiza únicamente con la versión o
 
 ## Otros hilos
 
+<!-- por: ChatGPT-NM GPT-6 · 2026-11-23 -->
+- **La pregunta del cumpleaños.** «Postre y café descafeinado» omite lo que Ismael pregunta al despedirse. El capítulo 36 repone la conversación: «¿Puedo preguntar como se llamaba tu hermana?». Alejandra responde «Nunca he tenido una hermana… hasta donde se» y pregunta «¿Mi papá te ha dicho algo?». Ismael responde que no exactamente y que cree haber entendido mal. Se cierra el contenido de la pregunta, no la existencia de una hermana ni la fuente precisa del malentendido.
+
 - **Sara/Sahara.** Entre el 16 y el 19 de junio de 2017 desaparece con su ropa y la bufanda de Ismael. Vendía en una secundaria mientras decía ir al comedor; Julieta la cubría y menciona a «un tal Julian» (29, 31). Deja inconclusa una pintura: alguien en un columpio, visto desde muy abajo (29).
 - **El acúfeno.** Marco se hurga el oído izquierdo (32–34, 37); tras la balacera del 49, a Ismael le zumba el oído.
 - **«No lo pienses demasiado.»** Marco antes de una prueba (31).
@@ -75,7 +79,7 @@ Hilos abiertos y dónde se sembraron. Se actualiza únicamente con la versión o
 - **Las reglas** (52). El hombre a cargo de los Montelara a la Oruga: «Sabías las reglas». La Oruga: «Nomas ocupabamos que los espantaran».
 - **El patrón** (52). El segundo atacante recibe por altavoz «¡La quiero aquí para hoy!» y contesta «Sí patrón». Intenta bajar a Alejandra y se lleva «lo primero que tocó». Alejandro lo atribuye a Leo: «Leo, claro».
 - **«Los de arriba»** («Nada es lo que parece»). La Abuja cuida a los chicos porque «así lo comunicaron los de arriba».
-- **Las manos** («Nada es lo que parece»). En el Uber, Ismael se ve manos ajenas, «contrarias a los rasgos de su madre», y piensa «Nunca seré como tú…», lo mismo que gritaba dormido en el auto de Esteban (13).
+- **Las manos** («Nada es lo que parece»). En el Uber, Ismael se ve manos ajenas, «contrarias a los rasgos de su madre», y piensa «No quiero ser como tú…». En el auto de Esteban había gritado «¡Nunca seré como tú!» (13): hay un eco, pero no una repetición literal. <!-- por: ChatGPT-NM GPT-6 · 2026-11-23 -->
 - **Lo prometido** («Nada es lo que parece»). No está seguro de que con Westties le haya llegado «lo que se le fue prometido hacía mucho». *El*, en 2007: «lo tendré sin que me dé cuenta» («Él se fue»; Ismael lo repite en el 4). El primer beso fue «magnético», como el de Anna (11).
 - **Las canciones de Westties.**
   - El 24 de agosto, a las 14:31, le manda *Lo Supe De Ti*, de Daniel Quién, e insiste: «La letraa. Concentrate en la letraaa» (37, «Día ordinario»).
@@ -119,3 +123,4 @@ Es conocimiento del proyecto, no del lector. Todo este bloque son decisiones de 
 - **Leo.** Su nombre real es Leocadio y su alias, Solecito.
 - **Rogelio.** Es Montelara de palabra, como Marco, y el capo de sangre es otro (ver «Trasfondo reservado» en Mundo). El botón del oído es un audífono por el que le dictan qué responder; el capítulo nunca lo dice.
 - **Westties y Teressa.** Westties tiene un vínculo con Teressa. En el 52, cuando Leo nombra a «la mujer de oro» y el Sapo cambia de lado, Alondra se sobresalta y retrocede de espaldas hasta la puerta; el motivo son los nervios de que el vínculo se destape.
+

@@ -1,0 +1,3671 @@
+{
+  "autor": "ChatGPT-NM GPT-6",
+  "creado": "2026-11-23",
+  "fuente_revision": "AHj4eMStvenDq4oqsIgBZGMoDON9tQXzwEXRZi1hj-PpEJ80fGvhiT4lt-kJpOZxiWd7IRNku4sPFObLZL-aW0livU6EZd-nBwYiUv7BZA",
+  "metodo": "Inventarios independientes de lecturas propuestas. Cada rama se cuenta una vez por tipo y personaje principal. En ciego, principal es el primer personaje de su lista. No sumar ciego e informado como ramas únicas. Cierres de eventos y resoluciones retrospectivas se consignan aparte y no equivalen a cierre de interpretación.",
+  "ciego": {
+    "alcance": "Parte 1",
+    "inventario_unidades": [
+      "Prólogo",
+      "Capítulo 1",
+      "Capítulo 2",
+      "Capítulo 3",
+      "Capítulo 4",
+      "El se fue",
+      "Capítulo 5",
+      "Postre y café descafeinado",
+      "Capítulo 6",
+      "Efímera esperanza",
+      "Capítulo 7",
+      "Conocido desconocido",
+      "Capítulo 8",
+      "Estrellas",
+      "Capítulo 9",
+      "Capítulo 10",
+      "Ser o no ser",
+      "Rojo, verde y amarillo.",
+      "Capítulo 11",
+      "Capítulo 12",
+      "COSTO DE ENTRADA",
+      "Capítulo 13"
+    ],
+    "preguntas": [
+      {
+        "id": "C01",
+        "pregunta": "¿Qué compra la salida del prólogo?",
+        "tipo": "historia",
+        "personaje": [
+          "Ismael",
+          "Héctor",
+          "Óscar"
+        ],
+        "peso": "alto",
+        "nacida_en": "Prólogo",
+        "estado": "viva",
+        "anclajes": [
+          "Prólogo",
+          "Capítulo 7",
+          "Capítulo 6",
+          "Capítulo 13"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "Ismael sale bajo fianza."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C01.1",
+            "lectura": "Héctor moviliza poder reconocido, de procedencia y funcionamiento abiertos.",
+            "tipo": "historia",
+            "personaje": [
+              "Héctor"
+            ],
+            "peso": "alto",
+            "nacida_en": "Prólogo",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Prólogo",
+                "pasaje": "con gran calma; sobornos, favores"
+              },
+              {
+                "unidad": "Capítulo 7",
+                "pasaje": "reloj de oro"
+              }
+            ]
+          },
+          {
+            "id": "C01.2",
+            "lectura": "La llamada como recurso necesario puede tensar su distancia frente a Héctor.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael"
+            ],
+            "peso": "medio",
+            "nacida_en": "Prólogo",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Prólogo",
+                "pasaje": "no lo veo desde hace tres años"
+              },
+              {
+                "unidad": "Capítulo 6",
+                "pasaje": "O… okay"
+              },
+              {
+                "unidad": "Capítulo 13",
+                "pasaje": "¡Nunca seré como tú!"
+              }
+            ]
+          },
+          {
+            "id": "C01.3",
+            "lectura": "El nombre dirigido a Óscar puede ser una petición de reconocimiento afectivo.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael",
+              "Óscar"
+            ],
+            "peso": "bajo",
+            "nacida_en": "Prólogo",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Prólogo",
+                "pasaje": "queriendo dirigirse a su amigo; Es mi amigo"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C02",
+        "pregunta": "¿Por qué Ismael pide que lo crean mientras administra lo que deja ver?",
+        "tipo": "personaje",
+        "personaje": [
+          "Ismael"
+        ],
+        "peso": "alto",
+        "nacida_en": "Capítulo 2",
+        "estado": "viva",
+        "anclajes": [
+          "Capítulo 2",
+          "Capítulo 4",
+          "Capítulo 6",
+          "Capítulo 8",
+          "Capítulo 3",
+          "Capítulo 9",
+          "Capítulo 11",
+          "El se fue"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "Ismael entra al aula sin que se llame a sus padres en esa escena."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C02.1",
+            "lectura": "Administra lo privado hasta que el cuerpo deja ver el coste.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael"
+            ],
+            "peso": "alto",
+            "nacida_en": "Capítulo 2",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 2",
+                "pasaje": "¡No!; no jure en vano"
+              },
+              {
+                "unidad": "Capítulo 4",
+                "pasaje": "un sollozo ahogado"
+              },
+              {
+                "unidad": "Capítulo 6",
+                "pasaje": "algo muy parecido a la gastritis"
+              },
+              {
+                "unidad": "Capítulo 8",
+                "pasaje": "¿por qué no lo estaría?"
+              }
+            ]
+          },
+          {
+            "id": "C02.2",
+            "lectura": "Evita que otros conviertan su reserva en una decisión social o romántica.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael"
+            ],
+            "peso": "medio",
+            "nacida_en": "Capítulo 3",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 3",
+                "pasaje": "Intentaré checar de todos modos"
+              },
+              {
+                "unidad": "Capítulo 4",
+                "pasaje": "Prioridades, prioridades, amigo mío…"
+              },
+              {
+                "unidad": "Capítulo 9",
+                "pasaje": "A… a mí no me gustan"
+              },
+              {
+                "unidad": "Capítulo 11",
+                "pasaje": "extrañamente magnética"
+              }
+            ]
+          },
+          {
+            "id": "C02.3",
+            "lectura": "El sollozo puede remitir a la discusión o activar el recuerdo de El.",
+            "tipo": "historia",
+            "personaje": [
+              "Ismael"
+            ],
+            "peso": "bajo",
+            "nacida_en": "Capítulo 4",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 4",
+                "pasaje": "un sollozo ahogado"
+              },
+              {
+                "unidad": "El se fue",
+                "pasaje": "En algún punto, si así tiene que ser"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C03",
+        "pregunta": "¿Quién cuenta el día y quién puede exigir sus horas perdidas?",
+        "tipo": "historia",
+        "personaje": [
+          "Ismael",
+          "Alejandra"
+        ],
+        "peso": "alto",
+        "nacida_en": "Postre y café descafeinado",
+        "estado": "viva",
+        "anclajes": [
+          "Postre y café descafeinado",
+          "Capítulo 5",
+          "Capítulo 6",
+          "Capítulo 8",
+          "Capítulo 3",
+          "Estrellas",
+          "COSTO DE ENTRADA"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "Ismael no cuenta ese tramo a Alejandra durante el interludio. La narración sí muestra el tramo doméstico en los capítulos siguientes."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C03.1",
+            "lectura": "El salto del relato oral regula cuánto de la casa puede compartir.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael"
+            ],
+            "peso": "alto",
+            "nacida_en": "Postre y café descafeinado",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Postre y café descafeinado",
+                "pasaje": "siete o ocho horas"
+              },
+              {
+                "unidad": "Capítulo 5",
+                "pasaje": "un mandado"
+              },
+              {
+                "unidad": "Capítulo 6",
+                "pasaje": "El clic sonó a sentencia"
+              },
+              {
+                "unidad": "Capítulo 8",
+                "pasaje": "Lo siento tanto, hermanita"
+              }
+            ]
+          },
+          {
+            "id": "C03.2",
+            "lectura": "La curiosidad de Alejandra puede incluir una pregunta sobre qué cambió en su propia familia.",
+            "tipo": "personaje",
+            "personaje": [
+              "Alejandra"
+            ],
+            "peso": "medio",
+            "nacida_en": "Postre y café descafeinado",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Postre y café descafeinado",
+                "pasaje": "Me lo prometiste…; Y sé que papá igual"
+              }
+            ]
+          },
+          {
+            "id": "C03.3",
+            "lectura": "Que Ismael sea la fuente narrativa de toda la parte tiene poco respaldo.",
+            "tipo": "historia",
+            "personaje": [
+              "Ismael"
+            ],
+            "peso": "bajo",
+            "nacida_en": "Postre y café descafeinado",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Postre y café descafeinado",
+                "pasaje": "todos los detalles"
+              },
+              {
+                "unidad": "Capítulo 3",
+                "pasaje": "Una lindura me está mirando"
+              },
+              {
+                "unidad": "Estrellas",
+                "pasaje": "Buenas noches diario"
+              },
+              {
+                "unidad": "COSTO DE ENTRADA",
+                "pasaje": "Reunión, firmar, volver"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C04",
+        "pregunta": "¿Qué le enseña a Ismael la primera salida, la de El?",
+        "tipo": "personaje",
+        "personaje": [
+          "Ismael",
+          "El"
+        ],
+        "peso": "alto",
+        "nacida_en": "Capítulo 1",
+        "estado": "viva",
+        "anclajes": [
+          "El se fue",
+          "Efímera esperanza",
+          "Conocido desconocido",
+          "Capítulo 1",
+          "Capítulo 4",
+          "Capítulo 8",
+          "Capítulo 11"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "El sale con Irene y Bastián. La separación ocurre; el reencuentro sigue abierto."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C04.1",
+            "lectura": "El Rubik hace material la separación y liga a El con una imagen desconocida de Héctor.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael",
+              "El"
+            ],
+            "peso": "alto",
+            "nacida_en": "El se fue",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "El se fue",
+                "pasaje": "un cubo de Rubik"
+              },
+              {
+                "unidad": "Efímera esperanza",
+                "pasaje": "ahora destrozado"
+              },
+              {
+                "unidad": "Conocido desconocido",
+                "pasaje": "deslizó la fotografía dentro del rubik"
+              },
+              {
+                "unidad": "Capítulo 1",
+                "pasaje": "¿Cuándo volveré a ver a El?"
+              }
+            ]
+          },
+          {
+            "id": "C04.2",
+            "lectura": "Ismael reutiliza una fórmula amorosa de El en un contexto de espera social.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael",
+              "El"
+            ],
+            "peso": "medio",
+            "nacida_en": "Capítulo 4",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 4",
+                "pasaje": "Si así tiene que ser"
+              },
+              {
+                "unidad": "El se fue",
+                "pasaje": "lo tendré sin que me dé cuenta"
+              }
+            ]
+          },
+          {
+            "id": "C04.3",
+            "lectura": "La salida podría reproducir conscientemente la de El, con evidencia escasa sobre intención.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael"
+            ],
+            "peso": "bajo",
+            "nacida_en": "Capítulo 8",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "El se fue",
+                "pasaje": "un descenso al callejón"
+              },
+              {
+                "unidad": "Capítulo 8",
+                "pasaje": "Asomarse al balcón le recordó a su hermano"
+              },
+              {
+                "unidad": "Capítulo 11",
+                "pasaje": "Irse"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C05",
+        "pregunta": "¿Qué clase de cuidado ejercen Margaret y Héctor cuando reclaman autoridad?",
+        "tipo": "personaje",
+        "personaje": [
+          "Margaret",
+          "Héctor",
+          "Irene",
+          "Bastián",
+          "Rosa"
+        ],
+        "peso": "alto",
+        "nacida_en": "El se fue",
+        "estado": "viva",
+        "anclajes": [
+          "El se fue",
+          "Efímera esperanza",
+          "Capítulo 7",
+          "Prólogo",
+          "Conocido desconocido",
+          "Capítulo 6"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "Irene y Bastián se llevan a El. Ismael permanece en la casa. Margaret alcanza el inhalador."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C05.1",
+            "lectura": "Margaret alterna cuidado, posesión y apoyo en la autoridad violenta de Héctor.",
+            "tipo": "personaje",
+            "personaje": [
+              "Margaret"
+            ],
+            "peso": "alto",
+            "nacida_en": "El se fue",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "El se fue",
+                "pasaje": "¡Son mis hijos! ¡MÍOS!"
+              },
+              {
+                "unidad": "Efímera esperanza",
+                "pasaje": "cruzó una línea"
+              },
+              {
+                "unidad": "Capítulo 7",
+                "pasaje": "¡Me ha levantado la voz!"
+              }
+            ]
+          },
+          {
+            "id": "C05.2",
+            "lectura": "La separación de El puede intensificar el miedo de Margaret a perder a Ismael.",
+            "tipo": "personaje",
+            "personaje": [
+              "Margaret"
+            ],
+            "peso": "medio",
+            "nacida_en": "Efímera esperanza",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "El se fue",
+                "pasaje": "¡No puedes hacerme esto, Irene!"
+              },
+              {
+                "unidad": "Efímera esperanza",
+                "pasaje": "¿Ismael?; ¡Ismael!"
+              }
+            ]
+          },
+          {
+            "id": "C05.3",
+            "lectura": "Héctor invoca proteger y aprovecha la misma escena para ejercer control.",
+            "tipo": "personaje",
+            "personaje": [
+              "Héctor"
+            ],
+            "peso": "alto",
+            "nacida_en": "El se fue",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "El se fue",
+                "pasaje": "Ni se te ocurra acercarte a mi mujer"
+              },
+              {
+                "unidad": "Capítulo 7",
+                "pasaje": "¡MÍRALA! ¡Mira lo que hiciste!"
+              },
+              {
+                "unidad": "Prólogo",
+                "pasaje": "Exige la pronta liberación"
+              }
+            ]
+          },
+          {
+            "id": "C05.4",
+            "lectura": "Rosa podría querer restituir una imagen anterior de Héctor ante Ismael.",
+            "tipo": "personaje",
+            "personaje": [
+              "Rosa",
+              "Héctor"
+            ],
+            "peso": "bajo",
+            "nacida_en": "Conocido desconocido",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Conocido desconocido",
+                "pasaje": "letanía de recuerdos y justificaciones"
+              },
+              {
+                "unidad": "Capítulo 6",
+                "pasaje": "la versión que le habían contado alguna vez"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C06",
+        "pregunta": "¿Por qué Ismael y Liliana se protegen enseñándose lo que intentan ocultar?",
+        "tipo": "personaje",
+        "personaje": [
+          "Ismael",
+          "Liliana"
+        ],
+        "peso": "alto",
+        "nacida_en": "Capítulo 8",
+        "estado": "viva",
+        "anclajes": [
+          "Capítulo 8",
+          "Capítulo 7",
+          "El se fue",
+          "Capítulo 11",
+          "Capítulo 12"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "Liliana se acuesta a dormir e Ismael se marcha más tarde a casa de Óscar."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C06.1",
+            "lectura": "La bufanda oculta la lesión para otros y la reconoce entre los hermanos.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael",
+              "Liliana"
+            ],
+            "peso": "alto",
+            "nacida_en": "Capítulo 8",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 8",
+                "pasaje": "Te dejó marcas; Hice esto para ti"
+              },
+              {
+                "unidad": "Capítulo 7",
+                "pasaje": "le cerró la mano en el cuello"
+              },
+              {
+                "unidad": "El se fue",
+                "pasaje": "dejarle el juguete que traía"
+              }
+            ]
+          },
+          {
+            "id": "C06.2",
+            "lectura": "La responsabilidad hacia Liliana convive con la necesidad de salir.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael",
+              "Liliana"
+            ],
+            "peso": "medio",
+            "nacida_en": "Capítulo 8",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 8",
+                "pasaje": "Tardaste más en llegar hoy; Justo voy ya"
+              },
+              {
+                "unidad": "Capítulo 11",
+                "pasaje": "M-mi mamá me marcó"
+              },
+              {
+                "unidad": "Capítulo 12",
+                "pasaje": "No puedo ir a casa"
+              }
+            ]
+          },
+          {
+            "id": "C06.3",
+            "lectura": "La culpa interviene, sin prueba de que ordene por sí sola la salida.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael"
+            ],
+            "peso": "bajo",
+            "nacida_en": "Capítulo 8",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 8",
+                "pasaje": "La culpa lo azotó; ERES UN ESTORBO"
+              },
+              {
+                "unidad": "Capítulo 11",
+                "pasaje": "Vámonos juntos"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C07",
+        "pregunta": "¿Cuándo ve Óscar a Ismael y cuándo lo convierte en su entrada?",
+        "tipo": "personaje",
+        "personaje": [
+          "Óscar",
+          "Ismael"
+        ],
+        "peso": "alto",
+        "nacida_en": "Capítulo 2",
+        "estado": "viva",
+        "anclajes": [
+          "Capítulo 2",
+          "Capítulo 5",
+          "Ser o no ser",
+          "Capítulo 8",
+          "Capítulo 11",
+          "Prólogo"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "Óscar entra al círculo de la fiesta acompañado por Lizbeth. Ismael se va solo."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C07.1",
+            "lectura": "La aspiración social vuelve sesgada y selectiva la lectura de su amigo.",
+            "tipo": "personaje",
+            "personaje": [
+              "Óscar"
+            ],
+            "peso": "alto",
+            "nacida_en": "Capítulo 2",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 2",
+                "pasaje": "Destinado a ser un personaje terciario"
+              },
+              {
+                "unidad": "Capítulo 5",
+                "pasaje": "¿Cómo se supone que me cuele si tú no vas?"
+              },
+              {
+                "unidad": "Ser o no ser",
+                "pasaje": "Si no podía ser popular, al menos podía ser útil"
+              }
+            ]
+          },
+          {
+            "id": "C07.2",
+            "lectura": "La lealtad es real y compite con el deseo de pertenecer.",
+            "tipo": "personaje",
+            "personaje": [
+              "Óscar",
+              "Ismael"
+            ],
+            "peso": "alto",
+            "nacida_en": "Capítulo 2",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 2",
+                "pasaje": "Amigo, gracias; el juego es oro puro"
+              },
+              {
+                "unidad": "Capítulo 8",
+                "pasaje": "Amigo! Creí que no llegarías"
+              },
+              {
+                "unidad": "Ser o no ser",
+                "pasaje": "Iré a ver cómo está Ismael"
+              },
+              {
+                "unidad": "Capítulo 11",
+                "pasaje": "Lizbeth dijo que podemos quedarnos a dormir aquí"
+              }
+            ]
+          },
+          {
+            "id": "C07.3",
+            "lectura": "La inmovilidad de JR podría prolongar la dificultad para atender dos demandas a la vez.",
+            "tipo": "personaje",
+            "personaje": [
+              "Óscar"
+            ],
+            "peso": "medio",
+            "nacida_en": "Prólogo",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Prólogo",
+                "pasaje": "Es hora de aferrarse al protocolo; Es mi amigo"
+              },
+              {
+                "unidad": "Capítulo 11",
+                "pasaje": "Sabes, creo que…"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C08",
+        "pregunta": "¿A quién ayuda Lizbeth a entrar y a quién deja hablar?",
+        "tipo": "personaje",
+        "personaje": [
+          "Lizbeth",
+          "Anna",
+          "Óscar"
+        ],
+        "peso": "alto",
+        "nacida_en": "Capítulo 3",
+        "estado": "viva",
+        "anclajes": [
+          "Capítulo 3",
+          "Capítulo 10",
+          "Capítulo 11",
+          "Capítulo 5",
+          "Ser o no ser",
+          "Capítulo 2"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "Lizbeth impulsa la invitación, introduce a Óscar en su círculo y vuelve a la fiesta con él."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C08.1",
+            "lectura": "Su mediación da entrada e interrumpe conversaciones delicadas.",
+            "tipo": "personaje",
+            "personaje": [
+              "Lizbeth"
+            ],
+            "peso": "alto",
+            "nacida_en": "Capítulo 3",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 3",
+                "pasaje": "si haces el ridículo, yo haré uno peor"
+              },
+              {
+                "unidad": "Capítulo 10",
+                "pasaje": "ANNA"
+              },
+              {
+                "unidad": "Capítulo 11",
+                "pasaje": "Sabes, creo que…; Tienes que venir ya"
+              }
+            ]
+          },
+          {
+            "id": "C08.2",
+            "lectura": "Su interés por Óscar se afirma en gestos de bajo perfil e intervenciones de grupo.",
+            "tipo": "personaje",
+            "personaje": [
+              "Lizbeth",
+              "Óscar"
+            ],
+            "peso": "medio",
+            "nacida_en": "Capítulo 3",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 3",
+                "pasaje": "riendo, genuinamente"
+              },
+              {
+                "unidad": "Capítulo 5",
+                "pasaje": "un gesto mínimo"
+              },
+              {
+                "unidad": "Ser o no ser",
+                "pasaje": "¿Me has estado ghosteando?"
+              },
+              {
+                "unidad": "Capítulo 11",
+                "pasaje": "un beso en la mejilla"
+              }
+            ]
+          },
+          {
+            "id": "C08.3",
+            "lectura": "La atención de Óscar a Kyle permite leer celos, sin agotar su intención al irse.",
+            "tipo": "personaje",
+            "personaje": [
+              "Óscar"
+            ],
+            "peso": "bajo",
+            "nacida_en": "Ser o no ser",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Ser o no ser",
+                "pasaje": "Los miró de reojo; Hace rato le llevé un trago"
+              }
+            ]
+          },
+          {
+            "id": "C08.4",
+            "lectura": "Los audífonos marcan un límite de participación cuyo motivo queda fuera de escena.",
+            "tipo": "personaje",
+            "personaje": [
+              "Lizbeth"
+            ],
+            "peso": "medio",
+            "nacida_en": "Capítulo 2",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 2",
+                "pasaje": "nadie jamás había visto encendidos"
+              },
+              {
+                "unidad": "Ser o no ser",
+                "pasaje": "¡QUE CON ESO NO SE METAN!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C09",
+        "pregunta": "¿Qué pide Anna en el momento en que propone irse?",
+        "tipo": "personaje",
+        "personaje": [
+          "Anna",
+          "Ismael"
+        ],
+        "peso": "alto",
+        "nacida_en": "Capítulo 11",
+        "estado": "viva",
+        "anclajes": [
+          "Capítulo 3",
+          "Capítulo 10",
+          "Capítulo 11"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "Anna se queda en el sofá e Ismael sale a solas. No hay salida compartida esa noche."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C09.1",
+            "lectura": "Anna atiende al malestar del chico y se adelanta a su elección en el beso.",
+            "tipo": "personaje",
+            "personaje": [
+              "Anna",
+              "Ismael"
+            ],
+            "peso": "alto",
+            "nacida_en": "Capítulo 11",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 3",
+                "pasaje": "SOLO SI QUIERES IR"
+              },
+              {
+                "unidad": "Capítulo 10",
+                "pasaje": "para que la pasaras bien"
+              },
+              {
+                "unidad": "Capítulo 11",
+                "pasaje": "El primer instinto fue retroceder; Es por mis padres"
+              }
+            ]
+          },
+          {
+            "id": "C09.2",
+            "lectura": "La invitación afectiva cobra más fuerza para quien la oye que para quien puede sostenerla.",
+            "tipo": "personaje",
+            "personaje": [
+              "Anna",
+              "Ismael"
+            ],
+            "peso": "medio",
+            "nacida_en": "Capítulo 11",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 10",
+                "pasaje": "él ya no vive aquí"
+              },
+              {
+                "unidad": "Capítulo 11",
+                "pasaje": "Vámonos juntos; antes de caer dormida"
+              }
+            ]
+          },
+          {
+            "id": "C09.3",
+            "lectura": "La propuesta podría ser un plan meditado, con respaldo débil.",
+            "tipo": "historia",
+            "personaje": [
+              "Anna"
+            ],
+            "peso": "bajo",
+            "nacida_en": "Capítulo 11",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 11",
+                "pasaje": "Irse; tu familia es un asco como la mía"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C10",
+        "pregunta": "¿Cuándo deja de servir la imagen de una casa alternativa?",
+        "tipo": "personaje",
+        "personaje": [
+          "Ismael",
+          "Óscar",
+          "Bernadette"
+        ],
+        "peso": "alto",
+        "nacida_en": "Capítulo 8",
+        "estado": "viva",
+        "anclajes": [
+          "Capítulo 5",
+          "Capítulo 8",
+          "Capítulo 9",
+          "Capítulo 6",
+          "Capítulo 10"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "Los dos chicos llegan a la fiesta; Bernadette se retira en su coche."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C10.1",
+            "lectura": "La casa permite refugio momentáneo y obliga a estar en alerta de otras maneras.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael",
+              "Bernadette"
+            ],
+            "peso": "alto",
+            "nacida_en": "Capítulo 8",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 5",
+                "pasaje": "¿Necesitas que te acerquemos?"
+              },
+              {
+                "unidad": "Capítulo 8",
+                "pasaje": "¡Ishmael, cariño!; se le borró la sonrisa"
+              },
+              {
+                "unidad": "Capítulo 9",
+                "pasaje": "¿podrías mirar al frente?"
+              }
+            ]
+          },
+          {
+            "id": "C10.2",
+            "lectura": "Óscar parece amortiguar el malestar de su madre al abreviar lo que cuenta y cambiar de tema.",
+            "tipo": "personaje",
+            "personaje": [
+              "Óscar",
+              "Bernadette"
+            ],
+            "peso": "medio",
+            "nacida_en": "Capítulo 8",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 8",
+                "pasaje": "otro mes en venir"
+              },
+              {
+                "unidad": "Capítulo 9",
+                "pasaje": "estudié lo suficiente"
+              }
+            ]
+          },
+          {
+            "id": "C10.3",
+            "lectura": "La ausencia del marido puede pesar, con respaldo limitado para una causa única de la ebriedad.",
+            "tipo": "historia",
+            "personaje": [
+              "Bernadette"
+            ],
+            "peso": "bajo",
+            "nacida_en": "Capítulo 8",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 8",
+                "pasaje": "camas frías; otro mes en venir"
+              },
+              {
+                "unidad": "Capítulo 9",
+                "pasaje": "pónganse límites"
+              }
+            ]
+          },
+          {
+            "id": "C10.4",
+            "lectura": "Curiosidad y pertenencia explican el cambio de trato con el alcohol mejor que una sola motivación.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael"
+            ],
+            "peso": "medio",
+            "nacida_en": "Capítulo 10",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 6",
+                "pasaje": "¿Comprar cerveza? Ni loco"
+              },
+              {
+                "unidad": "Capítulo 10",
+                "pasaje": "¿No notarán que faltan?; una, dos, tres veces más"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C11",
+        "pregunta": "¿Qué relación abre «Estrellas» entre ser visto y ser leído?",
+        "tipo": "personaje",
+        "personaje": [
+          "Alondra"
+        ],
+        "peso": "alto",
+        "nacida_en": "Estrellas",
+        "estado": "viva",
+        "anclajes": [
+          "Estrellas",
+          "Capítulo 3",
+          "Ser o no ser",
+          "Postre y café descafeinado",
+          "Capítulo 2"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "Alondra reelabora en su diario el episodio del poema leído en clase."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C11.1",
+            "lectura": "Diferencia el gesto defensivo de reír y la intimidad real de reír en compañía.",
+            "tipo": "personaje",
+            "personaje": [
+              "Alondra"
+            ],
+            "peso": "alto",
+            "nacida_en": "Estrellas",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Estrellas",
+                "pasaje": "Se rieron conmigo, no de mi; haciendo autopsia a mis pensamientos"
+              },
+              {
+                "unidad": "Capítulo 3",
+                "pasaje": "Se partieron de la risa"
+              },
+              {
+                "unidad": "Ser o no ser",
+                "pasaje": "las risas, por fin, sonaron genuinas"
+              }
+            ]
+          },
+          {
+            "id": "C11.2",
+            "lectura": "La sonrisa y el diario permiten volver a regular la lectura de su intimidad.",
+            "tipo": "personaje",
+            "personaje": [
+              "Alondra"
+            ],
+            "peso": "medio",
+            "nacida_en": "Estrellas",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Estrellas",
+                "pasaje": "que si te ríes primero; pero igual suena a mi"
+              },
+              {
+                "unidad": "Postre y café descafeinado",
+                "pasaje": "Es que…"
+              },
+              {
+                "unidad": "Capítulo 2",
+                "pasaje": "nadie jamás había visto encendidos"
+              }
+            ]
+          },
+          {
+            "id": "C11.3",
+            "lectura": "El dolor que empieza a ceder puede remitir a un episodio preciso todavía abierto.",
+            "tipo": "historia",
+            "personaje": [
+              "Alondra"
+            ],
+            "peso": "bajo",
+            "nacida_en": "Estrellas",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Estrellas",
+                "pasaje": "Comienza a doler menos"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C12",
+        "pregunta": "¿Quién es Sara cuando el semáforo le asigna un color?",
+        "tipo": "historia",
+        "personaje": [
+          "Sara",
+          "chica del cruce",
+          "Emmanuel",
+          "El Señor"
+        ],
+        "peso": "medio",
+        "nacida_en": "Rojo, verde y amarillo.",
+        "estado": "viva",
+        "anclajes": [
+          "Rojo, verde y amarillo.",
+          "Capítulo 13"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "La chica golpea la defensa, llega a la acera y se defiende ante el hombre. Su identificación queda abierta."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C12.1",
+            "lectura": "El amarillo recoge un margen breve de decisión frente a la necesidad de vender.",
+            "tipo": "personaje",
+            "personaje": [
+              "Sara"
+            ],
+            "peso": "medio",
+            "nacida_en": "Rojo, verde y amarillo.",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Rojo, verde y amarillo.",
+                "pasaje": "competir por unos cuantos pesos; el amarillo es ella"
+              },
+              {
+                "unidad": "Capítulo 13",
+                "pasaje": "justo el semáforo cambió a verde"
+              }
+            ]
+          },
+          {
+            "id": "C12.2",
+            "lectura": "La chica de la avenida puede ser Sara por la rima material entre las escenas.",
+            "tipo": "historia",
+            "personaje": [
+              "Sara",
+              "chica del cruce"
+            ],
+            "peso": "medio",
+            "nacida_en": "Capítulo 13",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Rojo, verde y amarillo.",
+                "pasaje": "En Massaul; Los semáforos seguían trabajando"
+              },
+              {
+                "unidad": "Capítulo 13",
+                "pasaje": "Una mendiga; la defensa de un automóvil"
+              }
+            ]
+          },
+          {
+            "id": "C12.3",
+            "lectura": "Identificar al hombre con Emmanuel o El Señor exige evidencia que todavía falta.",
+            "tipo": "historia",
+            "personaje": [
+              "Emmanuel",
+              "El Señor"
+            ],
+            "peso": "bajo",
+            "nacida_en": "Capítulo 13",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Rojo, verde y amarillo.",
+                "pasaje": "como el rostro de Emmanuel; El Señor"
+              },
+              {
+                "unidad": "Capítulo 13",
+                "pasaje": "un hombre bajo y corpulento"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C13",
+        "pregunta": "¿En qué se convierte la ayuda de Carla y Esteban cuando tiene un precio?",
+        "tipo": "personaje",
+        "personaje": [
+          "Carla",
+          "Esteban",
+          "Ismael"
+        ],
+        "peso": "alto",
+        "nacida_en": "Capítulo 12",
+        "estado": "viva",
+        "anclajes": [
+          "Capítulo 12",
+          "Capítulo 2",
+          "Prólogo",
+          "Capítulo 13"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "La pareja se lleva a Ismael. Esteban lo deja en Massaul y le da la dirección de su abuela."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C13.1",
+            "lectura": "El cuidado y la temeridad coexisten; Ismael vuelve verificable su amenaza con la matrícula.",
+            "tipo": "personaje",
+            "personaje": [
+              "Carla",
+              "Esteban",
+              "Ismael"
+            ],
+            "peso": "alto",
+            "nacida_en": "Capítulo 12",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 12",
+                "pasaje": "corazón; D-SU4-205; Entra de una maldita vez"
+              },
+              {
+                "unidad": "Capítulo 2",
+                "pasaje": "mandar a traer a sus papás"
+              },
+              {
+                "unidad": "Prólogo",
+                "pasaje": "derecho a guardar silencio"
+              }
+            ]
+          },
+          {
+            "id": "C13.2",
+            "lectura": "La relación con el chico cambia el mínimo cuidado que Esteban considera deberle.",
+            "tipo": "personaje",
+            "personaje": [
+              "Carla",
+              "Esteban"
+            ],
+            "peso": "medio",
+            "nacida_en": "Capítulo 13",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 12",
+                "pasaje": "No puedes venir con nosotros"
+              },
+              {
+                "unidad": "Capítulo 13",
+                "pasaje": "nuestro hijo dormido; ¡N-no soy como tú!; la dirección de mi abuela"
+              }
+            ]
+          },
+          {
+            "id": "C13.3",
+            "lectura": "La dirección puede posibilitar un refugio, sin prueba de duración o compromiso paternal.",
+            "tipo": "historia",
+            "personaje": [
+              "Esteban",
+              "Ismael"
+            ],
+            "peso": "bajo",
+            "nacida_en": "Capítulo 13",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 13",
+                "pasaje": "enfréntalo como hombre; Suerte, niño"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C14",
+        "pregunta": "¿Qué hace una segunda familia en el mismo tramo del camino?",
+        "tipo": "historia",
+        "personaje": [
+          "Florinda",
+          "Daniel",
+          "Alejandro",
+          "Carla",
+          "Esteban"
+        ],
+        "peso": "alto",
+        "nacida_en": "COSTO DE ENTRADA",
+        "estado": "viva",
+        "anclajes": [
+          "COSTO DE ENTRADA",
+          "Capítulo 13",
+          "Capítulo 12",
+          "Capítulo 9",
+          "Capítulo 1",
+          "Capítulo 7"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "El capítulo 13 muestra un choque ya ocurrido. El relato deja sin nombrar a sus ocupantes."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C14.1",
+            "lectura": "El corte sugiere que la camioneta familiar del accidente es la del interludio.",
+            "tipo": "historia",
+            "personaje": [
+              "Florinda",
+              "Daniel",
+              "Alejandro"
+            ],
+            "peso": "alto",
+            "nacida_en": "Capítulo 13",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "COSTO DE ENTRADA",
+                "pasaje": "letrero que anunciaba la distancia restante a Massaul; ¡Cuidado!"
+              },
+              {
+                "unidad": "Capítulo 13",
+                "pasaje": "una camioneta familiar se estrelló"
+              }
+            ]
+          },
+          {
+            "id": "C14.2",
+            "lectura": "El viaje familiar contrapone intención protectora y conducta de los adultos al volante.",
+            "tipo": "personaje",
+            "personaje": [
+              "Florinda",
+              "Daniel",
+              "Carla",
+              "Esteban"
+            ],
+            "peso": "medio",
+            "nacida_en": "COSTO DE ENTRADA",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "COSTO DE ENTRADA",
+                "pasaje": "por Alejandro; Reunión, firmar, volver"
+              },
+              {
+                "unidad": "Capítulo 12",
+                "pasaje": "N-no me dejas concent…"
+              },
+              {
+                "unidad": "Capítulo 9",
+                "pasaje": "¿podrías mirar al frente?"
+              }
+            ]
+          },
+          {
+            "id": "C14.3",
+            "lectura": "Los dos Alejandros podrían confundirse por el nombre y el reporte; sus familias los distinguen con fuerza.",
+            "tipo": "historia",
+            "personaje": [
+              "Alejandro",
+              "Ismael"
+            ],
+            "peso": "bajo",
+            "nacida_en": "COSTO DE ENTRADA",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 1",
+                "pasaje": "otro reporte"
+              },
+              {
+                "unidad": "Capítulo 7",
+                "pasaje": "¿Alejandro?"
+              },
+              {
+                "unidad": "COSTO DE ENTRADA",
+                "pasaje": "se ganó un nuevo reporte"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "C15",
+        "pregunta": "¿Qué se cierra cuando Ismael entiende dónde está?",
+        "tipo": "personaje",
+        "personaje": [
+          "Ismael"
+        ],
+        "peso": "alto",
+        "nacida_en": "Capítulo 11",
+        "estado": "viva",
+        "anclajes": [
+          "Capítulo 11",
+          "Capítulo 12",
+          "Capítulo 13"
+        ],
+        "cierres": {
+          "evento": {
+            "estado": "cerrada",
+            "detalle": "Ismael confirma su llegada a Massaul. Su próximo destino y la razón dominante de su pregunta siguen abiertos."
+          },
+          "lectura": {
+            "estado": "viva",
+            "detalle": "Las ramas siguen distinguiéndose por su respaldo y alcance."
+          }
+        },
+        "ramas": [
+          {
+            "id": "C15.1",
+            "lectura": "La decisión de salir antecede a la comprensión de la escala del traslado.",
+            "tipo": "historia",
+            "personaje": [
+              "Ismael"
+            ],
+            "peso": "alto",
+            "nacida_en": "Capítulo 11",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 11",
+                "pasaje": "la oscuridad se comía más rápido la luz"
+              },
+              {
+                "unidad": "Capítulo 12",
+                "pasaje": "¿A dónde se dirigen ustedes?"
+              },
+              {
+                "unidad": "Capítulo 13",
+                "pasaje": "confirmó: estaba en Massaul"
+              }
+            ]
+          },
+          {
+            "id": "C15.2",
+            "lectura": "La pregunta puede revisar qué quería decidir y qué consiguió mediante la amenaza.",
+            "tipo": "personaje",
+            "personaje": [
+              "Ismael"
+            ],
+            "peso": "medio",
+            "nacida_en": "Capítulo 13",
+            "estado": "viva",
+            "solida": false,
+            "anclajes": [
+              {
+                "unidad": "Capítulo 11",
+                "pasaje": "¿debería irme?"
+              },
+              {
+                "unidad": "Capítulo 12",
+                "pasaje": "N-necesito de su ayuda"
+              },
+              {
+                "unidad": "Capítulo 13",
+                "pasaje": "cumplí con lo que pediste; ¿Qué carajo hice?"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "criterio": "El cierre de evento corresponde a lo ocurrido. La lectura sigue viva donde queda abierta su causa, su sentido o su alcance. Ninguna rama cumple la condición de un anclaje fuera de Parte 1."
+  },
+  "informado": {
+    "preguntas": [
+      {
+        "id": "I01",
+        "tipo": "personaje",
+        "personaje_principal": "Margaret",
+        "pregunta": "¿Qué sostiene Margaret cuando impide que se lleven a sus hijos?",
+        "estado": "viva",
+        "ramas": [
+          "I01A",
+          "I01B"
+        ]
+      },
+      {
+        "id": "I02",
+        "tipo": "personaje",
+        "personaje_principal": "Ismael",
+        "pregunta": "¿Por qué Ismael cubre las marcas y deja a Liliana arriba?",
+        "estado": "viva",
+        "ramas": [
+          "I02A",
+          "I02B"
+        ]
+      },
+      {
+        "id": "I03",
+        "tipo": "historia",
+        "personaje_principal": "Esteban",
+        "pregunta": "¿Qué clase de ayuda acaba prestando Esteban?",
+        "estado": "viva",
+        "ramas": [
+          "I03A",
+          "I03B"
+        ]
+      },
+      {
+        "id": "I04",
+        "tipo": "historia",
+        "personaje_principal": "Alejandro",
+        "pregunta": "¿Qué hizo Alejandro en la otra colisión?",
+        "estado": "viva",
+        "ramas": [
+          "I04A",
+          "I04B"
+        ]
+      },
+      {
+        "id": "I05",
+        "tipo": "personaje",
+        "personaje_principal": "Sara",
+        "pregunta": "¿Por qué Sara pide precisión y se reserva el destino?",
+        "estado": "viva",
+        "ramas": [
+          "I05A",
+          "I05B"
+        ]
+      },
+      {
+        "id": "I06",
+        "tipo": "historia",
+        "personaje_principal": "Ismael",
+        "pregunta": "¿Qué parentesco está intentando aclarar Ismael al final del cumpleaños?",
+        "estado": "viva",
+        "ramas": [
+          "I06A",
+          "I06B"
+        ]
+      },
+      {
+        "id": "I07",
+        "tipo": "personaje",
+        "personaje_principal": "Ismael",
+        "pregunta": "¿Por qué Ismael admite cercanía y vacila en darla por entendida?",
+        "estado": "viva",
+        "ramas": [
+          "I07A",
+          "I07B"
+        ]
+      },
+      {
+        "id": "I08",
+        "tipo": "personaje",
+        "personaje_principal": "Alondra",
+        "pregunta": "¿Por qué Alondra hace de la escritura un refugio y la lleva a una casa donde pueden leerla?",
+        "estado": "viva",
+        "ramas": [
+          "I08A",
+          "I08B"
+        ]
+      },
+      {
+        "id": "I09",
+        "tipo": "personaje",
+        "personaje_principal": "Óscar",
+        "pregunta": "¿Qué le permite a Óscar ver lo que Ismael le oculta?",
+        "estado": "viva",
+        "ramas": [
+          "I09A",
+          "I09B"
+        ]
+      },
+      {
+        "id": "I10",
+        "tipo": "historia",
+        "personaje_principal": "Ismael",
+        "pregunta": "¿Qué puede estar nombrando «el verdadero líder» en el prólogo?",
+        "estado": "viva",
+        "ramas": [
+          "I10A",
+          "I10B",
+          "I10C"
+        ]
+      },
+      {
+        "id": "I11",
+        "tipo": "historia",
+        "personaje_principal": "Héctor",
+        "pregunta": "¿Qué se puede afirmar del poder con que Héctor llega a la comisaría?",
+        "estado": "viva",
+        "ramas": [
+          "I11A",
+          "I11B"
+        ]
+      }
+    ],
+    "ramas": [
+      {
+        "id": "I01A",
+        "pregunta_id": "I01",
+        "titulo": "La respuesta a corto plazo",
+        "tipo": "personaje",
+        "personaje_principal": "Margaret",
+        "peso": "alto",
+        "nacida_en": "El se fue",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "El se fue",
+            "evidencia": "Irene pide que al menos El curse primaria tras la negativa de Margaret."
+          },
+          {
+            "unidad": "Efímera esperanza",
+            "evidencia": "Margaret aparta de la calle a Ismael, lo pellizca y compra el helado que acaba en el suelo."
+          },
+          {
+            "unidad": "14 · Zona caliente",
+            "evidencia": "Margaret espera que sea Ismael al teléfono y culpa a Héctor."
+          },
+          {
+            "unidad": "24",
+            "evidencia": "Óscar le dice a Ismael que Margaret se fue de casa con Liliana."
+          },
+          {
+            "unidad": "40 · 1ᵉʳᵃ Visita",
+            "evidencia": "Muriel cuenta que Irene halló a las dos viviendo casi en la calle y avisó al DIF."
+          }
+        ],
+        "solida": true,
+        "justificacion": "La salida de Margaret concreta un acto de protección urgente y el relato de Muriel determina en qué fracasó."
+      },
+      {
+        "id": "I01B",
+        "pregunta_id": "I01",
+        "titulo": "El lugar de madre bajo amenaza",
+        "tipo": "personaje",
+        "personaje_principal": "Margaret",
+        "peso": "medio",
+        "nacida_en": "El se fue",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "El se fue",
+            "evidencia": "¡Son mis hijos! ¡MÍOS!"
+          },
+          {
+            "unidad": "7 · PELIGRO",
+            "evidencia": "Invoca el respeto a la madre y le dice a Héctor que Ismael le levantó la voz."
+          },
+          {
+            "unidad": "14",
+            "evidencia": "Culpa a Héctor por la fuga mientras ignora quién la está escuchando."
+          }
+        ],
+        "solida": false,
+        "justificacion": "La defensa del estatus explica la reacción inicial, aunque no se declara el motivo."
+      },
+      {
+        "id": "I02A",
+        "pregunta_id": "I02",
+        "titulo": "Mantenerse como la persona que puede volver",
+        "tipo": "personaje",
+        "personaje_principal": "Ismael",
+        "peso": "alto",
+        "nacida_en": "8 · Almas inocentes",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "8 · Almas inocentes",
+            "evidencia": "Le mira las muñecas a Liliana, se disculpa, la acuesta y usa la bufanda para cubrirse el cuello."
+          },
+          {
+            "unidad": "15 · Me disculpo",
+            "evidencia": "Teme que la policía los separe y dice que debe regresar."
+          },
+          {
+            "unidad": "40 · 1ᵉʳᵃ Visita",
+            "evidencia": "Agradece a Herecio y Muriel que hayan cuidado a Liliana y a Irene por el papel que desempeñó."
+          }
+        ],
+        "solida": true,
+        "justificacion": "El 15 explica un miedo que había quedado implícito. El 40 cambia el resultado que el muchacho daba por seguro."
+      },
+      {
+        "id": "I02B",
+        "pregunta_id": "I02",
+        "titulo": "Necesitar que alguien le tome el relevo",
+        "tipo": "personaje",
+        "personaje_principal": "Ismael",
+        "peso": "medio",
+        "nacida_en": "8 · Almas inocentes",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "8 · Almas inocentes",
+            "evidencia": "Lili le regala una bufanda, él dice que está bien y la arropa."
+          },
+          {
+            "unidad": "15 · Me disculpo",
+            "evidencia": "Sara le dice «Puedes llorar» y se le desarma la compostura."
+          },
+          {
+            "unidad": "40 · 1ᵉʳᵃ Visita",
+            "evidencia": "Liliana corrige «Tu padre» en la conversación sobre Marco."
+          }
+        ],
+        "solida": false,
+        "justificacion": "El contraste entre cuidadores se sostiene. La motivación en su cuarto queda por inferir."
+      },
+      {
+        "id": "I03A",
+        "pregunta_id": "I03",
+        "titulo": "Un traslado pactado y una entrega incompleta",
+        "tipo": "historia",
+        "personaje_principal": "Esteban",
+        "peso": "alto",
+        "nacida_en": "12 · …205",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "12 · …205",
+            "evidencia": "Esteban acepta llevarlo tras escuchar las placas y la amenaza de denuncia."
+          },
+          {
+            "unidad": "13 · Massaul",
+            "evidencia": "Le da la dirección de su abuela y le impone silencio sobre quién lo trajo."
+          },
+          {
+            "unidad": "17",
+            "evidencia": "Al enterarse de que Ismael sigue con su abuela, aplaza su próximo paso por Massaul a «Dos semanas y media»."
+          }
+        ],
+        "solida": true,
+        "justificacion": "La llamada del 17 deja establecido que el viaje de ida y la llegada a la dirección no implican una solución pronta de regreso."
+      },
+      {
+        "id": "I03B",
+        "pregunta_id": "I03",
+        "titulo": "Una versión preparada para que alguien lo reciba",
+        "tipo": "historia",
+        "personaje_principal": "Esteban",
+        "peso": "medio",
+        "nacida_en": "13 · Massaul",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "13 · Massaul",
+            "evidencia": "Dice que avisó a la abuela que Ismael era «hijo de una amiga de mamá»."
+          },
+          {
+            "unidad": "14",
+            "evidencia": "Fernanda supone que se llama Jaimito y que viene de Dankiro."
+          },
+          {
+            "unidad": "17",
+            "evidencia": "Fernanda ya sabe que el nieto fue Esteban y acoge una segunda versión."
+          }
+        ],
+        "solida": false,
+        "justificacion": "El aviso facilita la entrada. No se puede reconstruir del todo la intención o la fuente de cada dato."
+      },
+      {
+        "id": "I04A",
+        "pregunta_id": "I04",
+        "titulo": "Una responsabilidad que el niño vuelve absoluta",
+        "tipo": "historia",
+        "personaje_principal": "Alejandro",
+        "peso": "alto",
+        "nacida_en": "COSTO DE ENTRADA",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "COSTO DE ENTRADA",
+            "evidencia": "Tras la patada al asiento, Daniel gira el torso, Florinda ve el peligro y grita «¡Cuidado!»."
+          },
+          {
+            "unidad": "13 · Massaul",
+            "evidencia": "Los viajeros pasan al lado de una camioneta familiar colisionada contra una plataforma."
+          },
+          {
+            "unidad": "Otrora",
+            "evidencia": "Alejandro se dice huérfano y responde «Los maté» cuando Ismael le pregunta por lo ocurrido a sus padres."
+          }
+        ],
+        "solida": true,
+        "justificacion": "La escena posterior asigna responsabilidad en primera persona a partir de una cadena causal ya dispuesta. No tiene fuerza de peritaje."
+      },
+      {
+        "id": "I04B",
+        "pregunta_id": "I04",
+        "titulo": "Una intervención posterior o deliberada",
+        "tipo": "historia",
+        "personaje_principal": "Alejandro",
+        "peso": "bajo",
+        "nacida_en": "COSTO DE ENTRADA",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "COSTO DE ENTRADA",
+            "evidencia": "Corte de escena antes del impacto."
+          },
+          {
+            "unidad": "38",
+            "evidencia": "Marco dice «He visto a niños más chicos disparar un arma sin titubear» sin identificar al niño del recuerdo."
+          },
+          {
+            "unidad": "Otrora",
+            "evidencia": "Ismael espera un remate tras «Los maté» que no llega."
+          }
+        ],
+        "solida": false,
+        "justificacion": "No hay una segunda acción del niño documentada ni se establece que Marco se refiera a él."
+      },
+      {
+        "id": "I05A",
+        "pregunta_id": "I05",
+        "titulo": "Una reciprocidad administrada",
+        "tipo": "personaje",
+        "personaje_principal": "Sara",
+        "peso": "alto",
+        "nacida_en": "Rojo, verde y amarillo.",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "Rojo, verde y amarillo.",
+            "evidencia": "Sara baja de la bodega y piensa en el contacto de los conductores y en que El Señor la deja espiar."
+          },
+          {
+            "unidad": "13 · Massaul",
+            "evidencia": "Ismael piensa «Una mendiga» al verla."
+          },
+          {
+            "unidad": "15 · Me disculpo",
+            "evidencia": "Pide una disculpa, elige «renegada», ofrece una pregunta por otra y se presenta como Sara."
+          },
+          {
+            "unidad": "26",
+            "evidencia": "Explica por qué cambió de Sahara a Sara al llegar."
+          }
+        ],
+        "solida": true,
+        "justificacion": "La historia del nombre aclara la elección de palabras con que se presenta ante Ismael e ilumina el control de lo que cuenta."
+      },
+      {
+        "id": "I05B",
+        "pregunta_id": "I05",
+        "titulo": "Cuidar mediante información desigual",
+        "tipo": "personaje",
+        "personaje_principal": "Sara",
+        "peso": "medio",
+        "nacida_en": "Rojo, verde y amarillo.",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "15 · Me disculpo",
+            "evidencia": "Deja llorar a Ismael, aunque reserva una propuesta como último recurso."
+          },
+          {
+            "unidad": "29 · El final",
+            "evidencia": "Faltan prendas y una estudiante revela que Sara vendía cosas en la secundaria."
+          },
+          {
+            "unidad": "31",
+            "evidencia": "Julieta reconoce que nunca hubo comedor y menciona a «Un tal Julian»."
+          }
+        ],
+        "solida": false,
+        "justificacion": "Cierra una coartada sin establecer la intención dominante, la autoría de la sustracción ni el destino de Sara."
+      },
+      {
+        "id": "I06A",
+        "pregunta_id": "I06",
+        "titulo": "Una inferencia prematura de Ismael",
+        "tipo": "historia",
+        "personaje_principal": "Ismael",
+        "peso": "medio",
+        "nacida_en": "Postre y café descafeinado.",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "Postre y café descafeinado.",
+            "evidencia": "Ismael detiene a Alejandra al salir, pero el diálogo se omite."
+          },
+          {
+            "unidad": "36 · Diecisiete",
+            "evidencia": "Pregunta por una hermana y retrocede con «No exactamente. Creo que entendí mal»."
+          },
+          {
+            "unidad": "44",
+            "evidencia": "Alejandro se presenta como Montelara y distingue de la literalidad el uso del título de hijo."
+          },
+          {
+            "unidad": "51 · La dama dorada",
+            "evidencia": "Teressa usa «la primogénita de Marco»."
+          }
+        ],
+        "solida": false,
+        "justificacion": "El relato restituye la pregunta, sin demostrar la fuente de la inferencia ni que fuese falsa."
+      },
+      {
+        "id": "I06B",
+        "pregunta_id": "I06",
+        "titulo": "Una hermana de la que Alejandra aún no sabe",
+        "tipo": "historia",
+        "personaje_principal": "Ismael",
+        "peso": "bajo",
+        "nacida_en": "Postre y café descafeinado.",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "36 · Diecisiete",
+            "evidencia": "«Nunca he tenido una hermana… hasta donde se» y «Espero que sí»."
+          },
+          {
+            "unidad": "51 · La dama dorada",
+            "evidencia": "Teressa conoce a Marco y reconoce a Alejandra."
+          }
+        ],
+        "solida": false,
+        "justificacion": "La opacidad familiar hace posible la lectura, aunque el manuscrito no identifica a una hermana."
+      },
+      {
+        "id": "I07A",
+        "pregunta_id": "I07",
+        "titulo": "El cuerpo responde antes de que se entienda el vínculo",
+        "tipo": "personaje",
+        "personaje_principal": "Ismael",
+        "peso": "alto",
+        "nacida_en": "11 · Juntos no, solo",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "11 · Juntos no, solo",
+            "evidencia": "Impulso de retroceder ante el beso de Anna, sensación magnética, respuesta acerca de sus padres."
+          },
+          {
+            "unidad": "Todos los besos que me diste",
+            "evidencia": "Ismael dice «Somos… somos niños…» al detener el avance de Sara."
+          },
+          {
+            "unidad": "47",
+            "evidencia": "Ambos se frenan, se vuelven a acercar e Ismael retoma el beso con Alondra."
+          }
+        ],
+        "solida": false,
+        "justificacion": "La diferencia de agencia consta en las acciones. Qué miedo organiza la reacción sigue siendo hipótesis."
+      },
+      {
+        "id": "I07B",
+        "pregunta_id": "I07",
+        "titulo": "El nombre del vínculo como compromiso que se aprende",
+        "tipo": "personaje",
+        "personaje_principal": "Ismael",
+        "peso": "alto",
+        "nacida_en": "4 · ¿Cuál es tu problema? y El se fue",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "4 · ¿Cuál es tu problema? y El se fue",
+            "evidencia": "La frase que Ismael aplica a la popularidad reaparece en boca de El como espera de un amor que llegará sin darse cuenta."
+          },
+          {
+            "unidad": "26",
+            "evidencia": "Los besos con Sara se multiplican sin que ninguno diga qué significan."
+          },
+          {
+            "unidad": "47",
+            "evidencia": "Alondra pide una pregunta expresa antes de dar por constituida la pareja."
+          },
+          {
+            "unidad": "Nada es lo que parece",
+            "evidencia": "Ismael dice «Mi… novia» a Óscar y se pregunta en el Uber si le llegó lo que se le prometió hace tiempo."
+          }
+        ],
+        "solida": true,
+        "justificacion": "El acuerdo verbal de pareja resuelve su condición pública y la evocación explícita mantiene la duda sobre la certeza esperada."
+      },
+      {
+        "id": "I08A",
+        "pregunta_id": "I08",
+        "titulo": "Escribir para recobrar la última palabra",
+        "tipo": "personaje",
+        "personaje_principal": "Alondra",
+        "peso": "alto",
+        "nacida_en": "Estrellas",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "Estrellas",
+            "evidencia": "Una profesora lee en voz alta sin permiso y Alondra reelabora a solas lo vivido en verso."
+          },
+          {
+            "unidad": "48",
+            "evidencia": "Compra la libreta, defiende lo que escribe ante Alejandra, continúa en privado y abre con «No tengo comentario al respecto»."
+          }
+        ],
+        "solida": true,
+        "justificacion": "El retorno material al mismo gesto, negar acceso y volver a escribir, explica qué conserva al trasladar la escritura de una casa a otra."
+      },
+      {
+        "id": "I08B",
+        "pregunta_id": "I08",
+        "titulo": "Visibilidad a condición de poder editarla",
+        "tipo": "personaje",
+        "personaje_principal": "Alondra",
+        "peso": "medio",
+        "nacida_en": "Estrellas",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "Estrellas",
+            "evidencia": "Alondra explica el uso preventivo de la risa."
+          },
+          {
+            "unidad": "47",
+            "evidencia": "El encuadre de las fotografías excluye el lunar y ella se tensa ante el gesto de Ismael."
+          },
+          {
+            "unidad": "48",
+            "evidencia": "Usa el antebrazo para cubrir lo escrito mientras hay gente cerca."
+          }
+        ],
+        "solida": false,
+        "justificacion": "El paralelismo sustenta la lectura. El texto no dice que el mismo motivo gobierne todos los gestos."
+      },
+      {
+        "id": "I09A",
+        "pregunta_id": "I09",
+        "titulo": "Las preguntas que hace cuando deja de imaginarse en escena",
+        "tipo": "personaje",
+        "personaje_principal": "Óscar",
+        "peso": "alto",
+        "nacida_en": "8 · Almas inocentes",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "8 · Almas inocentes",
+            "evidencia": "Mira la bufanda desajustada y vuelve a la pantalla."
+          },
+          {
+            "unidad": "11 · Juntos no, solo",
+            "evidencia": "Le ofrece quedarse y el inicio de frase de Ismael queda interrumpido."
+          },
+          {
+            "unidad": "24",
+            "evidencia": "«Por favor amigo solo dime que estas bien». Ismael le explica por teléfono lo ocurrido en su casa antes de la fiesta."
+          }
+        ],
+        "solida": true,
+        "justificacion": "Los mensajes y la revelación posterior delimitan materialmente qué tardó en entender y qué pudo saber después."
+      },
+      {
+        "id": "I09B",
+        "pregunta_id": "I09",
+        "titulo": "El protocolo como vínculo que puede ejercer",
+        "tipo": "personaje",
+        "personaje_principal": "Óscar",
+        "peso": "alto",
+        "nacida_en": "Prólogo",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "Prólogo",
+            "evidencia": "Lee los derechos y se repite «Es mi amigo»."
+          },
+          {
+            "unidad": "Nada es lo que parece",
+            "evidencia": "Dice que ayudaría por la persona en riesgo, rechaza la oferta de un ascenso y describe su ingreso como idea de su padre."
+          }
+        ],
+        "solida": false,
+        "justificacion": "Las respuestas dejan establecido su desacuerdo con Ismael. Usar el papel formal para conservar la amistad sigue siendo una atribución."
+      },
+      {
+        "id": "I10A",
+        "pregunta_id": "I10",
+        "titulo": "El jefe a la vista y la autoridad que puede disputársela",
+        "tipo": "historia",
+        "personaje_principal": "Ismael",
+        "peso": "alto",
+        "nacida_en": "Prólogo",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "Prólogo",
+            "evidencia": "Leo «supuesto jefe» frente a Ismael «verdadero líder» desde la perspectiva de Óscar."
+          },
+          {
+            "unidad": "52 · Montelara",
+            "evidencia": "Leo ordena disparar; Rogelio cuestiona que esté a cargo y compromete a Ismael a poner orden."
+          },
+          {
+            "unidad": "Nada es lo que parece",
+            "evidencia": "La Abuja coopera para entregar a Leo y atribuye a «los de arriba» el encargo de proteger a los chicos."
+          }
+        ],
+        "solida": true,
+        "justificacion": "La autoridad repartida se hace observable y explica el doble título. La investidura y el conocimiento posterior de Óscar siguen abiertos."
+      },
+      {
+        "id": "I10B",
+        "pregunta_id": "I10",
+        "titulo": "La información que alguien le hizo llegar a Óscar",
+        "tipo": "historia",
+        "personaje_principal": "Ismael",
+        "peso": "medio",
+        "nacida_en": "Prólogo",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "Prólogo",
+            "evidencia": "Óscar llega al día siguiente de la captura ya convencido de su identificación."
+          },
+          {
+            "unidad": "Nada es lo que parece",
+            "evidencia": "Ismael le comunica «Leo, alias Sol» y una ubicación por medio de la Abuja."
+          }
+        ],
+        "solida": false,
+        "justificacion": "El puerto prueba la entrega del dato, sin completar cómo llegó Óscar a su conclusión."
+      },
+      {
+        "id": "I10C",
+        "pregunta_id": "I10",
+        "titulo": "Un nombre solar frente a una prueba de mando",
+        "tipo": "historia",
+        "personaje_principal": "Ismael",
+        "peso": "bajo",
+        "nacida_en": "Prólogo",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "Prólogo",
+            "evidencia": "Leo usa el alias Sol."
+          },
+          {
+            "unidad": "18",
+            "evidencia": "Sale el Sol invertido para Ismael."
+          },
+          {
+            "unidad": "52 · Montelara",
+            "evidencia": "El sol parece emerger por el oeste pasadas las cinco."
+          },
+          {
+            "unidad": "Nada es lo que parece",
+            "evidencia": "Ismael da a Óscar el alias de Leo y la Abuja dice «el Solecito»."
+          }
+        ],
+        "solida": false,
+        "justificacion": "La red de imágenes no acredita que en la Fiscalía alguien haya transferido el alias."
+      },
+      {
+        "id": "I11A",
+        "pregunta_id": "I11",
+        "titulo": "Un recurso disponible cuyo precio sigue fuera de campo",
+        "tipo": "historia",
+        "personaje_principal": "Héctor",
+        "peso": "medio",
+        "nacida_en": "Prólogo",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "Prólogo",
+            "evidencia": "Pedido de llamada a Héctor, abogado, fianza y rumores."
+          },
+          {
+            "unidad": "14",
+            "evidencia": "Héctor celebra que haya menos bocas que alimentar."
+          },
+          {
+            "unidad": "40 · 1ᵉʳᵃ Visita",
+            "evidencia": "Ismael llama adoptivo a su vínculo filial con Marco."
+          },
+          {
+            "unidad": "43",
+            "evidencia": "Usa «Hijo de Marco Montelara» ante el entorno del alcalde."
+          }
+        ],
+        "solida": false,
+        "justificacion": "El contraste de los dos padres sostiene la pregunta sobre a quién convoca. Faltan el móvil del llamado y el mecanismo de la fianza."
+      },
+      {
+        "id": "I11B",
+        "pregunta_id": "I11",
+        "titulo": "Una intervención de San Zenaro o de otra red",
+        "tipo": "historia",
+        "personaje_principal": "Héctor",
+        "peso": "bajo",
+        "nacida_en": "Prólogo",
+        "estado": "viva",
+        "anclajes": [
+          {
+            "unidad": "7 · PELIGRO",
+            "evidencia": "Reloj de oro en la sala."
+          },
+          {
+            "unidad": "HADO",
+            "evidencia": "Parte de Amado Requema con copia al alcalde y varias personas de Dankiro que salen libres."
+          },
+          {
+            "unidad": "46",
+            "evidencia": "Leo atribuye a San Zenaro la muerte de Marco."
+          }
+        ],
+        "solida": false,
+        "justificacion": "Ningún anclaje liga a Héctor con San Zenaro, con quien resuelve la fianza ni con los detenidos del parte."
+      }
+    ],
+    "cierres_retrospectivos": [
+      {
+        "pregunta_id": "I01",
+        "unidad": "24 y 40",
+        "cierra": "Margaret se marchó con Liliana y perdió la custodia poco después; la niña fue adoptada tras la intervención de Irene.",
+        "sigue_abierto": "El peso relativo de cuidado, control, miedo y vergüenza en 2007 y 2017."
+      },
+      {
+        "pregunta_id": "I02",
+        "unidad": "40",
+        "cierra": "El reencuentro con Liliana y también con El desmiente que la separación equivalga a no volver a verlos.",
+        "sigue_abierto": "Cuánto modifica esa experiencia la idea de Ismael de que cuidar requiere estar presente."
+      },
+      {
+        "pregunta_id": "I03",
+        "unidad": "14 y 17",
+        "cierra": "La dirección conduce a Fernanda. Esteban dice que no podrá volver pronto a Massaul.",
+        "sigue_abierto": "Las razones exactas de Esteban y el origen de los detalles discordantes sobre el huésped."
+      },
+      {
+        "pregunta_id": "I05",
+        "unidad": "15, 26, 29 y 31",
+        "cierra": "La chica del semáforo es Sara, el hombre es Emmanuel y el nombre de origen de ella es Sahara. La historia del comedor queda desmentida.",
+        "sigue_abierto": "El destino de Sara, quién tomó la bufanda y la naturaleza del trato con Julian."
+      },
+      {
+        "pregunta_id": "I06",
+        "unidad": "32, 36 y 40",
+        "cierra": "Marco es el padre de Alejandra y figura paterna adoptiva para Ismael. En el cumpleaños diecisiete, Ismael pregunta cómo se llamaba la supuesta hermana de Alejandra.",
+        "sigue_abierto": "Qué oyó, qué entendió y si hay alguien real a quien nombra sin saberlo."
+      },
+      {
+        "pregunta_id": "I07",
+        "unidad": "47 y Nada es lo que parece",
+        "cierra": "Alondra e Ismael acuerdan ser pareja y él la presenta como novia ante Óscar.",
+        "sigue_abierto": "Qué siente Ismael, qué esperaba reconocer y cómo interpreta lo que ya comparte con ella."
+      },
+      {
+        "pregunta_id": "I09",
+        "unidad": "24",
+        "cierra": "Óscar sí escucha una explicación de la violencia en la casa y de la fuga en 2017.",
+        "sigue_abierto": "Qué efecto tuvo en su comprensión de la amistad y cómo adquiere lo que cree saber en el prólogo."
+      }
+    ],
+    "totales": {
+      "preguntas_vivas": 11,
+      "ramas_vivas": 23,
+      "ramas_solidas": 9,
+      "cierres_retrospectivos_parciales": 7
+    }
+  },
+  "ciego_ramas_normalizadas": [
+    {
+      "id": "C01.1",
+      "lectura": "Héctor moviliza poder reconocido, de procedencia y funcionamiento abiertos.",
+      "tipo": "historia",
+      "personaje": [
+        "Héctor"
+      ],
+      "peso": "alto",
+      "nacida_en": "Prólogo",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Prólogo",
+          "pasaje": "con gran calma; sobornos, favores"
+        },
+        {
+          "unidad": "Capítulo 7",
+          "pasaje": "reloj de oro"
+        }
+      ],
+      "personaje_principal": "Héctor"
+    },
+    {
+      "id": "C01.2",
+      "lectura": "La llamada como recurso necesario puede tensar su distancia frente a Héctor.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael"
+      ],
+      "peso": "medio",
+      "nacida_en": "Prólogo",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Prólogo",
+          "pasaje": "no lo veo desde hace tres años"
+        },
+        {
+          "unidad": "Capítulo 6",
+          "pasaje": "O… okay"
+        },
+        {
+          "unidad": "Capítulo 13",
+          "pasaje": "¡Nunca seré como tú!"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C01.3",
+      "lectura": "El nombre dirigido a Óscar puede ser una petición de reconocimiento afectivo.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael",
+        "Óscar"
+      ],
+      "peso": "bajo",
+      "nacida_en": "Prólogo",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Prólogo",
+          "pasaje": "queriendo dirigirse a su amigo; Es mi amigo"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C02.1",
+      "lectura": "Administra lo privado hasta que el cuerpo deja ver el coste.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael"
+      ],
+      "peso": "alto",
+      "nacida_en": "Capítulo 2",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 2",
+          "pasaje": "¡No!; no jure en vano"
+        },
+        {
+          "unidad": "Capítulo 4",
+          "pasaje": "un sollozo ahogado"
+        },
+        {
+          "unidad": "Capítulo 6",
+          "pasaje": "algo muy parecido a la gastritis"
+        },
+        {
+          "unidad": "Capítulo 8",
+          "pasaje": "¿por qué no lo estaría?"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C02.2",
+      "lectura": "Evita que otros conviertan su reserva en una decisión social o romántica.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael"
+      ],
+      "peso": "medio",
+      "nacida_en": "Capítulo 3",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 3",
+          "pasaje": "Intentaré checar de todos modos"
+        },
+        {
+          "unidad": "Capítulo 4",
+          "pasaje": "Prioridades, prioridades, amigo mío…"
+        },
+        {
+          "unidad": "Capítulo 9",
+          "pasaje": "A… a mí no me gustan"
+        },
+        {
+          "unidad": "Capítulo 11",
+          "pasaje": "extrañamente magnética"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C02.3",
+      "lectura": "El sollozo puede remitir a la discusión o activar el recuerdo de El.",
+      "tipo": "historia",
+      "personaje": [
+        "Ismael"
+      ],
+      "peso": "bajo",
+      "nacida_en": "Capítulo 4",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 4",
+          "pasaje": "un sollozo ahogado"
+        },
+        {
+          "unidad": "El se fue",
+          "pasaje": "En algún punto, si así tiene que ser"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C03.1",
+      "lectura": "El salto del relato oral regula cuánto de la casa puede compartir.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael"
+      ],
+      "peso": "alto",
+      "nacida_en": "Postre y café descafeinado",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Postre y café descafeinado",
+          "pasaje": "siete o ocho horas"
+        },
+        {
+          "unidad": "Capítulo 5",
+          "pasaje": "un mandado"
+        },
+        {
+          "unidad": "Capítulo 6",
+          "pasaje": "El clic sonó a sentencia"
+        },
+        {
+          "unidad": "Capítulo 8",
+          "pasaje": "Lo siento tanto, hermanita"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C03.2",
+      "lectura": "La curiosidad de Alejandra puede incluir una pregunta sobre qué cambió en su propia familia.",
+      "tipo": "personaje",
+      "personaje": [
+        "Alejandra"
+      ],
+      "peso": "medio",
+      "nacida_en": "Postre y café descafeinado",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Postre y café descafeinado",
+          "pasaje": "Me lo prometiste…; Y sé que papá igual"
+        }
+      ],
+      "personaje_principal": "Alejandra"
+    },
+    {
+      "id": "C03.3",
+      "lectura": "Que Ismael sea la fuente narrativa de toda la parte tiene poco respaldo.",
+      "tipo": "historia",
+      "personaje": [
+        "Ismael"
+      ],
+      "peso": "bajo",
+      "nacida_en": "Postre y café descafeinado",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Postre y café descafeinado",
+          "pasaje": "todos los detalles"
+        },
+        {
+          "unidad": "Capítulo 3",
+          "pasaje": "Una lindura me está mirando"
+        },
+        {
+          "unidad": "Estrellas",
+          "pasaje": "Buenas noches diario"
+        },
+        {
+          "unidad": "COSTO DE ENTRADA",
+          "pasaje": "Reunión, firmar, volver"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C04.1",
+      "lectura": "El Rubik hace material la separación y liga a El con una imagen desconocida de Héctor.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael",
+        "El"
+      ],
+      "peso": "alto",
+      "nacida_en": "El se fue",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "El se fue",
+          "pasaje": "un cubo de Rubik"
+        },
+        {
+          "unidad": "Efímera esperanza",
+          "pasaje": "ahora destrozado"
+        },
+        {
+          "unidad": "Conocido desconocido",
+          "pasaje": "deslizó la fotografía dentro del rubik"
+        },
+        {
+          "unidad": "Capítulo 1",
+          "pasaje": "¿Cuándo volveré a ver a El?"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C04.2",
+      "lectura": "Ismael reutiliza una fórmula amorosa de El en un contexto de espera social.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael",
+        "El"
+      ],
+      "peso": "medio",
+      "nacida_en": "Capítulo 4",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 4",
+          "pasaje": "Si así tiene que ser"
+        },
+        {
+          "unidad": "El se fue",
+          "pasaje": "lo tendré sin que me dé cuenta"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C04.3",
+      "lectura": "La salida podría reproducir conscientemente la de El, con evidencia escasa sobre intención.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael"
+      ],
+      "peso": "bajo",
+      "nacida_en": "Capítulo 8",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "El se fue",
+          "pasaje": "un descenso al callejón"
+        },
+        {
+          "unidad": "Capítulo 8",
+          "pasaje": "Asomarse al balcón le recordó a su hermano"
+        },
+        {
+          "unidad": "Capítulo 11",
+          "pasaje": "Irse"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C05.1",
+      "lectura": "Margaret alterna cuidado, posesión y apoyo en la autoridad violenta de Héctor.",
+      "tipo": "personaje",
+      "personaje": [
+        "Margaret"
+      ],
+      "peso": "alto",
+      "nacida_en": "El se fue",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "El se fue",
+          "pasaje": "¡Son mis hijos! ¡MÍOS!"
+        },
+        {
+          "unidad": "Efímera esperanza",
+          "pasaje": "cruzó una línea"
+        },
+        {
+          "unidad": "Capítulo 7",
+          "pasaje": "¡Me ha levantado la voz!"
+        }
+      ],
+      "personaje_principal": "Margaret"
+    },
+    {
+      "id": "C05.2",
+      "lectura": "La separación de El puede intensificar el miedo de Margaret a perder a Ismael.",
+      "tipo": "personaje",
+      "personaje": [
+        "Margaret"
+      ],
+      "peso": "medio",
+      "nacida_en": "Efímera esperanza",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "El se fue",
+          "pasaje": "¡No puedes hacerme esto, Irene!"
+        },
+        {
+          "unidad": "Efímera esperanza",
+          "pasaje": "¿Ismael?; ¡Ismael!"
+        }
+      ],
+      "personaje_principal": "Margaret"
+    },
+    {
+      "id": "C05.3",
+      "lectura": "Héctor invoca proteger y aprovecha la misma escena para ejercer control.",
+      "tipo": "personaje",
+      "personaje": [
+        "Héctor"
+      ],
+      "peso": "alto",
+      "nacida_en": "El se fue",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "El se fue",
+          "pasaje": "Ni se te ocurra acercarte a mi mujer"
+        },
+        {
+          "unidad": "Capítulo 7",
+          "pasaje": "¡MÍRALA! ¡Mira lo que hiciste!"
+        },
+        {
+          "unidad": "Prólogo",
+          "pasaje": "Exige la pronta liberación"
+        }
+      ],
+      "personaje_principal": "Héctor"
+    },
+    {
+      "id": "C05.4",
+      "lectura": "Rosa podría querer restituir una imagen anterior de Héctor ante Ismael.",
+      "tipo": "personaje",
+      "personaje": [
+        "Rosa",
+        "Héctor"
+      ],
+      "peso": "bajo",
+      "nacida_en": "Conocido desconocido",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Conocido desconocido",
+          "pasaje": "letanía de recuerdos y justificaciones"
+        },
+        {
+          "unidad": "Capítulo 6",
+          "pasaje": "la versión que le habían contado alguna vez"
+        }
+      ],
+      "personaje_principal": "Rosa"
+    },
+    {
+      "id": "C06.1",
+      "lectura": "La bufanda oculta la lesión para otros y la reconoce entre los hermanos.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael",
+        "Liliana"
+      ],
+      "peso": "alto",
+      "nacida_en": "Capítulo 8",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 8",
+          "pasaje": "Te dejó marcas; Hice esto para ti"
+        },
+        {
+          "unidad": "Capítulo 7",
+          "pasaje": "le cerró la mano en el cuello"
+        },
+        {
+          "unidad": "El se fue",
+          "pasaje": "dejarle el juguete que traía"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C06.2",
+      "lectura": "La responsabilidad hacia Liliana convive con la necesidad de salir.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael",
+        "Liliana"
+      ],
+      "peso": "medio",
+      "nacida_en": "Capítulo 8",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 8",
+          "pasaje": "Tardaste más en llegar hoy; Justo voy ya"
+        },
+        {
+          "unidad": "Capítulo 11",
+          "pasaje": "M-mi mamá me marcó"
+        },
+        {
+          "unidad": "Capítulo 12",
+          "pasaje": "No puedo ir a casa"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C06.3",
+      "lectura": "La culpa interviene, sin prueba de que ordene por sí sola la salida.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael"
+      ],
+      "peso": "bajo",
+      "nacida_en": "Capítulo 8",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 8",
+          "pasaje": "La culpa lo azotó; ERES UN ESTORBO"
+        },
+        {
+          "unidad": "Capítulo 11",
+          "pasaje": "Vámonos juntos"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C07.1",
+      "lectura": "La aspiración social vuelve sesgada y selectiva la lectura de su amigo.",
+      "tipo": "personaje",
+      "personaje": [
+        "Óscar"
+      ],
+      "peso": "alto",
+      "nacida_en": "Capítulo 2",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 2",
+          "pasaje": "Destinado a ser un personaje terciario"
+        },
+        {
+          "unidad": "Capítulo 5",
+          "pasaje": "¿Cómo se supone que me cuele si tú no vas?"
+        },
+        {
+          "unidad": "Ser o no ser",
+          "pasaje": "Si no podía ser popular, al menos podía ser útil"
+        }
+      ],
+      "personaje_principal": "Óscar"
+    },
+    {
+      "id": "C07.2",
+      "lectura": "La lealtad es real y compite con el deseo de pertenecer.",
+      "tipo": "personaje",
+      "personaje": [
+        "Óscar",
+        "Ismael"
+      ],
+      "peso": "alto",
+      "nacida_en": "Capítulo 2",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 2",
+          "pasaje": "Amigo, gracias; el juego es oro puro"
+        },
+        {
+          "unidad": "Capítulo 8",
+          "pasaje": "Amigo! Creí que no llegarías"
+        },
+        {
+          "unidad": "Ser o no ser",
+          "pasaje": "Iré a ver cómo está Ismael"
+        },
+        {
+          "unidad": "Capítulo 11",
+          "pasaje": "Lizbeth dijo que podemos quedarnos a dormir aquí"
+        }
+      ],
+      "personaje_principal": "Óscar"
+    },
+    {
+      "id": "C07.3",
+      "lectura": "La inmovilidad de JR podría prolongar la dificultad para atender dos demandas a la vez.",
+      "tipo": "personaje",
+      "personaje": [
+        "Óscar"
+      ],
+      "peso": "medio",
+      "nacida_en": "Prólogo",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Prólogo",
+          "pasaje": "Es hora de aferrarse al protocolo; Es mi amigo"
+        },
+        {
+          "unidad": "Capítulo 11",
+          "pasaje": "Sabes, creo que…"
+        }
+      ],
+      "personaje_principal": "Óscar"
+    },
+    {
+      "id": "C08.1",
+      "lectura": "Su mediación da entrada e interrumpe conversaciones delicadas.",
+      "tipo": "personaje",
+      "personaje": [
+        "Lizbeth"
+      ],
+      "peso": "alto",
+      "nacida_en": "Capítulo 3",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 3",
+          "pasaje": "si haces el ridículo, yo haré uno peor"
+        },
+        {
+          "unidad": "Capítulo 10",
+          "pasaje": "ANNA"
+        },
+        {
+          "unidad": "Capítulo 11",
+          "pasaje": "Sabes, creo que…; Tienes que venir ya"
+        }
+      ],
+      "personaje_principal": "Lizbeth"
+    },
+    {
+      "id": "C08.2",
+      "lectura": "Su interés por Óscar se afirma en gestos de bajo perfil e intervenciones de grupo.",
+      "tipo": "personaje",
+      "personaje": [
+        "Lizbeth",
+        "Óscar"
+      ],
+      "peso": "medio",
+      "nacida_en": "Capítulo 3",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 3",
+          "pasaje": "riendo, genuinamente"
+        },
+        {
+          "unidad": "Capítulo 5",
+          "pasaje": "un gesto mínimo"
+        },
+        {
+          "unidad": "Ser o no ser",
+          "pasaje": "¿Me has estado ghosteando?"
+        },
+        {
+          "unidad": "Capítulo 11",
+          "pasaje": "un beso en la mejilla"
+        }
+      ],
+      "personaje_principal": "Lizbeth"
+    },
+    {
+      "id": "C08.3",
+      "lectura": "La atención de Óscar a Kyle permite leer celos, sin agotar su intención al irse.",
+      "tipo": "personaje",
+      "personaje": [
+        "Óscar"
+      ],
+      "peso": "bajo",
+      "nacida_en": "Ser o no ser",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Ser o no ser",
+          "pasaje": "Los miró de reojo; Hace rato le llevé un trago"
+        }
+      ],
+      "personaje_principal": "Óscar"
+    },
+    {
+      "id": "C08.4",
+      "lectura": "Los audífonos marcan un límite de participación cuyo motivo queda fuera de escena.",
+      "tipo": "personaje",
+      "personaje": [
+        "Lizbeth"
+      ],
+      "peso": "medio",
+      "nacida_en": "Capítulo 2",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 2",
+          "pasaje": "nadie jamás había visto encendidos"
+        },
+        {
+          "unidad": "Ser o no ser",
+          "pasaje": "¡QUE CON ESO NO SE METAN!"
+        }
+      ],
+      "personaje_principal": "Lizbeth"
+    },
+    {
+      "id": "C09.1",
+      "lectura": "Anna atiende al malestar del chico y se adelanta a su elección en el beso.",
+      "tipo": "personaje",
+      "personaje": [
+        "Anna",
+        "Ismael"
+      ],
+      "peso": "alto",
+      "nacida_en": "Capítulo 11",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 3",
+          "pasaje": "SOLO SI QUIERES IR"
+        },
+        {
+          "unidad": "Capítulo 10",
+          "pasaje": "para que la pasaras bien"
+        },
+        {
+          "unidad": "Capítulo 11",
+          "pasaje": "El primer instinto fue retroceder; Es por mis padres"
+        }
+      ],
+      "personaje_principal": "Anna"
+    },
+    {
+      "id": "C09.2",
+      "lectura": "La invitación afectiva cobra más fuerza para quien la oye que para quien puede sostenerla.",
+      "tipo": "personaje",
+      "personaje": [
+        "Anna",
+        "Ismael"
+      ],
+      "peso": "medio",
+      "nacida_en": "Capítulo 11",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 10",
+          "pasaje": "él ya no vive aquí"
+        },
+        {
+          "unidad": "Capítulo 11",
+          "pasaje": "Vámonos juntos; antes de caer dormida"
+        }
+      ],
+      "personaje_principal": "Anna"
+    },
+    {
+      "id": "C09.3",
+      "lectura": "La propuesta podría ser un plan meditado, con respaldo débil.",
+      "tipo": "historia",
+      "personaje": [
+        "Anna"
+      ],
+      "peso": "bajo",
+      "nacida_en": "Capítulo 11",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 11",
+          "pasaje": "Irse; tu familia es un asco como la mía"
+        }
+      ],
+      "personaje_principal": "Anna"
+    },
+    {
+      "id": "C10.1",
+      "lectura": "La casa permite refugio momentáneo y obliga a estar en alerta de otras maneras.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael",
+        "Bernadette"
+      ],
+      "peso": "alto",
+      "nacida_en": "Capítulo 8",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 5",
+          "pasaje": "¿Necesitas que te acerquemos?"
+        },
+        {
+          "unidad": "Capítulo 8",
+          "pasaje": "¡Ishmael, cariño!; se le borró la sonrisa"
+        },
+        {
+          "unidad": "Capítulo 9",
+          "pasaje": "¿podrías mirar al frente?"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C10.2",
+      "lectura": "Óscar parece amortiguar el malestar de su madre al abreviar lo que cuenta y cambiar de tema.",
+      "tipo": "personaje",
+      "personaje": [
+        "Óscar",
+        "Bernadette"
+      ],
+      "peso": "medio",
+      "nacida_en": "Capítulo 8",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 8",
+          "pasaje": "otro mes en venir"
+        },
+        {
+          "unidad": "Capítulo 9",
+          "pasaje": "estudié lo suficiente"
+        }
+      ],
+      "personaje_principal": "Óscar"
+    },
+    {
+      "id": "C10.3",
+      "lectura": "La ausencia del marido puede pesar, con respaldo limitado para una causa única de la ebriedad.",
+      "tipo": "historia",
+      "personaje": [
+        "Bernadette"
+      ],
+      "peso": "bajo",
+      "nacida_en": "Capítulo 8",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 8",
+          "pasaje": "camas frías; otro mes en venir"
+        },
+        {
+          "unidad": "Capítulo 9",
+          "pasaje": "pónganse límites"
+        }
+      ],
+      "personaje_principal": "Bernadette"
+    },
+    {
+      "id": "C10.4",
+      "lectura": "Curiosidad y pertenencia explican el cambio de trato con el alcohol mejor que una sola motivación.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael"
+      ],
+      "peso": "medio",
+      "nacida_en": "Capítulo 10",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 6",
+          "pasaje": "¿Comprar cerveza? Ni loco"
+        },
+        {
+          "unidad": "Capítulo 10",
+          "pasaje": "¿No notarán que faltan?; una, dos, tres veces más"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C11.1",
+      "lectura": "Diferencia el gesto defensivo de reír y la intimidad real de reír en compañía.",
+      "tipo": "personaje",
+      "personaje": [
+        "Alondra"
+      ],
+      "peso": "alto",
+      "nacida_en": "Estrellas",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Estrellas",
+          "pasaje": "Se rieron conmigo, no de mi; haciendo autopsia a mis pensamientos"
+        },
+        {
+          "unidad": "Capítulo 3",
+          "pasaje": "Se partieron de la risa"
+        },
+        {
+          "unidad": "Ser o no ser",
+          "pasaje": "las risas, por fin, sonaron genuinas"
+        }
+      ],
+      "personaje_principal": "Alondra"
+    },
+    {
+      "id": "C11.2",
+      "lectura": "La sonrisa y el diario permiten volver a regular la lectura de su intimidad.",
+      "tipo": "personaje",
+      "personaje": [
+        "Alondra"
+      ],
+      "peso": "medio",
+      "nacida_en": "Estrellas",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Estrellas",
+          "pasaje": "que si te ríes primero; pero igual suena a mi"
+        },
+        {
+          "unidad": "Postre y café descafeinado",
+          "pasaje": "Es que…"
+        },
+        {
+          "unidad": "Capítulo 2",
+          "pasaje": "nadie jamás había visto encendidos"
+        }
+      ],
+      "personaje_principal": "Alondra"
+    },
+    {
+      "id": "C11.3",
+      "lectura": "El dolor que empieza a ceder puede remitir a un episodio preciso todavía abierto.",
+      "tipo": "historia",
+      "personaje": [
+        "Alondra"
+      ],
+      "peso": "bajo",
+      "nacida_en": "Estrellas",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Estrellas",
+          "pasaje": "Comienza a doler menos"
+        }
+      ],
+      "personaje_principal": "Alondra"
+    },
+    {
+      "id": "C12.1",
+      "lectura": "El amarillo recoge un margen breve de decisión frente a la necesidad de vender.",
+      "tipo": "personaje",
+      "personaje": [
+        "Sara"
+      ],
+      "peso": "medio",
+      "nacida_en": "Rojo, verde y amarillo.",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Rojo, verde y amarillo.",
+          "pasaje": "competir por unos cuantos pesos; el amarillo es ella"
+        },
+        {
+          "unidad": "Capítulo 13",
+          "pasaje": "justo el semáforo cambió a verde"
+        }
+      ],
+      "personaje_principal": "Sara"
+    },
+    {
+      "id": "C12.2",
+      "lectura": "La chica de la avenida puede ser Sara por la rima material entre las escenas.",
+      "tipo": "historia",
+      "personaje": [
+        "Sara",
+        "chica del cruce"
+      ],
+      "peso": "medio",
+      "nacida_en": "Capítulo 13",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Rojo, verde y amarillo.",
+          "pasaje": "En Massaul; Los semáforos seguían trabajando"
+        },
+        {
+          "unidad": "Capítulo 13",
+          "pasaje": "Una mendiga; la defensa de un automóvil"
+        }
+      ],
+      "personaje_principal": "Sara"
+    },
+    {
+      "id": "C12.3",
+      "lectura": "Identificar al hombre con Emmanuel o El Señor exige evidencia que todavía falta.",
+      "tipo": "historia",
+      "personaje": [
+        "Emmanuel",
+        "El Señor"
+      ],
+      "peso": "bajo",
+      "nacida_en": "Capítulo 13",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Rojo, verde y amarillo.",
+          "pasaje": "como el rostro de Emmanuel; El Señor"
+        },
+        {
+          "unidad": "Capítulo 13",
+          "pasaje": "un hombre bajo y corpulento"
+        }
+      ],
+      "personaje_principal": "Emmanuel"
+    },
+    {
+      "id": "C13.1",
+      "lectura": "El cuidado y la temeridad coexisten; Ismael vuelve verificable su amenaza con la matrícula.",
+      "tipo": "personaje",
+      "personaje": [
+        "Carla",
+        "Esteban",
+        "Ismael"
+      ],
+      "peso": "alto",
+      "nacida_en": "Capítulo 12",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 12",
+          "pasaje": "corazón; D-SU4-205; Entra de una maldita vez"
+        },
+        {
+          "unidad": "Capítulo 2",
+          "pasaje": "mandar a traer a sus papás"
+        },
+        {
+          "unidad": "Prólogo",
+          "pasaje": "derecho a guardar silencio"
+        }
+      ],
+      "personaje_principal": "Carla"
+    },
+    {
+      "id": "C13.2",
+      "lectura": "La relación con el chico cambia el mínimo cuidado que Esteban considera deberle.",
+      "tipo": "personaje",
+      "personaje": [
+        "Carla",
+        "Esteban"
+      ],
+      "peso": "medio",
+      "nacida_en": "Capítulo 13",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 12",
+          "pasaje": "No puedes venir con nosotros"
+        },
+        {
+          "unidad": "Capítulo 13",
+          "pasaje": "nuestro hijo dormido; ¡N-no soy como tú!; la dirección de mi abuela"
+        }
+      ],
+      "personaje_principal": "Carla"
+    },
+    {
+      "id": "C13.3",
+      "lectura": "La dirección puede posibilitar un refugio, sin prueba de duración o compromiso paternal.",
+      "tipo": "historia",
+      "personaje": [
+        "Esteban",
+        "Ismael"
+      ],
+      "peso": "bajo",
+      "nacida_en": "Capítulo 13",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 13",
+          "pasaje": "enfréntalo como hombre; Suerte, niño"
+        }
+      ],
+      "personaje_principal": "Esteban"
+    },
+    {
+      "id": "C14.1",
+      "lectura": "El corte sugiere que la camioneta familiar del accidente es la del interludio.",
+      "tipo": "historia",
+      "personaje": [
+        "Florinda",
+        "Daniel",
+        "Alejandro"
+      ],
+      "peso": "alto",
+      "nacida_en": "Capítulo 13",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "COSTO DE ENTRADA",
+          "pasaje": "letrero que anunciaba la distancia restante a Massaul; ¡Cuidado!"
+        },
+        {
+          "unidad": "Capítulo 13",
+          "pasaje": "una camioneta familiar se estrelló"
+        }
+      ],
+      "personaje_principal": "Florinda"
+    },
+    {
+      "id": "C14.2",
+      "lectura": "El viaje familiar contrapone intención protectora y conducta de los adultos al volante.",
+      "tipo": "personaje",
+      "personaje": [
+        "Florinda",
+        "Daniel",
+        "Carla",
+        "Esteban"
+      ],
+      "peso": "medio",
+      "nacida_en": "COSTO DE ENTRADA",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "COSTO DE ENTRADA",
+          "pasaje": "por Alejandro; Reunión, firmar, volver"
+        },
+        {
+          "unidad": "Capítulo 12",
+          "pasaje": "N-no me dejas concent…"
+        },
+        {
+          "unidad": "Capítulo 9",
+          "pasaje": "¿podrías mirar al frente?"
+        }
+      ],
+      "personaje_principal": "Florinda"
+    },
+    {
+      "id": "C14.3",
+      "lectura": "Los dos Alejandros podrían confundirse por el nombre y el reporte; sus familias los distinguen con fuerza.",
+      "tipo": "historia",
+      "personaje": [
+        "Alejandro",
+        "Ismael"
+      ],
+      "peso": "bajo",
+      "nacida_en": "COSTO DE ENTRADA",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 1",
+          "pasaje": "otro reporte"
+        },
+        {
+          "unidad": "Capítulo 7",
+          "pasaje": "¿Alejandro?"
+        },
+        {
+          "unidad": "COSTO DE ENTRADA",
+          "pasaje": "se ganó un nuevo reporte"
+        }
+      ],
+      "personaje_principal": "Alejandro"
+    },
+    {
+      "id": "C15.1",
+      "lectura": "La decisión de salir antecede a la comprensión de la escala del traslado.",
+      "tipo": "historia",
+      "personaje": [
+        "Ismael"
+      ],
+      "peso": "alto",
+      "nacida_en": "Capítulo 11",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 11",
+          "pasaje": "la oscuridad se comía más rápido la luz"
+        },
+        {
+          "unidad": "Capítulo 12",
+          "pasaje": "¿A dónde se dirigen ustedes?"
+        },
+        {
+          "unidad": "Capítulo 13",
+          "pasaje": "confirmó: estaba en Massaul"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    },
+    {
+      "id": "C15.2",
+      "lectura": "La pregunta puede revisar qué quería decidir y qué consiguió mediante la amenaza.",
+      "tipo": "personaje",
+      "personaje": [
+        "Ismael"
+      ],
+      "peso": "medio",
+      "nacida_en": "Capítulo 13",
+      "estado": "viva",
+      "solida": false,
+      "anclajes": [
+        {
+          "unidad": "Capítulo 11",
+          "pasaje": "¿debería irme?"
+        },
+        {
+          "unidad": "Capítulo 12",
+          "pasaje": "N-necesito de su ayuda"
+        },
+        {
+          "unidad": "Capítulo 13",
+          "pasaje": "cumplí con lo que pediste; ¿Qué carajo hice?"
+        }
+      ],
+      "personaje_principal": "Ismael"
+    }
+  ],
+  "detectabilidad": {
+    "atento": "- El prólogo usa JR, Óscar y la identificación formal completa de Ismael. «Es mi amigo» aparece en el mismo espacio que el trámite de custodia. El contraste fue perceptible antes de saber cómo empezó la amistad.\n- El ruido de la calle y el pan en el capítulo 1 disparan recuerdos diferentes. «¡Oye, fíjate, imbécil!» y «Ten más cuidado… niño» regresan alterados en «Efímera esperanza». La pregunta por el hermano aparece en ambos, con El nombrado en el 1.\n- La fórmula «si así tiene que ser» pasa de la certeza de Ismael ante la popularidad en el 4 al discurso amoroso de El en el interludio siguiente. La versión pronunciada antes en el orden de lectura es posterior en la cronología.\n- Ismael señala el descenso por el balcón y El lo ve. Sale por la puerta en manos de Bastián. El Rubik se entrega, se rompe y luego esconde la foto de Héctor. El balcón reaparece con Ismael en el 8, justo antes de contestar el mensaje de Óscar.\n- El giro repentino de la perilla en el 6 precipita el envío de un mensaje que Ismael estaba redactando. El teléfono es útil y traicionero en proporciones distintas cuando vuelve a sonar en el 8 y cuando Ismael se orienta al final.\n- En «Postre y café descafeinado», Alejandra ofrece casi la misma objeción que puede tener un lector impaciente en ese punto. Ella pide lo que el siguiente tramo sí le concede al lector. La pregunta final de Ismael a Alejandra se omite en ambos niveles.\n- Dos celebraciones de cumpleaños separadas por el montaje: Liliana entrega la bufanda en 2017 y Alejandra se despide tras el pastel y la felicitación en 2020. El tiempo de trabajo de Liliana importa tanto como el regalo.\n- Liliana ve las marcas del cuello. Ismael ve las marcas de sus muñecas. Más tarde Óscar mira la bufanda desajustarse y vuelve a mirar la pantalla. Esa sucesión hace que la prenda tape y comunique cosas distintas según quién la vea.\n- El padre ausente aparece en tres espacios: Héctor y el llamado de 2020, el marido de Bernadette que tarda en volver y el padre de Anna, que ya no vive en casa, aunque dejó sus botellas.\n- Anna propone dos veces un acercamiento cuyo futuro deja en manos de Ismael: que vaya a la fiesta y que se vaya con ella. Cuando dice «Vámonos juntos», su estado físico le impide sostener la conversación. El primer impulso de Ismael en el beso es retroceder; también registra la atracción del momento.\n- Óscar cree que necesita a Ismael para entrar, pero Lizbeth lo introduce al círculo. Lizbeth ha tratado de contactarlo antes de la fiesta. «Ser o no ser» da las consecuencias de acciones que el capítulo 10 presenta por el lado de Anna e Ismael.\n- Los audífonos de Lizbeth no se conocen encendidos y provocar que desaparezcan le suscita una reacción inmediata. Alondra sí usa los suyos durante todo el camino y dice qué escucha. Las dos diademas producen una zona privada con datos de naturaleza diferente.\n- El diario distingue reír con alguien, reír porque esperan que lo haga y reír por no saber qué hacer. En el 10, Óscar convierte en risa «genuina» el recibimiento del grupo que lo repite en coro. El roce del humor con la humillación aparece por ambos lados.\n- La intención de Bernadette de pedir límites a su hijo y a Ismael llega después de buscar el retrovisor y desviarse. En el coche de Esteban, la distracción defendida como remedio termina en impacto. En «COSTO DE ENTRADA» hay otra distracción al volante, con su resultado en suspenso hasta el corte.\n- El «…205» de Ismael parece opaco hasta que la matrícula le da uso unas líneas más adelante. Esa demora permite ver el dato registrado por un personaje al que los otros creen demasiado ebrio para entender la situación.\n- La relación entre «¡Cuidado!» y el accidente que Carla y Esteban ven al inicio del 13 es inmediata por montaje y ruta. La identidad exacta de la chica que cruza y la del hombre que la reprende son dos inferencias diferentes.\n- Sara registra el tono de los semáforos antes de que el del capítulo 13 corte el encuentro. La avenida es vista primero desde arriba, luego desde la perspectiva del chico que cruza. La palabra «mendiga» aparece en esa segunda secuencia.\n- En el prólogo, «Nada es lo que parece» ofrece una consigna amplia. Al final, «¿Qué carajo hice?» desplaza la incertidumbre al acto concreto de Ismael, cuando el nombre de la ciudad ya se ha confirmado.\n",
+    "rapido": "Lectura ciega rápida de la Parte 1. Estas notas recogen lo que me hizo detenerme o reaccionar mientras avanzaba; no intentan descifrar un sistema de símbolos. No he leído continuación ni información externa.\n\nEl prólogo cambió desde el comienzo mi manera de mirar a Ismael: «el verdadero líder está frente a él». La afirmación es tan directa que entré a la secundaria esperando descubrir cómo ese muchacho se vuelve jefe de un cártel. La amistad con Óscar también quedó bajo esa sombra. «Es mi amigo» me sonó a un intento de sostener algo que ya no encaja con su trabajo. Me queda pendiente qué sabe realmente JR y de dónde lo sabe: el narrador lo afirma, pero todavía no veo la prueba. «Nada es lo que parece» mantiene abierta la posibilidad de que también esa certeza esté torcida.\n\nEn el capítulo 1 noté antes el miedo que la prisa. El olor a cerveza y «¡No pienso tolerar otro reporte!» hacen que llegar tarde tenga un castigo adicional al escolar. La reacción exagerada ante el regaño suave de la mujer —«el llamado de atención más ligero»— me comunicó mejor su situación que una explicación directa. El recuerdo del pan con su madre conserva una ternura incómoda: todavía hay algo bueno que recordar, aunque la culpa lo contamine. La primera mención de «El» me desorientó brevemente; no entendí enseguida que era una forma de nombrar al hermano.\n\nEn los capítulos 2 y 3 me enganchó la comedia de los cuatro. Óscar está tan pendiente de no quedar abajo que interpreta como triunfo cualquier atención femenina: «Una lindura me está tocando». Lizbeth parece despreciarlo al principio y después se ríe con él. Ese cambio me interesó porque ocurre mientras Anna e Ismael están distraídos con lo suyo; no vi toda la conversación que lo causa. La mención de los audífonos «que nadie jamás había visto encendidos» me quedó rondando y luego volvió con fuerza cuando alguien se los quitó.\n\nLa aparente contradicción de Ismael en el capítulo 2 quedó planteada expresamente: entiende emociones, pero parece ciego ante Anna. Su «Claro que sí…» me hizo pensar que no hay ceguera, sino una retirada deliberada. En el capítulo 4, «Si así tiene que ser» me pareció primero una excusa cómoda. Al aparecer esa idea en boca de su hermano, cambió de peso: está repitiendo una enseñanza o un refugio familiar. No me quedó claro el «sollozo ahogado» en clase: no supe si lloraba, se reía o si Óscar interpretaba mal el gesto.\n\n«El se fue» me hizo pasar de la escena escolar a una amenaza mucho más seria. El hermano mirando desde el balcón y la tensión ante el vacío me hicieron temer que se arrojara, aunque el texto no lo afirma. Cuando el pequeño señala el descenso al callejón, lo leí como una salida que el mayor no había considerado. Me sorprendió muchísimo la frase «la persona con la que pasaré el resto de mi vida» en un niño de cinco años: sonó bastante mayor que su edad. La pregunta que me quedó fue de dónde sale esa manera de hablar y por qué asocia ese momento con encontrar pareja.\n\nLa salida con Irene y Bastián fue dolorosa porque la ayuda llega incompleta. «Solo déjame llevarme a El. Solo a él» deja al otro niño justo donde también necesitan rescatarlo. Entendí la urgencia de aceptar lo posible, pero me quedé con la pregunta de qué pasó después: si volvieron a intentar sacar a Ismael y si mantuvieron contacto. El Rubik entregado en la separación se me quedó como el objeto que conserva al hermano. No tuve que buscarle otro sentido para notar su importancia cuando volvió a aparecer.\n\nEl interludio «Postre y café descafeinado» me sacó del día de 2017 para recordarme que alguien lo cuenta desde 2020. «La versión descafeinada del día» me hizo desconfiar de cuánto está omitiendo Ismael. Me gustó que Alejandra detectara precisamente el hueco entre salir de clase e ir a la fiesta. Ella empieza curiosa y bromista y acaba entendiendo que ha tocado algo grave. Me quedaron sin resolver quiénes son Marco y el padre de Alejandra respecto de Ismael, y cuál es la pregunta que él le hace antes de despedirse: se menciona que pregunta, pero no conozco su contenido.\n\nEn los capítulos 6 y 7, Héctor resulta brutal sin perder la capacidad de cambiar de máscara: golpea a Ismael y acto seguido le confía dinero «en tono conspirativo». Esa cercanía falsa me produjo más rechazo que el insulto. También se presenta como defensor de Margaret mientras la casa muestra los moretones que él mismo le hace. No lo sentí como contradicción del texto, sino como una hipocresía concreta del personaje. Me llamó la atención el reloj de oro en una casa con tanta carencia. El prólogo ya había dejado la duda sobre sus recursos y su poder.\n\nMargaret me resultó más cambiante que Héctor: lastima, intenta corregir el tono, compra helado y vuelve a arrastrar al niño dentro de su urgencia. En «Efímera esperanza», «Sé que no quieres llorar» me sonó a exigirle que le facilite la vida, aunque intente consolarlo. En 2017 denuncia el grito de su hijo ante Héctor y el castigo cae sobre él. Me quedó la pregunta de a quién llama tanto en 2007 y qué esperaba conseguir con las abuelas. La fotografía escondida «dentro del rubik» me hizo detenerme: el cubo estaba destrozado y no visualicé bien cómo guardaba la foto ahí.\n\nEl capítulo 8 me afectó por Lili. La bufanda preparada por su cumpleaños sirve justo para cubrir unas marcas que no tendría que tener. Ismael está pendiente de protegerla y se culpa por haber tardado, aunque quien la lastimó fue su padre. Esa responsabilidad que se echa encima vuelve más incómoda su decisión posterior de marcharse: durante la huida yo seguía pensando en ella. No aparece una despedida ni un pensamiento explícito por dejarla allí. Eso me quedó como una tensión real del personaje, no como algo resuelto por estar borracho.\n\nBernadette primero parece la adulta amable que ofrece llevarlo y termina siendo otra persona ebria alrededor de los chicos. «Eres tan lindo…» repetido y el contacto con su cara me incomodaron; Ismael también retrocede. Que conduzca así y luego recomiende «Nada de locuras» produjo una ironía bastante amarga. Óscar parece acostumbrado. Su cambio de «ya no me interesa» a salir disparado para prepararse me pareció una defensa contra sentirse excluido, no un cambio gratuito.\n\n«Estrellas» me dio una pausa con una voz reconocible: «le estaba haciendo autopsia a mis pensamientos» resume muy bien la vergüenza de Alondra ante la profesora. Me llegó más la necesidad de aclararse «Se rieron conmigo, no de mí» que el cierre poético. Me quedó pendiente su relación con la historia central. Con Sara, en «Rojo, verde y amarillo», la venta de dulces con piedras y el colchón entre otros chicos bastaron para entender una explotación organizada, aunque no sé todavía quiénes son Emmanuel y El Señor.\n\nEn la fiesta, el círculo alrededor del tequila sin saber qué hacer con él me pareció un detalle adolescente convincente. Óscar consigue entrar al grupo, pero necesita que Lizbeth hable por ambos: su éxito depende de alguien y sigue siendo inseguro. Anna, por su parte, equipara su casa con la de Ismael: «Mi papá se fue, y mi mamá ahora toma turnos extra». Yo veía experiencias muy distintas, aunque ella no conozca lo que acaba de pasarle. «Vámonos juntos» termina dejándolo solo porque ella se duerme. La interrupción de Lizbeth cuando él intenta decirle algo a Óscar refuerza esa salida sin compañía.\n\nEl capítulo 12 fue el cambio más brusco de tono: pasé de un adolescente que huye a la escena sexual y la broma del atropello. «¡ESTÁ MUERTO!» me hizo rechazar de inmediato a Esteban. El abrazo de Carla y la reacción extrañada de Ismael devolvieron algo de gravedad. Su amenaza con las placas mostró una capacidad de manipular que hasta entonces había aparecido menos: necesita ayuda y fabrica una acusación para obtenerla. El muchacho vulnerable del día también puede ser peligroso bajo presión.\n\nAl terminar tuve dos tropiezos concretos de tiempo. En el coche de Bernadette se habla de un «examen de mañana», pero al salir de la fiesta Ismael dice «¿Nos vemos el lunes?»: no entendí cuándo habría clases. Y en «Costo de entrada», «Once horas después» me situó el accidente bastante antes de las 03:53, cuando ya habría pasado media hora del choque. Reconocí la camioneta de la familia, pero no sé qué ocurrió con sus ocupantes. Esteban deja a Ismael con una dirección después de considerar abandonarlo: hace algo útil y sigue tratándolo con dureza. La mendiga final me recordó inmediatamente a Sara; lo tomé como una posibilidad clara, todavía sin confirmación. El cierre «¿Qué carajo hice?» me dejó con la huida consumada y sus consecuencias abiertas.\n",
+    "cotejo": "## 🪟 Lo que se vio desde cada entrada\n\n### 👁️ Lo que notaron ambos lectores\n\nAmbas lecturas entraron en el día escolar bajo la presión del prólogo: <d>la atribución de liderazgo a Ismael y el «Es mi amigo» de Óscar</d> quedaron registrados desde el comienzo. También recogieron <d>los recuerdos que interrumpen la carrera del capítulo 1</d>, el salto entre la desenvoltura social y el miedo doméstico, y <d>la frase «si así tiene que ser», que pasa de Ismael a El en el orden de lectura</d>. El eco fue reconocible sin necesidad de conocer una continuación.\n\nLas dos retuvieron <d>el Rubik entregado, roto y convertido en escondite de la foto</d>. Ambas reconocieron <d>la omisión de horas en «Postre y café descafeinado» y la pregunta cuyo contenido no se reproduce</d>. En el tramo de la casa registraron <d>las marcas que Ismael y Liliana se descubren y la bufanda que después cubre el cuello</d>. Las dos se detuvieron en la contradicción entre cuidar a alguien y marcharse: el lector rápido volvió espontáneamente a Lili durante la huida, mientras el atento relacionó ese costo con la separación entre los hermanos en 2007.\n\nEn la fiesta, ambas recogieron <d>el acceso social que Lizbeth ofrece a Óscar, la invitación de Anna a irse y el sueño que impide continuar esa conversación</d>. También notaron <d>el contraste entre los consejos de Bernadette y su conducción, y la distinción que Alondra establece entre reír con otros y sentirse objeto de risa</d>. En la carretera, las dos reconocieron <d>el uso de la matrícula para conseguir el traslado y el auxilio contradictorio de Carla y Esteban</d>. Coincidieron en <i>la identificación probable de Sara con la chica del semáforo y de la camioneta accidentada con la familia del interludio</i>; ninguna de esas coincidencias equivale por sí sola a una confirmación de todas las identidades o consecuencias del accidente.\n\n### 🔎 Lo que dejó anotado solo el lector atento\n\nLa lectura atenta reunió dos ecos de formulación: <d>los llamados de atención de la calle en el capítulo 1 y su regreso alterado en «Efímera esperanza»</d>. Anotó también <d>la perilla que precipita el envío del mensaje incompleto en el 6</d>, y puso en relación <d>la felicitación de Alejandra en 2020 y la bufanda de cumpleaños en 2017</d>. El lector rápido recordó los episodios, pero no dejó registradas esas conexiones específicas.\n\nEl atento siguió <d>la mirada de Óscar hacia la bufanda que se desajusta, antes de volver a la pantalla</d>, y agrupó <d>la ausencia del marido de Bernadette, la del padre de Anna y la separación de Héctor anunciada en el prólogo</d>. También comparó <d>los audífonos de Lizbeth, que los demás nunca han visto encendidos, con los de Alondra, cuyo uso sí se relata</d>. La mera presencia de los primeros fue notada por ambos; la comparación entre las dos formas de privacidad apareció solo en estas notas.\n\nLa repetición de <d>tres distracciones al volante —Bernadette, Esteban y la familia de Alejandro—</d> quedó formulada como una secuencia por el atento. Finalmente, separó <i>la posible identidad de la chica del semáforo</i> de <h>la identidad del hombre que la reprende</h>, y atendió a la demora entre <d>«…205»</d> y el momento en que el número adquiere una utilidad explícita. El rápido reconoció la maniobra de Ismael, pero no aisló esa demora como recurso.\n\n### ⚡ Lo que dejó anotado solo el lector rápido\n\nEl rápido registró dos tropiezos temporales concretos: <d>la referencia al «examen de mañana» durante el viaje a la fiesta y el «¿Nos vemos el lunes?» de la despedida</d>; después, <d>el «Once horas después» de «COSTO DE ENTRADA» frente a las marcas de hora que rodean el accidente</d>. Los apuntes expresan dónde perdió pie al avanzar. No convierten automáticamente esos desajustes percibidos en una explicación nueva de los hechos.\n\nTambién anotó la dificultad para visualizar <d>la fotografía guardada en el Rubik ya destrozado</d> y una desorientación inicial ante «El» como forma de nombrar al hermano. En el balcón atribuyó cinco años al niño que habla sobre su futura pareja. Esa precisión no queda establecida inequívocamente para El por <d>«Cinco años. Cinco malditos años»</d>, dentro de la reconstrucción del pensamiento de Irene. El apunte permite localizar una atribución precipitada, no usarla como edad confirmada.\n\nEstas coincidencias y diferencias describen lo que apareció en dos recorridos concretos. La atención prolongada recogió más enlaces entre objetos y escenas; la lectura de corrido expuso mejor algunos puntos donde la orientación temporal o la visualización material se interrumpieron. Ninguna ausencia en las notas demuestra por sí sola que un detalle sea indetectable.\n",
+    "nota": "El cotejo compara también los ensayos. Se conservan apuntes originales, incluida la atribución precipitada de cinco años al hablante del balcón, advertida en el cotejo; no constituye canon."
+  }
+}

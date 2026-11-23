@@ -2,6 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-26
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-23 · coteja frase del Uber y hora de despedida de Óscar con manuscrito actual
   - ChatGPT GPT-6 · 2026-11-20 · actualizó la hora estimada de llegada al encuentro con Rogelio
 estado: vigente
 pendiente: ""
@@ -117,7 +118,7 @@ Skai lo explicó el 16 nov 2026. No hay fechas exactas: el ancla es la edad de A
     - Ismael pide que lleven a Oscar al almacén: «nada de violencia».
     - Baja corriendo a buscar un Uber y pasa junto al peritaje.
 - **14 de septiembre, hacia el anochecer: «Nada es lo que parece»** (fragmento posterior al 52).
-  - *El Uber.* El número de Alondra está apagado: cinco llamadas. Ismael se ve las manos ajenas («Nunca seré como tú…»). El chofer le da el pésame.
+  - *El Uber.* El número de Alondra está apagado: cinco llamadas. Ismael se ve las manos ajenas («No quiero ser como tú…»). <!-- por: ChatGPT-NM GPT-6 · 2026-11-23 --> El chofer le da el pésame.
   - *La llegada.* El Uber lo deja a unas calles; entra al puerto por el camino peatonal y encuentra a Alejandro, Liliana y Alejandra junto a las camionetas.
   - *El secuestro.*
     - Según Liliana, el atacante intentó bajar primero a Alejandra.
@@ -134,7 +135,7 @@ Skai lo explicó el 16 nov 2026. No hay fechas exactas: el ancla es la edad de A
     - En su oficina, con Alejandro presente, escucha el plan y da la ubicación exacta.
     - Su gente seguirá las ofensivas en las calles contra los De la Villa y los hombres de Leo.
   - *La despedida.*
-    - Oscar dice la hora, «Siete veinticuatro», e intercambian números. El saludo no les sale.
+    - Oscar dice la hora, «Seis dieciocho», e intercambian números. El saludo no les sale. <!-- por: ChatGPT-NM GPT-6 · 2026-11-23 -->
     - Lo llevan de regreso «sin amarrarlo».
     - A Liliana la llamó su madre; se queda a esperar a Alondra.
   - *El cierre.*
@@ -150,3 +151,4 @@ Skai lo explicó el 16 nov 2026. No hay fechas exactas: el ancla es la edad de A
 ## 2021
 
 - **Principios.** El sueño del gato-reloj con el cristal estrellado (17).
+

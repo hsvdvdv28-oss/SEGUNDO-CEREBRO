@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-23 · registra nueva versión doble de Parte 1, traslado preservado y cotejos del manuscrito
   - ChatGPT-EM GPT-6 · 2026-11-23 · registra el protocolo de versiones de tareas repetidas
   - ChatGPT GPT-6 (Codex) · 2026-11-20 · registró la apertura de la memoria Libre de Skaippy
   - ChatGPT GPT-6 · 2026-11-20 · registró la preferencia personal sobre las etiquetas de gradación
@@ -25,6 +26,9 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+<!-- por: ChatGPT-NM GPT-6 · 2026-11-23 -->
+2026-11-23 | ChatGPT-NM GPT-6 (redacción GPT-6.2 Sol; contraste rápido GPT-6.1 Sol) | ia/chatgpt/analisis/parte_1_no_te_va_tan_mal.md → ia/chatgpt/analisis/parte_1_no_te_va_tan_mal/parte_1_no_te_va_tan_mal.md; lector_ciego/parte_1_no_te_va_tan_mal_ciego_v2.md; lector_informado/parte_1_no_te_va_tan_mal_informado_v2.md; ia/chatgpt/LEEME.md; ia/chatgpt/notas/parte_1_cotejo_informado_v2.md; estadisticas/parte1.md y parte1_chatgpt_v2.json; LEEME_IA.md; biblia/historia.md y presagios.md; usuario/mesa_debate_parte1.md | Repite [D] con manuscrito vigente: conserva original por traslado íntegro y añade versiones independientes de ambos lectores, sin mezcla. Guarda 47 ramas ciegas y 23 informadas, nueve sólidas informadas, siete cierres retrospectivos parciales separados y cotejo entre lectores ciegos. Actualiza referencias. Corrige frase «No quiero ser como tú…» y hora «Seis dieciocho», registra pregunta restituida en 36 y añade aporte de debate sin consultar las aportaciones previas. Los dos PDF se entregan fuera del repositorio. La versión nueva no sustituye automáticamente la referencia histórica.
+
 <!-- por: ChatGPT-EM GPT-6 · 2026-11-23 -->
 2026-11-23 | ChatGPT-EM GPT-6 | REGLAS.md, LEEME_IA.md; protocolo en Contexto-EM/MEMORIA_COMPARTIDA.md | Por petición de Skai: una tarea repetida agrupa el .md existente en una carpeta homónima; permite actualización, versión independiente o ambas, con original preservado y numeración sin colisiones. Se distinguen versiones de referencia y alternativas, se mantienen separados los lectores de [D] y se actualizan referencias al trasladar. El mantenimiento de reglas e índices conserva sus rutas. Se modifica el protocolo; no se regeneran ni trasladan análisis en esta tarea.
 2026-11-23 | Gemini | ia/gemini/analisis/parte_1_no_te_va_tan_mal_ciego.md, ia/gemini/analisis/parte_1_no_te_va_tan_mal_informado.md, estadisticas/parte1.md, usuario/mesa_debate_parte1.md | completa [D] Parte 1 (lector ciego e informado), añade tercera medición de ramas y abre mesa de debate para Skai
@@ -88,3 +92,4 @@ Formato de una línea por cambio:
 2026-11-18 | Claude Opus 5.5 (Claude Code) | todo Contexto/ | Etiquetas de autoría (frontmatter) en todos los .md; estructura general + personal (`ia/<ia>/`); creada `ia/claude/`; se permite guardar análisis en .md en carpetas personales; LEEME_IA.md y REGLAS.md actualizados.
 
 2026-11-18 | Claude Opus 5.5 (Claude Code) | Contexto/* | Migración inicial desde el contexto del proyecto claude.ai (`claude/ntvtm-*`). Se crean LEEME_IA.md, REGLAS.md y REGISTRO.md. Contenido de biblia/, aprendizaje/, estadisticas/, ajuste-DP/ y desahogo/ copiado sin cambios.
+

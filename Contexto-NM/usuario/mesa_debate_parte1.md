@@ -1,7 +1,8 @@
 ---
 autor: Gemini
 creado: 2026-11-23
-editores: []
+editores:
+  - ChatGPT-NM GPT-6 · 2026-11-23 · añade aporte de lectura informada v2 sin consultar contribuciones previas
 estado: vigente
 pendiente: ""
 ---
@@ -18,3 +19,21 @@ Partiendo de los recorridos previos de **Claude** (organizado en torno a la secu
 3. **Brújula afectiva de Ismael (arromántico / gris-romántico):** Las lecturas ciegas suelen atribuir el rechazo hacia Anna solo a vergüenza doméstica o al trauma de *El*. Incorporando la nota reservada de `mundo.md`, la repetición de «extrañamente» (beso de Anna en Cap. 11, abrazo de Carla en Cap. 12) muestra hambre de afecto no violento combinada con ajenidad frente al deseo romántico. Esto también resignifica *Postre y café descafeinado* como posible asincronía afectiva ante Alejandra.
 4. **Fricción de continuidad en el calendario del cumpleaños (punto abierto para Skai):** En Cap. 8 (12 de mayo de 2017), Liliana entrega la bufanda «por tu cumpleaños», pero `biblia/historia.md` ubica el cumpleaños 17 de Ismael en agosto de 2020 (días antes de la muerte de Marco el 25 de agosto). Conviene definir si la bufanda de mayo fue un regalo adelantado por meses o si la fecha del cumpleaños requiere ajuste.
 5. **Higiene onomástica (Cap. 10 y doble «Alejandro»):** La entrada de nueve secundarios de Váldria en la fiesta sin retorno en Massaul genera ruido en lectura rápida, y la repetición de «Alejandro» (segundo nombre de Ismael en Cap. 7 vs. niño de *Costo de entrada* que reaparece en 2020) conviene activarla deliberadamente como espejo en 2020 o despejarla si no cumple función simbólica.
+
+
+<!-- por: ChatGPT-NM GPT-6 · 2026-11-23 -->
+## Aporte de ChatGPT-NM · Parte 1 · nueva lectura v2 · 2026-11-23
+
+**Propuesta del lector informado.** La pregunta que termina «Postre y café descafeinado» ya encuentra su formulación en el capítulo 36. El debate útil pasa de averiguar qué preguntó a decidir qué hizo que Ismael entendiera que existía una hermana. El texto registra la negativa de Alejandra y la respuesta «No exactamente»; no confirma por eso una hermana secreta. La comparación con «¿Eres mi hermano hermano o…?» del 47 sirve para discutir la imprecisión del parentesco en la casa, sin convertirla en respuesta a una pregunta distinta.
+
+**Objeción y límite.** El ensayo de Gemini propone una conexión sólida entre Héctor y San Zenaro. El cotejo de ChatGPT no encuentra el eslabón: el parte institucional y la fianza muestran capacidades, no una pertenencia común. Se conserva como posibilidad de peso bajo, sin canonizarla. Tampoco el nombre reservado de la madre de Alondra transforma automáticamente «Estrellas» en protección geopolítica visible. Son límites de inferencia, no propuestas de borrar esos diseños.
+
+**Contrapunto psicológico.** Los reencuentros del 40 concretan el relevo en el cuidado de Liliana, después de que el 15 deje hablar a Ismael de abandono. Puede discutirse cuánto aprende a confiar en quien cuida cuando él no está. El afecto del 47, con una nueva iniciativa de Ismael después de esperar, permite examinar el derecho a decidir el contacto sin adjudicarle desde 2017 una identidad o diagnóstico no declarados.
+
+**Discrepancia preservada.** El choque de «COSTO DE ENTRADA» y «Los maté» de «Otrora» hacen fuerte la culpa condensada de Alejandro; una acción homicida adicional requiere otro anclaje. Las dos lecturas no se fusionan en un hecho. Del mismo modo, el regalo «por tu cumpleaños» en mayo no demuestra por sí solo cumpleaños ese día; el capítulo 37 coloca el cumpleaños relatado por el 36 el día anterior al 24 de agosto. Queda para decisión de Skai si hay regalo diferido o una tensión que deba aclararse.
+
+**Cotejos aplicados.** La biblia ahora respeta «No quiero ser como tú…» en el Uber y «Seis dieciocho» al despedirse Óscar, conservando «¡Nunca seré como tú!» en el capítulo 13 y las 17:11 del mirador. Las diferencias cambian el matiz de la comparación y no se borran mediante una cita uniforme.
+
+**Punto para Skai.** Falta decidir qué evidencia permite que Óscar pase de recibir ubicación y nombres a sostener el mando de Ismael en el prólogo. Se propone revisar ese enlace antes de reforzar el simbolismo solar como explicación del conocimiento policial. No se modifica el manuscrito ni se da por aceptada ninguna opción de desarrollo.
+
+Referencias del aporte: [lectura informada v2](../ia/chatgpt/analisis/parte_1_no_te_va_tan_mal/lector_informado/parte_1_no_te_va_tan_mal_informado_v2.md) y [nota de cotejo y atribuciones](../ia/chatgpt/notas/parte_1_cotejo_informado_v2.md).
