@@ -5,6 +5,7 @@ editores:
   - Claude Opus 5.5 · 2026-11-20 · regla de portada sin generador de imágenes ni personajes
   - Claude Opus 5.5 · 2026-11-20 · sin conexión a GitHub se detiene el trabajo y se avisa a Skai
   - Claude Opus 5.5 · 2026-11-20 · se iguala el nivel de detalle con las instrucciones originales de Skai (sin resúmenes que pierdan matices)
+  - Gemini · 2026-11-22 · elimina [F], redefine [D] en dos lectores (2 PDF) y añade sección de mesas de debate solo para consulta de Skai
 estado: vigente
 pendiente: ""
 ---
@@ -23,7 +24,7 @@ El proyecto usa un sistema de ramas que se combinan o se separan según el promp
 - Presagios solo cuando la narración lo justifique.
 - Contención tonal que refleje el registro del manuscrito. Se prohíben términos inflados como "magistral" o "brillante".
 - Incluye hallazgos no solicitados (conexiones entre capítulos, semillas, ecos) con la misma contención.
-- La biblia, incluido lo que Skai ha platicado sobre el futuro de la novela, **no se usa**: solo el manuscrito. Las lecturas que el manuscrito ya permita pueden plantearse como hipótesis, entre otras posibles; ninguna se da por hecha hasta que el manuscrito la confirme o la vuelva mucho más explícita que una ambigüedad o suposición, con el criterio de los análisis previos a la biblia.
+- Para el **lector ciego** de `[D]`, la biblia, incluido lo que Skai ha platicado sobre el futuro de la novela, **no se usa**: solo el manuscrito; el **lector informado** de `[D]` sí puede consultar la biblia, el mundo y los trabajos previos de otras IA <!-- por: Gemini · 2026-11-22 -->. Las lecturas que el manuscrito ya permita pueden plantearse como hipótesis, entre otras posibles; ninguna se da por hecha hasta que el manuscrito la confirme o la vuelva mucho más explícita que una ambigüedad o suposición, con el criterio de los análisis previos a la biblia.
 
 **Exploración 🧭**
 - Enunciados sintéticos en lugar de listas. Ideas compactas que resumen la justificación narrativa.
@@ -32,7 +33,7 @@ El proyecto usa un sistema de ramas que se combinan o se separan según el promp
 ## Comandos
 
 ### [D] — análisis en PDF
-Genera el análisis en un PDF formateado (no .docx). La paleta y el diseño se derivan del capítulo o Parte analizados, con las convenciones tipográficas de sesiones previas.
+Realiza **dos trabajos** y entrega **2 PDF diferentes** formateados (no .docx) <!-- por: Gemini · 2026-11-22 -->: (1) **Lector ciego**, agente aislado que corre primero y recibe solo el manuscrito hasta lo analizado, sin biblia ni análisis guardados; y (2) **Lector informado**, que sí consulta la biblia, el mundo, decisiones reservadas y trabajos previos de otras IA en `Contexto/` (tanto para continuidad y semillas como para desviarse del camino ya recorrido y abrir otras rutas). La paleta y el diseño se derivan del capítulo o Parte analizados, con las convenciones tipográficas de sesiones previas.
 
 **Portada (página de entrada)**
 - No lleva diseño de croquis.
@@ -47,7 +48,9 @@ Genera el análisis en un PDF formateado (no .docx). La paleta y el diseño se d
 
 **Lector ciego**
 - El análisis lo redacta un agente que recibe solo el manuscrito, hasta lo analizado, y lee como quien va en ese punto del libro. No recibe análisis guardados ni la biblia.
-- La conversación principal arma el diseño y el PDF sin añadir ramas.
+- La conversación principal arma el diseño y los 2 PDF (ciego e informado) sin añadir ramas. La prohibición de etiquetas de autoría dentro de los entregables para Skai sigue vigente **tanto en el PDF ciego como en el PDF informado**; las etiquetas de autoría van solo en los `.md` del repo (incluida la mesa de debate) y en la conversación con Skai. Al finalizar el trabajo, el resumen o anotaciones en la conversación corre libremente como convenga.
+ 
+- El texto en `.md` de **ambos lectores** (ciego e informado) se guarda en la carpeta personal de la IA (`ia/<ia>/analisis/`). Además, con base en su versión privada, la IA escribe o edita en el archivo correspondiente de la sección de **mesas de debate** (si no existe, lo crea).
 
 **Columna vertebral**
 - Las preguntas que la unidad deja vivas.
@@ -91,9 +94,6 @@ No basta con que nada la contradiga, y lo esperable es que pocas lo sean. Si dos
 
 ### [DP] — mesa de desarrollo de trama
 Abre la mesa (ver «Mesa [DP]»). Entrega dos dossiers, con los que Skai escribe el capítulo final en el manuscrito. Con ambos dossiers terminados, pasa directamente a la versión ajustada en dos PDF (ver «Flujo»).
-
-### [F]
-Mismo flujo que [D], con menor exigencia analítica y registro relajado e informal.
 
 ### Sin comando
 Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, genera una definición enciclopédica centrada en la entidad, desde su primera hasta su última aparición.
@@ -152,7 +152,7 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
 
 ## Entrega
 - Los documentos van en español y en tercera persona, nombrando al autor como "Skai".
-- Ningún PDF de [D] o [F] lleva índice ni notas sobre su alcance o sobre la fuente de su contexto.
+- Ningún PDF de [D] lleva índice ni notas sobre su alcance o sobre la fuente de su contexto.
 - Cada archivo debe ser distinto de los anteriores.
 - Paletas y diseños se derivan del capítulo o Parte específicos que se trabajan.
 
@@ -160,7 +160,8 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
 - Todo el contexto persistente va en este repo, carpeta `Contexto/`, pensada para que todas las IA lean, aporten y actualicen. No se crean carpetas ni docs en contextos privados de otras plataformas; solo si es totalmente necesario (Skai no le ve motivo, porque todo convive en el repo).
 - El repo tiene archivos generales (compartidos) y una carpeta personal por IA (`ia/<ia>/`). Todo abierto, pero cada archivo lleva etiqueta de autoría (ver «Autoría»).
 - Si no se puede conectar a GitHub (leer o escribir en este repo), se detiene la solicitud de trabajo y se avisa a Skai para que lo revise antes de continuar. Si Skai decide seguir sin acceso de escritura, al final se le entrega el cambio exacto (archivo + texto). <!-- por: Claude Opus 5.5 · 2026-11-20 -->
-- **Análisis** ([D], [F] u otros): se permite guardar su **texto en .md** en la carpeta personal de la IA que lo hizo (`ia/<ia>/analisis/`). El diseño/PDF no se guarda.
+- **Análisis** ([D] u otros): se permite guardar el **texto en .md** de **ambos lectores** (ciego e informado) en la carpeta personal de la IA que lo hizo (`ia/<ia>/analisis/`). El diseño/PDF no se guarda.
+- **Mesas de debate** (`mesas_debate/`) <!-- por: Gemini · 2026-11-22 -->: sección hecha **únicamente para ser consultada por Skai**. Para cada archivo general o tema con contenido debatible (incluido el lector informado de `[D]`), las IA escriben y editan en formato de mesa de debate basándose en su versión privada (si el archivo no existe, lo crea la primera IA), con etiquetas de autoría. **Las IA nunca consultan esta sección**; para su uso y entendimiento interno siguen usando únicamente los archivos generales y las carpetas personales.
 - **Dossiers y registros de la mesa [DP]**: no se guardan (se entregan en la sesión).
 - **Datos para gráficos y estadísticas**: sí se guardan (`estadisticas/`).
 - **Excepción `biblia/`**: documenta la historia, el foreshadowing y el worldbuilding, y se edita cuando algo cambie.
