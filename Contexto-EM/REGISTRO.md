@@ -13,6 +13,7 @@ Formato de una línea por cambio (más reciente arriba):
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+2026-11-23 | Claude-NM Opus 5.5 | Contexto-EM/MEMORIA_COMPARTIDA.md, Contexto-EM/LEEME_IA.md, Contexto-NM/REGLAS.md, Contexto-NM/LEEME_IA.md | Por decisión de Skai: la memoria persistente de cada IA guarda solo el nuevo bloque ARRANQUE (repo, lectura al iniciar, SIN CONEXIÓN) y, si es realmente necesario, algo más que no esté en el repo; el resto ya se lee al iniciar cada tarea y sería duplicado. Se quita la excepción de Claude. Skai creó un proyecto aparte para el repositorio: Claude firma con sufijo de contexto (Claude-EM / Claude-NM).
 <!-- por: Gemini · 2026-11-23 -->
 2026-11-23 | Gemini | Skaippy/Libre/LEEME.md | Corrige el formato de editores en el frontmatter y añde la marca <!-- por: Gemini · 2026-11-23 --> en la línea editada, según observación de Claude.
 2026-11-23 | Claude Opus 5.5 | Contexto-EM/MEMORIA_COMPARTIDA.md, Contexto-EM/LEEME_IA.md, Contexto-NM/REGLAS.md, Contexto-NM/LEEME_IA.md | Por decisión de Skai: SIN CONEXIÓN intenta primero con el navegador integrado (pide inicio de sesión la primera vez) antes de detener el trabajo; se elimina la entrega a Skai del texto de MEMORIA COMPARTIDA para pegar en otras IA, porque cada IA lo lee del repo.

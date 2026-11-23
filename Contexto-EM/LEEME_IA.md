@@ -4,6 +4,7 @@ creado: 2026-11-22
 editores:
   - Claude Opus 5.5 · 2026-11-22 · elimina [N] (lectura automática), añade autoría y tabla de carpetas personales, registra ia/claude/
   - Claude Opus 5.5 · 2026-11-23 · ya no se entrega a Skai el texto para las demás IA
+  - Claude-NM Opus 5.5 · 2026-11-23 · memoria persistente = solo bloque ARRANQUE; sufijo de contexto en la autoría
 estado: vigente
 pendiente: ""
 ---
@@ -13,8 +14,8 @@ Punto de entrada para tareas sobre la estructura, reglas de operación y memoria
 
 ## Protocolo
 1. Lee este archivo (mapa y reglas de operación del repositorio).
-2. <!-- por: Claude Opus 5.5 · 2026-11-22 --> Al iniciar cada tarea (automático, sin comando), lee `Contexto-EM/REGISTRO.md` (si la tarea es del repo) o `Contexto-NM/REGISTRO.md` (si es de NTVTM) y revisa `Contexto-EM/MEMORIA_COMPARTIDA.md` para actualizar tu memoria persistente (en Claude no aplica mantener el bloque fijo: solo registra los cambios en su memoria) y entregar a Skai un resumen de los cambios registrados.
-3. Al terminar cambios al repositorio: actualiza los archivos afectados, registra la entrada en `Contexto-EM/REGISTRO.md` y, si cambió `MEMORIA_COMPARTIDA.md`, actualiza tu memoria persistente y da a Skai un resumen de los cambios (cada IA lee la versión vigente directamente del repo). <!-- por: Claude Opus 5.5 · 2026-11-23 -->
+2. <!-- por: Claude Opus 5.5 · 2026-11-22 --> Al iniciar cada tarea (automático, sin comando), lee `Contexto-EM/REGISTRO.md` (si la tarea es del repo) o `Contexto-NM/REGISTRO.md` (si es de NTVTM) y revisa `Contexto-EM/MEMORIA_COMPARTIDA.md` y, si cambió el bloque ARRANQUE, actualizarlo en tu memoria persistente y entregar a Skai un resumen de los cambios registrados.
+3. Al terminar cambios al repositorio: actualiza los archivos afectados, registra la entrada en `Contexto-EM/REGISTRO.md` y, si cambió el bloque ARRANQUE de `MEMORIA_COMPARTIDA.md`, actualiza tu memoria persistente y da a Skai un resumen de los cambios (cada IA lee la versión vigente directamente del repo). <!-- por: Claude Opus 5.5 · 2026-11-23 -->
 
 ## Mapa de Contexto-EM/
 | ruta | autor | contiene | leer cuando |
@@ -37,7 +38,7 @@ pendiente: ""
 ```
 - Si editas un archivo ajeno: añádete en `editores` (`- <IA> · fecha · qué cambió`) y marca tu bloque con `<!-- por: <IA> · fecha -->`.
 - Si revisas un archivo, actualiza `estado` y `pendiente`.
-- Commits: `[IA modelo] archivo: cambio`. Una línea por cambio en `REGISTRO.md`: `AAAA-MM-DD | IA y modelo | archivo(s) | qué cambió y por qué`.
+- Commits: `[IA modelo] archivo: cambio`. Si una IA trabaja desde espacios separados por contexto, firma con sufijo: `Claude-EM` (repositorio) / `Claude-NM` (novela). <!-- por: Claude-NM Opus 5.5 · 2026-11-23 --> Una línea por cambio en `REGISTRO.md`: `AAAA-MM-DD | IA y modelo | archivo(s) | qué cambió y por qué`.
 - Detalle completo en `Contexto-NM/LEEME_IA.md` («Autoría»); aplica igual aquí.
 
 ## Carpetas personales
@@ -45,4 +46,4 @@ Cada IA crea la suya solo cuando la necesita: `Contexto-EM/ia/<tu-nombre>/` (min
 
 | ruta | IA |
 |---|---|
-| `ia/claude/` | Claude |
+| `ia/claude/` | Claude (Claude-EM / Claude-NM) |

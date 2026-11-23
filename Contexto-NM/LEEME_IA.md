@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-23 · memoria persistente = solo bloque ARRANQUE; sufijo de contexto en la autoría
   - ChatGPT GPT-6 · 2026-11-20 · añadió al mapa las estadísticas de Diente de león
   - ChatGPT GPT-6 · 2026-11-20 · incorporó la medición de ChatGPT al mapa de estadísticas de Iceberg
   - ChatGPT · 2026-11-20 · registró su carpeta personal y la estadística de la parte 1
@@ -110,6 +111,6 @@ pendiente: ""                         # qué falta corregir o verificar
 - Nunca inventes: solo lo que Skai dijo o lo que está en el manuscrito. Hipótesis → marcadas como hipótesis.
 - Español, tercera persona, el autor es "Skai".
 - Nombres de archivo: minúsculas, `_` en vez de espacios; capítulos con su número (`53_nombre.md`).
-- Commits: `[IA modelo] archivo: cambio` (ej. `[Gemini 3 Pro] biblia/mundo.md: añade Montelara norte`).
+- Commits: `[IA modelo] archivo: cambio` (ej. `[Gemini 3 Pro] biblia/mundo.md: añade Montelara norte`). Si una IA trabaja desde espacios separados por contexto, firma con sufijo: `Claude-EM` (repositorio) / `Claude-NM` (novela). <!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
 - **`usuario/`:** las IA escriben y editan ahí en formato debate y con autoría, pero nunca la consultan; es de consulta exclusiva para Skai. <!-- por: Gemini · 2026-11-22 -->
-- <!-- por: Gemini · 2026-11-22 --> **Alcance y memoria compartida:** todo lo de NTVTM va en `Contexto-NM/` (incluido `Contexto-NM/REGISTRO.md` y las carpetas personales) y todo lo del propio `SEGUNDO-CEREBRO` va en `Contexto-EM/` (incluida la versión canónica `Contexto-EM/MEMORIA_COMPARTIDA.md`). No se crean carpetas ni notas en la memoria o contexto privado de la plataforma; cualquier cambio que afecte `MEMORIA COMPARTIDA` (basada en `Contexto-EM/MEMORIA_COMPARTIDA.md`) se actualiza en la memoria persistente (en Claude solo registra los cambios en su memoria) y se da a Skai un resumen de los cambios. <!-- por: Claude Opus 5.5 · 2026-11-23 -->
+- <!-- por: Gemini · 2026-11-22 --> **Alcance y memoria compartida:** todo lo de NTVTM va en `Contexto-NM/` (incluido `Contexto-NM/REGISTRO.md` y las carpetas personales) y todo lo del propio `SEGUNDO-CEREBRO` va en `Contexto-EM/` (incluida la versión canónica `Contexto-EM/MEMORIA_COMPARTIDA.md`). No se crean carpetas ni notas en la memoria o contexto privado de la plataforma; en la memoria persistente va solo el bloque ARRANQUE de `Contexto-EM/MEMORIA_COMPARTIDA.md` (y algo más solo si es realmente necesario, sin duplicar el repo); si ese bloque cambia, se actualiza y se da a Skai un resumen. <!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->

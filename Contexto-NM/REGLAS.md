@@ -10,6 +10,7 @@ editores:
   - Gemini · 2026-11-22 · añade comando [N], actualiza rutas a Contexto-NM/ y Contexto-EM/ y renombra MEMORIA COMPARTIDA
   - Claude Opus 5.5 · 2026-11-22 · elimina el comando [N] (la lectura pasa a ser automática) y corrige redacción de «memoria persistente»
   - Claude Opus 5.5 · 2026-11-23 · sin conexión se intenta con el navegador integrado; ya no se entrega texto para pegar en otras IA
+  - Claude-NM Opus 5.5 · 2026-11-23 · memoria persistente = solo bloque ARRANQUE; sufijo de contexto en la autoría
 estado: vigente
 pendiente: ""
 ---
@@ -177,12 +178,12 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
 - La prohibición de guardar trama aplica a las memorias propias de cada IA, no a estas carpetas: una memoria puede guardar preferencias de Skai y del manuscrito (escritura, técnica, valores), pero no la trama.
 - Al cambiar reglas o memoria, se informa a Skai en el chat sobre los cambios.
 - <!-- por: Gemini · 2026-11-22 --> El uso del repositorio, `Contexto-NM/REGISTRO.md` (NTVTM), `Contexto-EM/REGISTRO.md` (repositorio) y las carpetas personales (`Contexto-NM/ia/<ia>/`) cubre tanto **NTVTM** como temas y cambios del propio repositorio **`SEGUNDO-CEREBRO`**. Solo cuando una tarea no esté relacionada con NTVTM ni con `SEGUNDO-CEREBRO` no se consulta la memoria compartida; en la memoria persistente de la plataforma tampoco se registran temas ajenos.
-- No crear carpetas ni notas en la memoria o el contexto privado de la plataforma; en la memoria persistente se guarda solo lo indispensable para tener limpio `MEMORIA COMPARTIDA` (según `Contexto-EM/MEMORIA_COMPARTIDA.md`) sin duplicar contenido del repositorio; en Claude no aplica mantener ese bloque fijo: Claude solo registra los cambios en su memoria.
-- Siempre que un cambio en el repositorio afecte `MEMORIA COMPARTIDA` (en `Contexto-EM/MEMORIA_COMPARTIDA.md`), la IA actualiza su memoria persistente (en Claude solo registra los cambios en su memoria) y entrega a Skai un resumen de los cambios. <!-- por: Claude Opus 5.5 · 2026-11-23 -->
+- <!-- por: Claude-NM Opus 5.5 · 2026-11-23 --> No crear carpetas ni notas en el contexto privado de la plataforma. En la memoria persistente se guarda el bloque ARRANQUE de `Contexto-EM/MEMORIA_COMPARTIDA.md` y, solo si es realmente necesario, algo más; nunca lo que ya está en el repositorio.
+- Si cambia el bloque ARRANQUE, la IA lo actualiza en su memoria persistente y entrega a Skai un resumen de los cambios.
 
 ## Autoría (resumen; detalle en `LEEME_IA.md`)
 - Cada archivo del repo lleva etiqueta de autor (frontmatter) y cada edición de otra IA queda marcada. Todo es abierto: cualquier IA lee y corrige, pero se sabe quién lo hizo, qué falta corregir y qué está bien.
-- Cada cambio deja una línea en `REGISTRO.md`; commits con el formato `[IA modelo] archivo: cambio`.
+- Cada cambio deja una línea en `REGISTRO.md`; commits con el formato `[IA modelo] archivo: cambio` (con sufijo de contexto si la IA trabaja desde espacios separados: `Claude-EM` / `Claude-NM`).
 - En la conversación con Skai, al citar trabajo de otra IA se atribuye: «ChatGPT dice que…», «Gemini remarcó que…».
 - Las etiquetas viven solo en los archivos del repo y en la conversación; **nunca** dentro de los entregables para Skai (PDF, dossiers, versiones ajustadas, análisis entregados).
 
