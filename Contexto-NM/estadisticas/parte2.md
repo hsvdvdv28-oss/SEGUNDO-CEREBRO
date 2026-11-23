@@ -3,6 +3,7 @@ autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-11-18
 editores:
   - ChatGPT GPT-6 · 2026-11-20 · incorporó el recuento y el inventario de la nueva lectura [D]
+  - Gemini · 2026-11-23 · incorporó tercera medición independiente de ramas y detectabilidad de [D] y nota de fecha del cap. 26
 estado: vigente
 pendiente: ""
 ---
@@ -142,3 +143,23 @@ En las celdas por personaje se leen **nacidas / cerradas / vivas al final**. El 
 | P09 | Sahara | P2, «Me disculpo» y «ORO». Poner el cuerpo al servicio del cuidado y medir cómo lo recibe el otro | Viva. En «Todos los besos que me diste» la cercanía precipita una discusión sobre lo que son y cómo pueden elegir. |
 | P10 | Marco | P2, «La Avellana». Escuchar e intervenir sobre los límites del otro | Viva. El relato parcial, el café y el comentario a Leo muestran la contradicción en una sola secuencia. |
 | P11 | Fernanda | P2, «La verdad» y «Cimiento». Dar hogar mientras también va necesitando cuidado | Cerrada para Fernanda en «Abajo». Sus consecuencias en los demás ya están en P01 y H15. |
+<!-- por: Gemini · 2026-11-23 -->
+## Ramas y detectabilidad · tercera medición independiente ([D] del 23 nov 2026)
+
+Lectura ciega aislada (lector atento + lector rápido de corrido) sobre el manuscrito oficial (`NTVTM En proceso`, Parte 2 *Sahara*, caps. 14–30, 36 043 palabras). Establecimiento dominante: **la casa de Fernanda** en Valcera. Nota de continuidad: el cap. 26 (*Amarillo*) lleva fecha explícita `31 de Mayo` en el manuscrito vigente (alineado con `historia.md`; *Prioridad* corresponde al `03 de Junio`).
+
+- **Totales Parte 2 (solo ramas nacidas en Parte 2, caps. 14–30):** **26 nacidas** (16 H / 10 P), **9 cerradas** (7 H / 2 P), **17 vivas al cierre del cap. 30** (9 H / 8 P).
+- **Lecturas sólidas:** **5** (RH-04 Marco/Sahara, RH-06 Marco/Ismael-Leo, RP-01 Ismael desplazamiento Liliana→Sahara, RP-02 Ismael máscara cortés vs. cálculo frío, RP-03 Sahara armadura/apego/huida).
+- **Detectabilidad:** 18 detalles en ambas lecturas · 11 solo en la atenta · 8 detalles/fricciones solo en la lectura rápida (omisión de sujetos en caps. 18, 22, 23, 27, 28 y 30; salto horario 7:20→07:11 en cap. 23; doble salto temporal en cap. 27; falta de separador visual en cap. 24; fecha sin actualizar en *Alianzas*; alternancia residual Sara/Sahara en cap. 28; sigla «TUM dos» en cap. 30 e «Iztapalapa» en cap. 18).
+
+| Personaje titular | Historia (Nac. / Cerr. / Vivas) | Personaje (Nac. / Cerr. / Vivas) | Total (Nac. / Cerr. / Vivas) |
+|---|---|---|---|
+| Ismael | 3 / 1 / 2 | 2 / 0 / 2 | 5 / 1 / 4 |
+| Sahara | 5 / 4 / 1 | 2 / 0 / 2 | 7 / 4 / 3 |
+| Marco Montelara («El Señor») | 3 / 0 / 3 | 1 / 0 / 1 | 4 / 0 / 4 |
+| Fernanda | 2 / 0 / 2 | 1 / 1 / 0 | 3 / 1 / 2 |
+| Emmanuel | 2 / 2 / 0 | 1 / 1 / 0 | 3 / 3 / 0 |
+| Esteban | 1 / 0 / 1 | 1 / 0 / 1 | 2 / 0 / 2 |
+| Julián | 0 / 0 / 0 | 1 / 0 / 1 | 1 / 0 / 1 |
+| Leo | 0 / 0 / 0 | 1 / 0 / 1 | 1 / 0 / 1 |
+| **Total** | **16 / 7 / 9** | **10 / 2 / 8** | **26 / 9 / 17** |
