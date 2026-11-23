@@ -13,6 +13,7 @@ editores:
   - ChatGPT GPT-6 · 2026-11-20 · registró la actualización de la portada [D] de la parte 1
   - ChatGPT · 2026-11-20 · registró la primera lectura [D] de la parte 1
   - ChatGPT GPT-6 · 2026-11-20 · registró el cotejo de la geografía y el capítulo 52
+  - Gemini · 2026-11-22 · registró cambios a REGLAS.md y LEEME_IA.md
 estado: vigente
 pendiente: ""
 ---
@@ -24,6 +25,8 @@ Formato de una línea por cambio:
 
 ---
 
+<!-- por: Gemini · 2026-11-22 -->
+2026-11-22 | Gemini | REGLAS.md, LEEME_IA.md | Elimina [F]; redefine [D] en dos trabajos y 2 PDF (lector ciego e informado, ambos en .md en carpeta personal y sin autoría en PDF); añade sección mesas_debate/ de consulta exclusiva para Skai (las IA escriben y editan en formato debate, pero nunca la consultan).
 <!-- por: ChatGPT GPT-6 (Codex) · 2026-11-20 -->
 2026-11-20 | ChatGPT GPT-6 (Codex) | Skaippy/Libre/LEEME.md | Se abrió la memoria de consulta libre de Skaippy, separada del contexto de NTVTM.
 
