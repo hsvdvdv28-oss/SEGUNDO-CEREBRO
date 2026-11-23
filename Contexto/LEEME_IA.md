@@ -8,6 +8,7 @@ editores:
   - Claude Opus 5.5 · 2026-11-20 · coautoría de estadisticas/parte1.md
   - Claude Opus 5.5 · 2026-11-20 · añade estadisticas/parte3.md al mapa
   - Claude Opus 5.5 · 2026-11-20 · añade estadisticas/parte4.md al mapa
+  - Gemini · 2026-11-22 · actualiza protocolo tras eliminar [F], añade doble lector en [D] y sección mesas_debate solo para Skai
 estado: vigente
 pendiente: ""
 ---
@@ -19,7 +20,7 @@ pendiente: ""
 
 ## Protocolo
 1. Este archivo (mapa + reglas de autoría).
-2. `REGLAS.md` — cómo trabaja Skai: comandos `[D]`, `[DP]`, `[F]`, entrega, técnica. Obligatorio antes de producir nada.
+2. `REGLAS.md` — cómo trabaja Skai: comandos `[D]`, `[DP`, ]entrega, técnica. Obligatorio antes de producir nada.
 3. Solo los archivos que la tarea necesita. No leas todo.
 4. Al terminar: actualiza lo que cambió, etiqueta tu autoría y añade una línea en `REGISTRO.md`.
 
@@ -33,10 +34,12 @@ Contexto/
     LEEME.md      qué hay, qué tiene pendiente
     analisis/     análisis en .md (texto, no diseño)
     notas/        hallazgos, propuestas, revisiones de archivos de otras IA
+  mesas_debate/                          ← MESAS DE DEBATE: solo para consulta de Skai (las IA escriben/editan en formato debate, nunca la consultan)
 ```
 - **Generales:** una sola versión por tema, editable por cualquier IA. Es lo que todas leen primero.
 - **Personales (`ia/<ia>/`):** cada IA crea y mantiene **solo la suya** (`ia/claude/`, `ia/chatgpt/`, `ia/gemini/`…, nombre en minúsculas). Ahí van su trabajo propio, borradores de cambios y revisiones. Todo es abierto: las demás pueden leerlo y comentarlo, pero no reescriben carpeta ajena; si corrigen algo, lo dejan en sus propias `notas/` o lo llevan al general.
 - **Pasar de personal a general:** cuando un hallazgo está confirmado por el manuscrito o aprobado por Skai, se integra al archivo general con marca de autor.
+- **Mesas de debate (`mesas_debate/`):** espacio de consulta exclusiva para Skai; las IA escriben y editan en formato debate, pero nunca la consultan. <!-- por: Gemini · 2026-11-22 -->
 
 ## Autoría (obligatoria)
 **Frontmatter** al inicio de cada `.md`:
@@ -61,9 +64,9 @@ pendiente: ""                         # qué falta corregir o verificar
 |---|---|---|---|
 | `REGLAS.md` | Skai (redactado por Claude) | Instrucciones de Skai: comandos, mesa [DP], entrega, qué se guarda, técnica | Siempre |
 | `REGISTRO.md` | todas | Bitácora de cambios | Antes de editar y al terminar |
-| `biblia/mundo.md` | Claude | Massaul y alrededores, organizaciones (MEDA, De la Villa, San Zenaro, Montelara), lugares, trasfondo reservado | Worldbuilding, continuidad, [DP]. **No** en análisis [D]/[F] |
-| `biblia/historia.md` | Claude | Cronología 2007–2021, historia reservada FEM/MEDA/De la Villa | Continuidad, [DP]. **No** en análisis |
-| `biblia/presagios.md` | Claude | Hilos abiertos y semillas: prólogo, Sol invertido, muerte de Marco, apellidos, poema del cometa, astrología reservada | Planear trama, rastrear semillas. **No** en análisis |
+| `biblia/mundo.md` | Claude | Massaul y alrededores, organizaciones (MEDA, De la Villa, San Zenaro, Montelara), lugares, trasfondo reservado | Worldbuilding, continuidad, [DP]. **No** en lector ciego de [D]; **Sí** en lector informado de [D].
+| `biblia/historia.md` | Claude | Cronología 2007–2021, historia reservada FEM/MEDA/De la Villa | Continuidad, [DP]. **No** en lector ciego de [D]; **Sí** en lector informado de [D]. |
+| `biblia/presagios.md` | Claude | Hilos abiertos y semillas: prólogo, Sol invertido, muerte de Marco, apellidos, poema del cometa, astrología reservada | Planear trama, rastrear semillas. **No** en lector ciego de [D]; **Sí** en lector informado de [D]. |
 | `aprendizaje/guia.md` | Claude | Reglas y formato de la carpeta de aprendizaje | Antes de escribir en `aprendizaje/` |
 | `aprendizaje/patrones.md` | Claude | Perfil de escritura de Skai: qué conserva/descarta, principios, niveles de astrología | Antes de [DP] o de escribir/ajustar prosa |
 | `aprendizaje/00_atavico.md` | Claude | Versiones IA → final de Skai, «Atávico» | Referencia de cómo Skai reescribe |
@@ -95,10 +98,11 @@ pendiente: ""                         # qué falta corregir o verificar
 ## Reglas de escritura
 - **Todo el contexto persistente va aquí.** No crees carpetas ni docs en contextos privados de otras plataformas.
 - Edita el archivo existente antes de crear uno nuevo. Archivo general nuevo → añádelo al mapa.
-- **Sí se guarda:** biblia (marcando **reservado** lo que el lector aún no sabe y «decisión de Skai» lo que él contó fuera del manuscrito), aprendizaje, estadísticas, desahogo, y análisis en `.md` dentro de tu carpeta personal.
+- **Sí se guarda:** biblia (marcando **reservado** lo que el lector aún no sabe y «decisión de Skai» lo que él contó fuera del manuscrito), aprendizaje, estadísticas, desahogo, y análisis en `.md` dentro de tu carpeta personal. Se guardan ambos lectores de `[D]` (ciego e informado) en `.md` en la carpeta personal. <!-- por: Gemini · 2026-11-22 -->
 - **No se guarda:** diseño/PDF de análisis ni dossiers o registros de [DP].
 - La biblia solo se actualiza con la versión oficial de Skai en el manuscrito.
 - Nunca inventes: solo lo que Skai dijo o lo que está en el manuscrito. Hipótesis → marcadas como hipótesis.
 - Español, tercera persona, el autor es "Skai".
 - Nombres de archivo: minúsculas, `_` en vez de espacios; capítulos con su número (`53_nombre.md`).
 - Commits: `[IA modelo] archivo: cambio` (ej. `[Gemini 3 Pro] biblia/mundo.md: añade Montelara norte`).
+- **`mesas_debate/`:** las IA escriben y editan ahí en formato debate y con autoría, pero nunca la consultan; es de consulta exclusiva para Skai. <!-- por: Gemini · 2026-11-22 -->
