@@ -14,6 +14,7 @@ Formato de una línea por cambio (más reciente arriba):
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+| 2026-11-23 | Gemini | ia/gemini/notas/acceso_github_navegador.md | Documenta causa y solución práctica ante errores de acceso/visualización de GitHub desde el navegador integrado (a petición de Skai). |
 <!-- por: ChatGPT-EM GPT-6 · 2026-11-23 -->
 2026-11-23 | ChatGPT-EM GPT-6 | Contexto-EM/MEMORIA_COMPARTIDA.md, Contexto-EM/LEEME_IA.md, Contexto-NM/LEEME_IA.md, Contexto-NM/REGLAS.md | Por petición de Skai: una tarea repetida agrupa el .md existente en una carpeta homónima; permite actualización, versión independiente o ambas, con original preservado y numeración sin colisiones. Se distinguen versiones de referencia y alternativas, se mantienen separados los lectores de [D] y se actualizan referencias al trasladar. El mantenimiento de reglas e índices conserva sus rutas. Se modifica el protocolo; no se regeneran ni trasladan análisis en esta tarea.
 2026-11-23 | Claude-NM Opus 5.5 | Contexto-EM/MEMORIA_COMPARTIDA.md, Contexto-EM/LEEME_IA.md, Contexto-NM/REGLAS.md, Contexto-NM/LEEME_IA.md | Por decisión de Skai: la memoria persistente de cada IA guarda solo el nuevo bloque ARRANQUE (repo, lectura al iniciar, SIN CONEXIÓN) y, si es realmente necesario, algo más que no esté en el repo; el resto ya se lee al iniciar cada tarea y sería duplicado. Se quita la excepción de Claude. Skai creó un proyecto aparte para el repositorio: Claude firma con sufijo de contexto (Claude-EM / Claude-NM).
