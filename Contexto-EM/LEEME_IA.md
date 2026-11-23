@@ -3,6 +3,7 @@ autor: Gemini
 creado: 2026-11-22
 editores:
   - Claude Opus 5.5 · 2026-11-22 · elimina [N] (lectura automática), añade autoría y tabla de carpetas personales, registra ia/claude/
+  - Claude Opus 5.5 · 2026-11-23 · ya no se entrega a Skai el texto para las demás IA
 estado: vigente
 pendiente: ""
 ---
@@ -13,7 +14,7 @@ Punto de entrada para tareas sobre la estructura, reglas de operación y memoria
 ## Protocolo
 1. Lee este archivo (mapa y reglas de operación del repositorio).
 2. <!-- por: Claude Opus 5.5 · 2026-11-22 --> Al iniciar cada tarea (automático, sin comando), lee `Contexto-EM/REGISTRO.md` (si la tarea es del repo) o `Contexto-NM/REGISTRO.md` (si es de NTVTM) y revisa `Contexto-EM/MEMORIA_COMPARTIDA.md` para actualizar tu memoria persistente (en Claude no aplica mantener el bloque fijo: solo registra los cambios en su memoria) y entregar a Skai un resumen de los cambios registrados.
-3. Al terminar cambios al repositorio: actualiza los archivos afectados, registra la entrada en `Contexto-EM/REGISTRO.md` y, si cambió `MEMORIA_COMPARTIDA.md`, actualiza tu memoria persistente y pásale a Skai el texto actualizado para las demás IA.
+3. Al terminar cambios al repositorio: actualiza los archivos afectados, registra la entrada en `Contexto-EM/REGISTRO.md` y, si cambió `MEMORIA_COMPARTIDA.md`, actualiza tu memoria persistente y da a Skai un resumen de los cambios (cada IA lee la versión vigente directamente del repo). <!-- por: Claude Opus 5.5 · 2026-11-23 -->
 
 ## Mapa de Contexto-EM/
 | ruta | autor | contiene | leer cuando |

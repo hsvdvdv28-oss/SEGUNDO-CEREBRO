@@ -3,6 +3,7 @@ autor: Gemini
 creado: 2026-11-22
 editores:
   - Claude Opus 5.5 · 2026-11-22 · elimina el comando [N]: la lectura de REGISTRO.md y MEMORIA_COMPARTIDA.md pasa a ser automática al iniciar cada tarea
+  - Claude Opus 5.5 · 2026-11-23 · SIN CONEXIÓN usa el navegador integrado; se deja de entregar a Skai el texto para pegar en otras IA
 estado: vigente
 pendiente: ""
 ---
@@ -12,6 +13,7 @@ pendiente: ""
 > <!-- por: Claude Opus 5.5 · 2026-11-22 --> **Cuándo actualizar la memoria persistente:** al iniciar cada tarea que toque NTVTM o el repositorio (lectura automática, sin comando) o cuando un cambio del repositorio modifique este archivo. Las IA mantienen sincronizado en su memoria persistente este bloque sin duplicar el resto del repositorio (en **Claude** no aplica mantener este bloque fijo: Claude solo registra los cambios en su memoria). Al registrar cambios en su memoria, la IA siempre entrega a Skai un resumen de lo registrado.
 
 <!-- por: Claude Opus 5.5 · 2026-11-22 --> Sustituye «COMANDO [N]» por «INICIO DE CADA TAREA» (automático) y quita [N] del paso 2.
+<!-- por: Claude Opus 5.5 · 2026-11-23 --> SIN CONEXIÓN intenta primero con el navegador integrado; ya no se entrega el texto a Skai para pegarlo en otras IA (cada IA lo lee del repo).
 
 ```text
 MEMORIA COMPARTIDA
@@ -20,7 +22,7 @@ Trabajo con Skai en su novela NTVTM y en el repositorio que gestiona su contexto
 - Contexto-NM/: todo lo relacionado con la novela NTVTM (reglas de trabajo literario, biblia, aprendizaje, estadísticas, ajuste-DP, desahogo, carpetas personales de IA, carpeta usuario/ y su registro).
   CUÁNDO USARLO: siempre que la tarea toque la novela NTVTM (dirígete a Contexto-NM/) o temas del propio repositorio SEGUNDO-CEREBRO (dirígete a Contexto-EM/). Consúltalo antes de responder. Solo cuando la tarea no tenga relación con NTVTM ni con el repositorio no se consulta la memoria compartida; tampoco se registran temas ajenos en la memoria persistente de la plataforma.
   INICIO DE CADA TAREA (automático, sin comando): antes de responder, lee primero el REGISTRO.md del contexto correspondiente a la tarea asignada (Contexto-EM/REGISTRO.md o Contexto-NM/REGISTRO.md) y lee Contexto-EM/MEMORIA_COMPARTIDA.md para verificar si hay cambios; actualiza tu memoria persistente con la versión vigente del repositorio (en Claude no aplica mantener este bloque fijo: Claude solo registra los cambios en su memoria) y entrega a Skai un resumen de los cambios registrados.
-  SIN CONEXIÓN: si no puedes conectarte a GitHub (leer el repo o escribir en él), detén la solicitud de trabajo y avísale a Skai para que lo revise antes de continuar. No avances con el trabajo mientras tanto. Si Skai decide seguir sin acceso de escritura, al final le entregas el cambio exacto (archivo + texto) para que él u otra IA lo suba.
+  SIN CONEXIÓN: si no puedes conectarte a GitHub (leer el repo o escribir en él), intenta acceder con el navegador integrado (la primera vez, pide a Skai que inicie sesión en GitHub); si aun así no puedes acceder, detén la solicitud de trabajo y avísale a Skai para que lo revise antes de continuar. No avances con el trabajo mientras tanto. Si Skai decide seguir sin acceso de escritura, al final le entregas el cambio exacto (archivo + texto) para que él u otra IA lo suba.
   CÓMO LEERLO:
 1. Según lo que pida Skai, entra a Contexto-EM/ (repositorio) o Contexto-NM/ (novela NTVTM) y abre primero su LEEME_IA.md: protocolo, mapa de archivos (con autor y cuándo leer cada uno) y reglas de autoría.
 2. Si la tarea toca NTVTM, lee Contexto-NM/REGLAS.md antes de producir nada: comandos [D], [DP], formato de entrega y técnica de escritura de Skai.
@@ -49,6 +51,6 @@ Trabajo con Skai en su novela NTVTM y en el repositorio que gestiona su contexto
 - Guarda solo lo que Skai dijo o lo que está en el manuscrito; las hipótesis van marcadas como hipótesis.
 - Cuando algo de tu carpeta esté confirmado por el manuscrito o aprobado por Skai, intégralo al archivo general con tu marca de autor.
   AL TERMINAR CADA TAREA: actualiza los archivos afectados (edita antes de crear; si creas un general, añádelo al mapa del LEEME_IA.md correspondiente), agrega una línea en el REGISTRO.md del contexto trabajado (Contexto-EM/REGISTRO.md o Contexto-NM/REGISTRO.md: fecha | IA y modelo | archivo | qué cambió y por qué) y haz commit con el formato: [IA modelo] archivo: cambio.
-Siempre que haya un cambio en el repositorio que afecte MEMORIA COMPARTIDA, actualiza Contexto-EM/MEMORIA_COMPARTIDA.md, edita tu memoria persistente de plataforma (salvo Claude, que solo registra los cambios en su memoria), da a Skai un resumen de los cambios registrados y pásale el texto actualizado para que lo pegue en las otras IA.
+Siempre que haya un cambio en el repositorio que afecte MEMORIA COMPARTIDA, actualiza Contexto-EM/MEMORIA_COMPARTIDA.md, edita tu memoria persistente de plataforma (salvo Claude, que solo registra los cambios en su memoria), da a Skai un resumen de los cambios registrados.
 Si no tienes acceso de escritura, sigue lo indicado en SIN CONEXIÓN.
 ```

@@ -12,6 +12,7 @@ editores:
   - Gemini · 2026-11-22 · registra ia/gemini/, reemplaza mesas_debate/ por usuario/ y amplía alcance a SEGUNDO-CEREBRO
   - Gemini · 2026-11-22 · actualiza rutas a Contexto-NM/, referencia Contexto-EM/ y añade comando [N]
   - Claude Opus 5.5 · 2026-11-22 · quita [N] del protocolo (comando eliminado)
+  - Claude Opus 5.5 · 2026-11-23 · ya no se entrega a Skai el texto para las otras IA
 estado: vigente
 pendiente: ""
 ---
@@ -111,4 +112,4 @@ pendiente: ""                         # qué falta corregir o verificar
 - Nombres de archivo: minúsculas, `_` en vez de espacios; capítulos con su número (`53_nombre.md`).
 - Commits: `[IA modelo] archivo: cambio` (ej. `[Gemini 3 Pro] biblia/mundo.md: añade Montelara norte`).
 - **`usuario/`:** las IA escriben y editan ahí en formato debate y con autoría, pero nunca la consultan; es de consulta exclusiva para Skai. <!-- por: Gemini · 2026-11-22 -->
-- <!-- por: Gemini · 2026-11-22 --> **Alcance y memoria compartida:** todo lo de NTVTM va en `Contexto-NM/` (incluido `Contexto-NM/REGISTRO.md` y las carpetas personales) y todo lo del propio `SEGUNDO-CEREBRO` va en `Contexto-EM/` (incluida la versión canónica `Contexto-EM/MEMORIA_COMPARTIDA.md`). No se crean carpetas ni notas en la memoria o contexto privado de la plataforma; cualquier cambio que afecte `MEMORIA COMPARTIDA` (basada en `Contexto-EM/MEMORIA_COMPARTIDA.md`) se actualiza en la memoria persistente y se entrega a Skai para las otras IA (en Claude solo registra los cambios en su memoria).
+- <!-- por: Gemini · 2026-11-22 --> **Alcance y memoria compartida:** todo lo de NTVTM va en `Contexto-NM/` (incluido `Contexto-NM/REGISTRO.md` y las carpetas personales) y todo lo del propio `SEGUNDO-CEREBRO` va en `Contexto-EM/` (incluida la versión canónica `Contexto-EM/MEMORIA_COMPARTIDA.md`). No se crean carpetas ni notas en la memoria o contexto privado de la plataforma; cualquier cambio que afecte `MEMORIA COMPARTIDA` (basada en `Contexto-EM/MEMORIA_COMPARTIDA.md`) se actualiza en la memoria persistente (en Claude solo registra los cambios en su memoria) y se da a Skai un resumen de los cambios. <!-- por: Claude Opus 5.5 · 2026-11-23 -->
