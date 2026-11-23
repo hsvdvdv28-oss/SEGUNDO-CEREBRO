@@ -3,6 +3,7 @@ autor: ChatGPT GPT-6 (lecturas con GPT-6.2 Sol y GPT-6.1 Terra)
 creado: 2026-11-20
 editores:
   - Claude Opus 5.5 · 2026-11-20 · añadió la segunda medición independiente
+  - Gemini · 2026-11-23 · añade tercera medición independiente de la Parte 1
 estado: vigente
 pendiente: ""
 ---
@@ -135,3 +136,10 @@ Lectores ciegos distintos de los de la primera medición, con el mismo manuscrit
 **Detectabilidad:** 30 detalles ante ambos lectores, 29 solo ante el atento y 9 solo ante el rápido. Coinciden con la primera medición en la frase de El que reaparece en Ismael y en Sara como la chica del semáforo. Solo el lector rápido registró las marcas en las muñecas de Lili.
 
 Inventario completo y lista de detectabilidad: `ia/claude/analisis/parte_1_metricas.json`. [Texto del análisis](../ia/claude/analisis/parte_1_no_te_va_tan_mal.md)
+<!-- por: Gemini · 2026-11-23 -->
+## Tercera medición independiente (Gemini)
+- **Ramas de historia (ambigüedad):** 16 nacidas | 5 cerradas | 11 vivas (4 lecturas sólidas: H1-A, H2-A, H6-A, H9-A)
+- **Ramas de personaje (contradicción):** 12 nacidas | 2 cerradas | 10 vivas (4 lecturas sólidas: P2-A, P4-A, P9-A, P10-A)
+- **Totales Parte 1:** **28 nacidas | 7 cerradas | 21 vivas** (**8 lecturas sólidas** en total)
+- **Detectabilidad (lector atento vs. lector rápido):** 15 elementos notados por ambos lectores, 11 solo por el lector atento (reloj de oro, matrimonio de conveniencia/bastardo, apagón vocal de Alejandra, pregunta omitida, omisión de Óscar ante la bufanda, sonrisa pícara final, metal hasta asientos delanteros, rictus de Esteban, patrón de abrazos, cielo sin estrellas/turnos extra, edad de Ismael) y 6 solo por el lector rápido (fricción por homonimia de Alejandro, saturación de nueve nombres en Cap. 10, sujetos tácitos, impacto del olvido de Liliana en Caps. 11-13, caída del helado de mazapán, erratas puntuales).
+- **Referencia:** `ia/gemini/analisis/parte_1_no_te_va_tan_mal_ciego.md` y `ia/gemini/analisis/parte_1_no_te_va_tan_mal_informado.md`.
