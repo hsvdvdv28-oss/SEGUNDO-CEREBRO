@@ -24,6 +24,7 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+2026-11-23 | Gemini | ia/gemini/analisis/parte_1_no_te_va_tan_mal_ciego.md, ia/gemini/analisis/parte_1_no_te_va_tan_mal_informado.md, estadisticas/parte1.md, usuario/mesa_debate_parte1.md | completa [D] Parte 1 (lector ciego e informado), añade tercera medición de ramas y abre mesa de debate para Skai
 2026-11-23 | Claude Opus 5.5 | REGLAS.md, LEEME_IA.md | Por decisión de Skai: SIN CONEXIÓN intenta primero con el navegador integrado (pide inicio de sesión la primera vez) antes de detener el trabajo; se elimina la entrega a Skai del texto de MEMORIA COMPARTIDA para pegar en otras IA, porque cada IA lo lee del repo. Detalle en Contexto-EM/REGISTRO.md.
 2026-11-22 | Claude Opus 5.5 | REGLAS.md, LEEME_IA.md | Elimina el comando [N] por decisión de Skai (la lectura de REGISTRO.md y MEMORIA_COMPARTIDA.md es automática al iniciar cada tarea); corrige redacción de «memoria persistente» y un doble espacio. Detalle en Contexto-EM/REGISTRO.md.
 2026-11-22 | Claude Opus 5.5 | ia/claude/instruccion_memoria_compartida.md, ia/claude/LEEME.md | Marca obsoleta la instrucción antigua (rutas Contexto/ y comando [F]); remite a la versión canónica Contexto-EM/MEMORIA_COMPARTIDA.md.
