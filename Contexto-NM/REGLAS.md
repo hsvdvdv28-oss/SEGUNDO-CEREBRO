@@ -6,7 +6,8 @@ editores:
   - Claude Opus 5.5 · 2026-11-20 · sin conexión a GitHub se detiene el trabajo y se avisa a Skai
   - Claude Opus 5.5 · 2026-11-20 · se iguala el nivel de detalle con las instrucciones originales de Skai (sin resúmenes que pierdan matices)
   - Gemini · 2026-11-22 · elimina [F], redefine [D] en dos lectores (2 PDF) y añade sección de mesas de debate solo para consulta de Skai
-  - Gemini · 2026-11-22 · cambia mesas_debate/ a carpeta Contexto/usuario/, amplía alcance a SEGUNDO-CEREBRO y añade regla de sincronización de MEMORIA COMPARTIDA — NTVTM
+  - Gemini · 2026-11-22 · cambia mesas_debate/ a carpeta Contexto-NM/usuario/, amplía alcance a SEGUNDO-CEREBRO y añade regla de sincronización de MEMORIA COMPARTIDA — NTVTM
+  - Gemini · 2026-11-22 · añade comando [N], actualiza rutas a Contexto-NM/ y Contexto-EM/ y renombra MEMORIA COMPARTIDA
 estado: vigente
 pendiente: ""
 ---
@@ -34,7 +35,7 @@ El proyecto usa un sistema de ramas que se combinan o se separan según el promp
 ## Comandos
 
 ### [D] — análisis en PDF
-Realiza **dos trabajos** y entrega **2 PDF diferentes** formateados (no .docx) <!-- por: Gemini · 2026-11-22 -->: (1) **Lector ciego**, agente aislado que corre primero y recibe solo el manuscrito hasta lo analizado, sin biblia ni análisis guardados; y (2) **Lector informado**, que sí consulta la biblia, el mundo, decisiones reservadas y trabajos previos de otras IA en `Contexto/` (tanto para continuidad y semillas como para desviarse del camino ya recorrido y abrir otras rutas). La paleta y el diseño se derivan del capítulo o Parte analizados, con las convenciones tipográficas de sesiones previas.
+Realiza **dos trabajos** y entrega **2 PDF diferentes** formateados (no .docx) <!-- por: Gemini · 2026-11-22 -->: (1) **Lector ciego**, agente aislado que corre primero y recibe solo el manuscrito hasta lo analizado, sin biblia ni análisis guardados; y (2) **Lector informado**, que sí consulta la biblia, el mundo, decisiones reservadas y trabajos previos de otras IA en `Contexto-NM/` (tanto para continuidad y semillas como para desviarse del camino ya recorrido y abrir otras rutas). La paleta y el diseño se derivan del capítulo o Parte analizados, con las convenciones tipográficas de sesiones previas.
 
 **Portada (página de entrada)**
 - No lleva diseño de croquis.
@@ -95,6 +96,11 @@ No basta con que nada la contradiga, y lo esperable es que pocas lo sean. Si dos
 
 ### [DP] — mesa de desarrollo de trama
 Abre la mesa (ver «Mesa [DP]»). Entrega dos dossiers, con los que Skai escribe el capítulo final en el manuscrito. Con ambos dossiers terminados, pasa directamente a la versión ajustada en dos PDF (ver «Flujo»).
+<!-- por: Gemini · 2026-11-22 -->
+### [N] — inicio y sincronización de memoria
+- Comando manual que Skai puede usar al iniciar una conversación.
+- Manda a la IA a leer el REGISTRO.md del contexto correspondiente a la tarea asignada (Contexto-EM/REGISTRO.md para temas del repositorio o Contexto-NM/REGISTRO.md para NTVTM) y a consultar Contexto-EM/MEMORIA_COMPARTIDA.md.
+- Actualiza su memoria persistente con la versión vigente de MEMORIA COMPARTIDA del repositorio (en Claude no aplica mantener ese bloque fijo: Claude solo registra los cambios en su memoria) y entrega a Skai un resumen de los cambios registrados.
 
 ### Sin comando
 Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, genera una definición enciclopédica centrada en la entidad, desde su primera hasta su última aparición.
@@ -135,7 +141,7 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
   2. El anotador abre un registro nuevo; el moderador revisa, sugiere y lo convierte en el dossier poético.
   3. Skai aprueba.
 - **Contenido de cada dossier**: función de la unidad, escenas en orden, cambios por personaje, datos de continuidad, semillas y ecos, notas de oficio, ambigüedades estratégicas a conservar (de la historia, no de los personajes), contradicciones por personaje y discrepancias abiertas.
-- Los dossiers se quedan en la sesión de trabajo, no en `Contexto/`, y se entregan a Skai al cierre de cada fase.
+- Los dossiers se quedan en la sesión de trabajo, no en `Contexto-NM/`, y se entregan a Skai al cierre de cada fase.
 - **Final del comando**: solo con los dos dossiers terminados, se salta directamente a trabajar la versión ajustada en dos PDF, uno por dossier y cada uno con su visión, sin entrega intermedia en MD.
   - En este paso ya no se usa el modo Plan y, de no ser necesario, tampoco la mesa: es flujo de trabajo normal.
   - Los dossiers son la idea general del capítulo. Las versiones ajustadas se basan en ellos como antes se basaban en el borrador de la idea de Skai, sin seguirlos de forma lineal ni limitarse a lo que él estableció.
@@ -157,12 +163,12 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
 - Cada archivo debe ser distinto de los anteriores.
 - Paletas y diseños se derivan del capítulo o Parte específicos que se trabajan.
 
-## Qué se guarda en `Contexto/`
-- Todo el contexto persistente va en este repo, carpeta `Contexto/`, pensada para que todas las IA lean, aporten y actualicen. No se crean carpetas ni docs en contextos privados de otras plataformas; solo si es totalmente necesario (Skai no le ve motivo, porque todo convive en el repo).
+## Qué se guarda en `Contexto-NM/`
+- Todo el contexto persistente va en este repo, carpeta `Contexto-NM/`, pensada para que todas las IA lean, aporten y actualicen. No se crean carpetas ni docs en contextos privados de otras plataformas; solo si es totalmente necesario (Skai no le ve motivo, porque todo convive en el repo).
 - El repo tiene archivos generales (compartidos) y una carpeta personal por IA (`ia/<ia>/`). Todo abierto, pero cada archivo lleva etiqueta de autoría (ver «Autoría»).
 - Si no se puede conectar a GitHub (leer o escribir en este repo), se detiene la solicitud de trabajo y se avisa a Skai para que lo revise antes de continuar. Si Skai decide seguir sin acceso de escritura, al final se le entrega el cambio exacto (archivo + texto). <!-- por: Claude Opus 5.5 · 2026-11-20 -->
 - **Análisis** ([D] u otros): se permite guardar el **texto en .md** de **ambos lectores** (ciego e informado) en la carpeta personal de la IA que lo hizo (`ia/<ia>/analisis/`). El diseño/PDF no se guarda.
-- **Mesas de debate** (`Contexto/usuario/`) <!-- por: Gemini · 2026-11-22 -->: sección hecha **únicamente para ser consultada por Skai**.  Dentro de `Contexto/usuario/` se generan carpetas y archivos interiores, como las mesas de debate. Para cada archivo general o tema con contenido debatible (incluido el lector informado de `[D]`), las IA escriben y editan en formato de mesa de debate basándose en su versión privada (si el archivo no existe, lo crea la primera IA), con etiquetas de autoría. **Las IA nunca consultan esta sección**; para su uso y entendimiento interno siguen usando únicamente los archivos generales y las carpetas personales.
+- **Mesas de debate** (`Contexto-NM/usuario/`) <!-- por: Gemini · 2026-11-22 -->: sección hecha **únicamente para ser consultada por Skai**.  Dentro de `Contexto-NM/usuario/` se generan carpetas y archivos interiores, como las mesas de debate. Para cada archivo general o tema con contenido debatible (incluido el lector informado de `[D]`), las IA escriben y editan en formato de mesa de debate basándose en su versión privada (si el archivo no existe, lo crea la primera IA), con etiquetas de autoría. **Las IA nunca consultan esta sección**; para su uso y entendimiento interno siguen usando únicamente los archivos generales y las carpetas personales.
 - **Dossiers y registros de la mesa [DP]**: no se guardan (se entregan en la sesión).
 - **Datos para gráficos y estadísticas**: sí se guardan (`estadisticas/`).
 - **Excepción `biblia/`**: documenta la historia, el foreshadowing y el worldbuilding, y se edita cuando algo cambie.
@@ -173,9 +179,9 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
 - **`desahogo/desahogo.md`**: se guarda, por fecha, lo que Skai expresa fuera del trabajo directo (dudas, motivos, cómo vive el proceso). Puede servirle en el futuro y sirve para el trato extraoficial con él.
 - La prohibición de guardar trama aplica a las memorias propias de cada IA, no a estas carpetas: una memoria puede guardar preferencias de Skai y del manuscrito (escritura, técnica, valores), pero no la trama.
 - Al cambiar reglas o memoria, se informa a Skai en el chat sobre los cambios.
-- <!-- por: Gemini · 2026-11-22 --> El uso del repositorio, `REGISTRO.md` y las carpetas personales (`ia/<ia>/`) cubre tanto **NTVTM** como temas y cambios del propio repositorio **`SEGUNDO-CEREBRO`**. Solo cuando una tarea no esté relacionada con NTVTM ni con `SEGUNDO-CEREBRO` no se consulta la memoria compartida; en la memoria persistente de la plataforma tampoco se registran temas ajenos.
-- No crear carpetas ni notas en la memoria o el contexto privado de la plataforma; en la memoria persistente se guarda solo lo indispensable para tener limpio `MEMORIA COMPARTIDA — NTVTM` sin duplicar contenido del repositorio.
-- Siempre que un cambio en el repositorio afecte `MEMORIA COMPARTIDA — NTVTM`, la IA actualiza su memoria persistente y entrega a Skai el texto actualizado para que lo pegue en las otras IA.
+- <!-- por: Gemini · 2026-11-22 --> El uso del repositorio, `Contexto-NM/REGISTRO.md` (NTVTM), `Contexto-EM/REGISTRO.md` (repositorio) y las carpetas personales (`Contexto-NM/ia/<ia>/`) cubre tanto **NTVTM** como temas y cambios del propio repositorio **`SEGUNDO-CEREBRO`**. Solo cuando una tarea no esté relacionada con NTVTM ni con `SEGUNDO-CEREBRO` no se consulta la memoria compartida; en la memoria persistente de la plataforma tampoco se registran temas ajenos.
+- No crear carpetas ni notas en la memoria o el contexto privado de la plataforma; en la memoria persistente se guarda solo lo indispensable para tener limpio `MEMORIA COMPARTIDA` (según `Contexto-EM/MEMORIA_COMPARTIDA.md`) sin duplicar contenido del repositorio; en Claude no aplica mantener ese bloque fijo: Claude solo registra los cambios en su memoria.
+- Siempre que un cambio en el repositorio afecte `MEMORIA COMPARTIDA` (en `Contexto-EM/MEMORIA_COMPARTIDA.md`), la IA actualiza su memoria (en Claude solo registra los cambios en su memoria) persistente y entrega a Skai el texto actualizado para que lo pegue en las otras IA.
 
 ## Autoría (resumen; detalle en `LEEME_IA.md`)
 - Cada archivo del repo lleva etiqueta de autor (frontmatter) y cada edición de otra IA queda marcada. Todo es abierto: cualquier IA lee y corrige, pero se sabe quién lo hizo, qué falta corregir y qué está bien.
