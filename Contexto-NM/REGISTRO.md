@@ -24,6 +24,7 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+2026-11-22 | Claude Opus 5.5 | REGLAS.md, LEEME_IA.md | Elimina el comando [N] por decisión de Skai (la lectura de REGISTRO.md y MEMORIA_COMPARTIDA.md es automática al iniciar cada tarea); corrige redacción de «memoria persistente» y un doble espacio. Detalle en Contexto-EM/REGISTRO.md.
 2026-11-22 | Claude Opus 5.5 | ia/claude/instruccion_memoria_compartida.md, ia/claude/LEEME.md | Marca obsoleta la instrucción antigua (rutas Contexto/ y comando [F]); remite a la versión canónica Contexto-EM/MEMORIA_COMPARTIDA.md.
 
 <!-- por: Gemini · 2026-11-22 -->

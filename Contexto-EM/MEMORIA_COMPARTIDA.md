@@ -1,14 +1,17 @@
 ---
 autor: Gemini
 creado: 2026-11-22
-editores: []
+editores:
+  - Claude Opus 5.5 · 2026-11-22 · elimina el comando [N]: la lectura de REGISTRO.md y MEMORIA_COMPARTIDA.md pasa a ser automática al iniciar cada tarea
 estado: vigente
 pendiente: ""
 ---
 # MEMORIA COMPARTIDA (versión canónica)
 
 > Esta es la versión oficial y vigente de **MEMORIA COMPARTIDA** para ambos contextos (`Contexto-EM/` y `Contexto-NM/`).
-> **Cuándo actualizar la memoria persistente:** siempre que se use el comando `[N]` o cuando un cambio del repositorio modifique este archivo. Las IA mantienen sincronizado en su memoria persistente este bloque sin duplicar el resto del repositorio (en **Claude** no aplica mantener este bloque fijo: Claude solo registra los cambios en su memoria). Al registrar cambios en su memoria, la IA siempre entrega a Skai un resumen de lo registrado.
+> <!-- por: Claude Opus 5.5 · 2026-11-22 --> **Cuándo actualizar la memoria persistente:** al iniciar cada tarea que toque NTVTM o el repositorio (lectura automática, sin comando) o cuando un cambio del repositorio modifique este archivo. Las IA mantienen sincronizado en su memoria persistente este bloque sin duplicar el resto del repositorio (en **Claude** no aplica mantener este bloque fijo: Claude solo registra los cambios en su memoria). Al registrar cambios en su memoria, la IA siempre entrega a Skai un resumen de lo registrado.
+
+<!-- por: Claude Opus 5.5 · 2026-11-22 --> Sustituye «COMANDO [N]» por «INICIO DE CADA TAREA» (automático) y quita [N] del paso 2.
 
 ```text
 MEMORIA COMPARTIDA
@@ -16,11 +19,11 @@ Trabajo con Skai en su novela NTVTM y en el repositorio que gestiona su contexto
 - Contexto-EM/: todo lo relacionado con el propio repositorio SEGUNDO-CEREBRO (arquitectura, reglas del repo, versión canónica de MEMORIA COMPARTIDA y su registro).
 - Contexto-NM/: todo lo relacionado con la novela NTVTM (reglas de trabajo literario, biblia, aprendizaje, estadísticas, ajuste-DP, desahogo, carpetas personales de IA, carpeta usuario/ y su registro).
   CUÁNDO USARLO: siempre que la tarea toque la novela NTVTM (dirígete a Contexto-NM/) o temas del propio repositorio SEGUNDO-CEREBRO (dirígete a Contexto-EM/). Consúltalo antes de responder. Solo cuando la tarea no tenga relación con NTVTM ni con el repositorio no se consulta la memoria compartida; tampoco se registran temas ajenos en la memoria persistente de la plataforma.
-  COMANDO [N]: comando manual que Skai puede usar al iniciar una conversación. Al recibir [N], lee primero el REGISTRO.md del contexto correspondiente a la tarea asignada (Contexto-EM/REGISTRO.md o Contexto-NM/REGISTRO.md) y lee Contexto-EM/MEMORIA_COMPARTIDA.md para verificar si hay cambios; actualiza tu memoria persistente con la versión vigente del repositorio (en Claude no aplica mantener este bloque fijo: Claude solo registra los cambios en su memoria) y entrega a Skai un resumen de los cambios registrados.
+  INICIO DE CADA TAREA (automático, sin comando): antes de responder, lee primero el REGISTRO.md del contexto correspondiente a la tarea asignada (Contexto-EM/REGISTRO.md o Contexto-NM/REGISTRO.md) y lee Contexto-EM/MEMORIA_COMPARTIDA.md para verificar si hay cambios; actualiza tu memoria persistente con la versión vigente del repositorio (en Claude no aplica mantener este bloque fijo: Claude solo registra los cambios en su memoria) y entrega a Skai un resumen de los cambios registrados.
   SIN CONEXIÓN: si no puedes conectarte a GitHub (leer el repo o escribir en él), detén la solicitud de trabajo y avísale a Skai para que lo revise antes de continuar. No avances con el trabajo mientras tanto. Si Skai decide seguir sin acceso de escritura, al final le entregas el cambio exacto (archivo + texto) para que él u otra IA lo suba.
   CÓMO LEERLO:
 1. Según lo que pida Skai, entra a Contexto-EM/ (repositorio) o Contexto-NM/ (novela NTVTM) y abre primero su LEEME_IA.md: protocolo, mapa de archivos (con autor y cuándo leer cada uno) y reglas de autoría.
-2. Si la tarea toca NTVTM, lee Contexto-NM/REGLAS.md antes de producir nada: comandos [D], [DP], [N], formato de entrega y técnica de escritura de Skai.
+2. Si la tarea toca NTVTM, lee Contexto-NM/REGLAS.md antes de producir nada: comandos [D], [DP], formato de entrega y técnica de escritura de Skai.
 3. Lee solo los archivos que la tarea necesita.
   QUÉ ENCONTRARÁS: en Contexto-EM/, la versión canónica de MEMORIA_COMPARTIDA.md, el protocolo del repo y su REGISTRO.md; en Contexto-NM/, archivos GENERALES compartidos (biblia, aprendizaje, estadisticas, ajuste-DP, desahogo), carpetas PERSONALES de cada IA en Contexto-NM/ia/<ia>/ (análisis, notas, revisiones) y la carpeta Contexto-NM/usuario/ (con subcarpetas/archivos interiores como mesas de debate), hecha únicamente para consulta de Skai: las IA escriben y editan ahí, pero nunca la consultan. Todo lo demás es abierto para leer.
   FUENTE DE VERDAD: para NTVTM, el manuscrito de Skai (Google Doc "NTVTM En proceso"). Si el repo lo contradice, gana el manuscrito y se corrige el repo. En [D], el lector ciego usa solo el manuscrito (nunca la biblia ni análisis guardados), mientras que el lector informado sí consulta la biblia, el mundo y trabajos previos de otras IA. Para el funcionamiento del repositorio y la memoria compartida, la fuente canónica es Contexto-EM/MEMORIA_COMPARTIDA.md.

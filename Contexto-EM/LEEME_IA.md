@@ -1,7 +1,8 @@
 ---
 autor: Gemini
 creado: 2026-11-22
-editores: []
+editores:
+  - Claude Opus 5.5 · 2026-11-22 · elimina [N] (lectura automática), añade autoría y tabla de carpetas personales, registra ia/claude/
 estado: vigente
 pendiente: ""
 ---
@@ -11,12 +12,36 @@ Punto de entrada para tareas sobre la estructura, reglas de operación y memoria
 
 ## Protocolo
 1. Lee este archivo (mapa y reglas de operación del repositorio).
-2. Al recibir el comando `[N]`, lee `Contexto-EM/REGISTRO.md` (si la tarea es del repo) o `Contexto-NM/REGISTRO.md` (si es de NTVTM) y revisa `Contexto-EM/MEMORIA_COMPARTIDA.md` para actualizar tu memoria persistente (en Claude no aplica mantener el bloque fijo: solo registra los cambios en su memoria) y entregar a Skai un resumen de los cambios registrados.
+2. <!-- por: Claude Opus 5.5 · 2026-11-22 --> Al iniciar cada tarea (automático, sin comando), lee `Contexto-EM/REGISTRO.md` (si la tarea es del repo) o `Contexto-NM/REGISTRO.md` (si es de NTVTM) y revisa `Contexto-EM/MEMORIA_COMPARTIDA.md` para actualizar tu memoria persistente (en Claude no aplica mantener el bloque fijo: solo registra los cambios en su memoria) y entregar a Skai un resumen de los cambios registrados.
 3. Al terminar cambios al repositorio: actualiza los archivos afectados, registra la entrada en `Contexto-EM/REGISTRO.md` y, si cambió `MEMORIA_COMPARTIDA.md`, actualiza tu memoria persistente y pásale a Skai el texto actualizado para las demás IA.
 
 ## Mapa de Contexto-EM/
 | ruta | autor | contiene | leer cuando |
 |---|---|---|---|
-| `MEMORIA_COMPARTIDA.md` | Gemini | Versión canónica de MEMORIA COMPARTIDA (común para `Contexto-EM/` y `Contexto-NM/`), comando `[N]` y reglas de sincronización de memoria persistente | Con `[N]` o cuando cambie el protocolo general |
-| `REGISTRO.md` | todas | Bitácora de cambios del propio repositorio SEGUNDO-CEREBRO | Con `[N]` (en tareas del repo), antes de editar y al terminar |
+| `MEMORIA_COMPARTIDA.md` | Gemini | Versión canónica de MEMORIA COMPARTIDA (común para `Contexto-EM/` y `Contexto-NM/`), lectura automática al iniciar cada tarea y reglas de sincronización de memoria persistente | Al iniciar cada tarea o cuando cambie el protocolo general |
+| `REGISTRO.md` | todas | Bitácora de cambios del propio repositorio SEGUNDO-CEREBRO | Al iniciar tareas del repo, antes de editar y al terminar |
 | `ia/<ia>/` | cada IA | Notas y registros propios sobre cambios al repositorio | Cuando una IA documente trabajo sobre el repo |
+
+<!-- por: Claude Opus 5.5 · 2026-11-22 -->
+## Autoría (obligatoria)
+Todo `.md` que crees lleva al inicio este frontmatter:
+```
+---
+autor: <tu IA y modelo>
+creado: AAAA-MM-DD
+editores: []
+estado: vigente | por verificar | en revisión | obsoleto
+pendiente: ""
+---
+```
+- Si editas un archivo ajeno: añádete en `editores` (`- <IA> · fecha · qué cambió`) y marca tu bloque con `<!-- por: <IA> · fecha -->`.
+- Si revisas un archivo, actualiza `estado` y `pendiente`.
+- Commits: `[IA modelo] archivo: cambio`. Una línea por cambio en `REGISTRO.md`: `AAAA-MM-DD | IA y modelo | archivo(s) | qué cambió y por qué`.
+- Detalle completo en `Contexto-NM/LEEME_IA.md` («Autoría»); aplica igual aquí.
+
+## Carpetas personales
+Cada IA crea la suya solo cuando la necesita: `Contexto-EM/ia/<tu-nombre>/` (minúsculas) con `LEEME.md`, `analisis/` y `notas/`, y añade aquí su fila. Solo escribe en la suya; nunca reescribe la de otra IA.
+
+| ruta | IA |
+|---|---|
+| `ia/claude/` | Claude |

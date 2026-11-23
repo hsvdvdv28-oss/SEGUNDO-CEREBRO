@@ -11,6 +11,7 @@ editores:
   - Gemini · 2026-11-22 · actualiza protocolo tras eliminar [F], añade doble lector en [D] y sección mesas_debate solo para Skai
   - Gemini · 2026-11-22 · registra ia/gemini/, reemplaza mesas_debate/ por usuario/ y amplía alcance a SEGUNDO-CEREBRO
   - Gemini · 2026-11-22 · actualiza rutas a Contexto-NM/, referencia Contexto-EM/ y añade comando [N]
+  - Claude Opus 5.5 · 2026-11-22 · quita [N] del protocolo (comando eliminado)
 estado: vigente
 pendiente: ""
 ---
@@ -22,7 +23,7 @@ pendiente: ""
 
 ## Protocolo
 1. Este archivo (mapa + reglas de autoría).
-2. `REGLAS.md` — cómo trabaja Skai: comandos `[D]`, `[DP]`,  `[N]`, entrega, técnica. Obligatorio antes de producir nada.
+2. `REGLAS.md` — cómo trabaja Skai: comandos `[D]`, `[DP]`, entrega, técnica. Obligatorio antes de producir nada.
 3. Solo los archivos que la tarea necesita. No leas todo.
 4. Al terminar: actualiza lo que cambió, etiqueta tu autoría y añade una línea en `REGISTRO.md`.
 

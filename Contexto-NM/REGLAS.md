@@ -8,6 +8,7 @@ editores:
   - Gemini · 2026-11-22 · elimina [F], redefine [D] en dos lectores (2 PDF) y añade sección de mesas de debate solo para consulta de Skai
   - Gemini · 2026-11-22 · cambia mesas_debate/ a carpeta Contexto-NM/usuario/, amplía alcance a SEGUNDO-CEREBRO y añade regla de sincronización de MEMORIA COMPARTIDA — NTVTM
   - Gemini · 2026-11-22 · añade comando [N], actualiza rutas a Contexto-NM/ y Contexto-EM/ y renombra MEMORIA COMPARTIDA
+  - Claude Opus 5.5 · 2026-11-22 · elimina el comando [N] (la lectura pasa a ser automática) y corrige redacción de «memoria persistente»
 estado: vigente
 pendiente: ""
 ---
@@ -96,11 +97,6 @@ No basta con que nada la contradiga, y lo esperable es que pocas lo sean. Si dos
 
 ### [DP] — mesa de desarrollo de trama
 Abre la mesa (ver «Mesa [DP]»). Entrega dos dossiers, con los que Skai escribe el capítulo final en el manuscrito. Con ambos dossiers terminados, pasa directamente a la versión ajustada en dos PDF (ver «Flujo»).
-<!-- por: Gemini · 2026-11-22 -->
-### [N] — inicio y sincronización de memoria
-- Comando manual que Skai puede usar al iniciar una conversación.
-- Manda a la IA a leer el REGISTRO.md del contexto correspondiente a la tarea asignada (Contexto-EM/REGISTRO.md para temas del repositorio o Contexto-NM/REGISTRO.md para NTVTM) y a consultar Contexto-EM/MEMORIA_COMPARTIDA.md.
-- Actualiza su memoria persistente con la versión vigente de MEMORIA COMPARTIDA del repositorio (en Claude no aplica mantener ese bloque fijo: Claude solo registra los cambios en su memoria) y entrega a Skai un resumen de los cambios registrados.
 
 ### Sin comando
 Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, genera una definición enciclopédica centrada en la entidad, desde su primera hasta su última aparición.
@@ -181,7 +177,7 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
 - Al cambiar reglas o memoria, se informa a Skai en el chat sobre los cambios.
 - <!-- por: Gemini · 2026-11-22 --> El uso del repositorio, `Contexto-NM/REGISTRO.md` (NTVTM), `Contexto-EM/REGISTRO.md` (repositorio) y las carpetas personales (`Contexto-NM/ia/<ia>/`) cubre tanto **NTVTM** como temas y cambios del propio repositorio **`SEGUNDO-CEREBRO`**. Solo cuando una tarea no esté relacionada con NTVTM ni con `SEGUNDO-CEREBRO` no se consulta la memoria compartida; en la memoria persistente de la plataforma tampoco se registran temas ajenos.
 - No crear carpetas ni notas en la memoria o el contexto privado de la plataforma; en la memoria persistente se guarda solo lo indispensable para tener limpio `MEMORIA COMPARTIDA` (según `Contexto-EM/MEMORIA_COMPARTIDA.md`) sin duplicar contenido del repositorio; en Claude no aplica mantener ese bloque fijo: Claude solo registra los cambios en su memoria.
-- Siempre que un cambio en el repositorio afecte `MEMORIA COMPARTIDA` (en `Contexto-EM/MEMORIA_COMPARTIDA.md`), la IA actualiza su memoria (en Claude solo registra los cambios en su memoria) persistente y entrega a Skai el texto actualizado para que lo pegue en las otras IA.
+- Siempre que un cambio en el repositorio afecte `MEMORIA COMPARTIDA` (en `Contexto-EM/MEMORIA_COMPARTIDA.md`), la IA actualiza su memoria persistente (en Claude solo registra los cambios en su memoria) y entrega a Skai el texto actualizado para que lo pegue en las otras IA.
 
 ## Autoría (resumen; detalle en `LEEME_IA.md`)
 - Cada archivo del repo lleva etiqueta de autor (frontmatter) y cada edición de otra IA queda marcada. Todo es abierto: cualquier IA lee y corrige, pero se sabe quién lo hizo, qué falta corregir y qué está bien.

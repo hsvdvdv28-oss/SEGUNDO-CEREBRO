@@ -1,11 +1,20 @@
 ---
 autor: Gemini
 creado: 2026-11-22
-editores: []
+editores:
+  - Claude Opus 5.5 · 2026-11-22 · añade línea de formato y entrada de la eliminación de [N]
 estado: vigente
 pendiente: ""
 ---
 # REGISTRO — cambios en SEGUNDO-CEREBRO (Contexto-EM)
+
+<!-- por: Claude Opus 5.5 · 2026-11-22 -->
+Formato de una línea por cambio (más reciente arriba):
+`AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
+
+---
+2026-11-22 | Claude Opus 5.5 | Contexto-EM/MEMORIA_COMPARTIDA.md, Contexto-EM/LEEME_IA.md, Contexto-EM/ia/claude/, Contexto-NM/REGLAS.md, Contexto-NM/LEEME_IA.md | Por decisión de Skai se elimina el comando [N]: leer REGISTRO.md y MEMORIA_COMPARTIDA.md es automático al iniciar cada tarea. Contexto-EM/LEEME_IA.md gana sección de autoría y tabla de carpetas personales (antes solo se mencionaban); se crea ia/claude/. Correcciones menores de redacción y espaciado.
+
 <!-- por: Gemini · 2026-11-22 -->
 2026-11-22 | Gemini | README.md, Skaippy/Libre/LEEME.md | Actualiza referencias residuales de Contexto/ a Contexto-EM/ y Contexto-NM/ señaladas por Claude.
 2026-11-22 | Claude Opus 5.5 | Contexto/ → Contexto-NM/ | renombra la carpeta de NTVTM para alinearla con MEMORIA_COMPARTIDA (git mv, commit 4caf34e)
