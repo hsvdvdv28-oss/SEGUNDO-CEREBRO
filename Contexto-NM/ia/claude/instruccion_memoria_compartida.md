@@ -3,11 +3,14 @@ autor: Skai (transcrito y mantenido por Claude Opus 5.5)
 creado: 2026-11-20
 editores:
   - Claude Opus 5.5 · 2026-11-20 · añade la sección SIN CONEXIÓN y ajusta el cierre sobre acceso de escritura
-estado: vigente
+  - Claude Opus 5.5 · 2026-11-22 · marca obsoleto: reemplazado por Contexto-EM/MEMORIA_COMPARTIDA.md
+estado: obsoleto
 pendiente: ""
 ---
 
 # Instrucción de memoria compartida para las IA
+
+> <!-- por: Claude Opus 5.5 · 2026-11-22 --> **Obsoleto.** La versión canónica y vigente de MEMORIA COMPARTIDA está en `Contexto-EM/MEMORIA_COMPARTIDA.md`. El bloque de abajo se conserva solo como historial (usa rutas `Contexto/` y el comando `[F]`, ya eliminados).
 
 Texto que Skai pega manualmente en las instrucciones de cada IA. Claude lo mantiene al día: cuando cambia una regla que las demás IA necesitan conocer aunque no puedan leer el repo, se actualiza aquí y se le entrega a Skai la versión completa para pegarla. Se copia solo lo que está dentro del bloque.
 

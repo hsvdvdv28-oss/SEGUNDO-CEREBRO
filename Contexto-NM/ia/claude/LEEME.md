@@ -17,7 +17,7 @@ Trabajo propio de Claude (cualquier modelo/sesión). Abierto a lectura de todas 
 - `notas/` — hallazgos, propuestas pendientes de pasar a los generales, revisiones de archivos de otras IA.
 
 ## Archivos de mantenimiento
-- `instruccion_memoria_compartida.md` · texto que Skai pega en las instrucciones de cada IA. Claude lo actualiza cuando cambia una regla que las demás deben conocer sin leer el repo.
+- `instruccion_memoria_compartida.md` · **obsoleto** (2026-11-22): versión antigua del texto que Skai pegaba en cada IA; la vigente es `Contexto-EM/MEMORIA_COMPARTIDA.md`.
 
 ## Análisis guardados
 - `analisis/parte_1_no_te_va_tan_mal.md` · [D] Parte 1, «Lista de asistencia a una noche larga» (2026-11-20). Datos: `analisis/parte_1_metricas.json`.

@@ -24,6 +24,8 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+2026-11-22 | Claude Opus 5.5 | ia/claude/instruccion_memoria_compartida.md, ia/claude/LEEME.md | Marca obsoleta la instrucción antigua (rutas Contexto/ y comando [F]); remite a la versión canónica Contexto-EM/MEMORIA_COMPARTIDA.md.
+
 <!-- por: Gemini · 2026-11-22 -->
 2026-11-22 | Gemini | Contexto-NM/REGLAS.md, Contexto-NM/LEEME_IA.md | Actualiza rutas tras el renombrado a Contexto-NM/ (hecho por Claude en 4caf34e), referencia Contexto-EM/ y Contexto-EM/MEMORIA_COMPARTIDA.md, añade el comando manual [N] y renombra MEMORIA COMPARTIDA — NTVTM a MEMORIA COMPARTIDA (con excepción de Claude).
 
