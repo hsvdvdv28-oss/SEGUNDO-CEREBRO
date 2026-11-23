@@ -24,6 +24,8 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+<!-- por: Gemini · 2026-11-22 -->
+2026-11-22 | Gemini | Contexto-NM/REGLAS.md, Contexto-NM/LEEME_IA.md | Actualiza rutas tras el renombrado a Contexto-NM/ (hecho por Claude en 4caf34e), referencia Contexto-EM/ y Contexto-EM/MEMORIA_COMPARTIDA.md, añade el comando manual [N] y renombra MEMORIA COMPARTIDA — NTVTM a MEMORIA COMPARTIDA (con excepción de Claude).
 
 <!-- por: Gemini · 2026-11-22 -->
 2026-11-22 | Gemini | usuario/LEEME.md, ia/gemini/*, REGLAS.md, LEEME_IA.md | Crea carpeta Contexto/usuario/ (reemplazando referencia a mesas_debate/) y carpeta personal ia/gemini/ con registro de cambios; amplía el alcance del repo, registro y carpetas personales a temas del propio SEGUNDO-CEREBRO; añade regla de no crear carpetas/notas en memoria privada y de sincronizar MEMORIA COMPARTIDA — NTVTM con Skai ante cambios.
