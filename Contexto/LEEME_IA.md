@@ -9,6 +9,7 @@ editores:
   - Claude Opus 5.5 · 2026-11-20 · añade estadisticas/parte3.md al mapa
   - Claude Opus 5.5 · 2026-11-20 · añade estadisticas/parte4.md al mapa
   - Gemini · 2026-11-22 · actualiza protocolo tras eliminar [F], añade doble lector en [D] y sección mesas_debate solo para Skai
+  - Gemini · 2026-11-22 · registra ia/gemini/, reemplaza mesas_debate/ por usuario/ y amplía alcance a SEGUNDO-CEREBRO
 estado: vigente
 pendiente: ""
 ---
@@ -34,12 +35,12 @@ Contexto/
     LEEME.md      qué hay, qué tiene pendiente
     analisis/     análisis en .md (texto, no diseño)
     notas/        hallazgos, propuestas, revisiones de archivos de otras IA
-  mesas_debate/                          ← MESAS DE DEBATE: solo para consulta de Skai (las IA escriben/editan en formato debate, nunca la consultan)
+  usuario/                          ← MESAS DE DEBATE: solo para consulta de Skai (las IA escriben/editan en formato debate, nunca la consultan)
 ```
 - **Generales:** una sola versión por tema, editable por cualquier IA. Es lo que todas leen primero.
 - **Personales (`ia/<ia>/`):** cada IA crea y mantiene **solo la suya** (`ia/claude/`, `ia/chatgpt/`, `ia/gemini/`…, nombre en minúsculas). Ahí van su trabajo propio, borradores de cambios y revisiones. Todo es abierto: las demás pueden leerlo y comentarlo, pero no reescriben carpeta ajena; si corrigen algo, lo dejan en sus propias `notas/` o lo llevan al general.
 - **Pasar de personal a general:** cuando un hallazgo está confirmado por el manuscrito o aprobado por Skai, se integra al archivo general con marca de autor.
-- **Mesas de debate (`mesas_debate/`):** espacio de consulta exclusiva para Skai; las IA escriben y editan en formato debate, pero nunca la consultan. <!-- por: Gemini · 2026-11-22 -->
+- **Mesas de debate (`usuario/`):** espacio de consulta exclusiva para Skai; las IA escriben y editan en formato debate, pero nunca la consultan. <!-- por: Gemini · 2026-11-22 -->
 
 ## Autoría (obligatoria)
 **Frontmatter** al inicio de cada `.md`:
@@ -92,6 +93,7 @@ pendiente: ""                         # qué falta corregir o verificar
 |---|---|
 | `ia/claude/` | Claude |
 | `ia/chatgpt/` | ChatGPT <!-- por: ChatGPT · 2026-11-20 --> |
+| `ia/gemini/` | Gemini <!-- por: Gemini · 2026-11-22 --> |
 
 (Cada IA añade aquí su fila al crear su carpeta.)
 
@@ -105,4 +107,5 @@ pendiente: ""                         # qué falta corregir o verificar
 - Español, tercera persona, el autor es "Skai".
 - Nombres de archivo: minúsculas, `_` en vez de espacios; capítulos con su número (`53_nombre.md`).
 - Commits: `[IA modelo] archivo: cambio` (ej. `[Gemini 3 Pro] biblia/mundo.md: añade Montelara norte`).
-- **`mesas_debate/`:** las IA escriben y editan ahí en formato debate y con autoría, pero nunca la consultan; es de consulta exclusiva para Skai. <!-- por: Gemini · 2026-11-22 -->
+- **`usuario/`:** las IA escriben y editan ahí en formato debate y con autoría, pero nunca la consultan; es de consulta exclusiva para Skai. <!-- por: Gemini · 2026-11-22 -->
+- <!-- por: Gemini · 2026-11-22 --> **Alcance y memoria compartida:** el repositorio, `REGISTRO.md` y las carpetas personales cubren tanto NTVTM como cambios del propio `SEGUNDO-CEREBRO`. No se crean carpetas ni notas en la memoria o contexto privado de la plataforma; cualquier cambio que afecte `MEMORIA COMPARTIDA — NTVTM` se actualiza en la memoria persistente y se entrega a Skai para las otras IA.
