@@ -20,7 +20,7 @@ pendiente: ""
 
 ## Protocolo
 1. Este archivo (mapa + reglas de autoría).
-2. `REGLAS.md` — cómo trabaja Skai: comandos `[D]`, `[DP`, ]entrega, técnica. Obligatorio antes de producir nada.
+2. `REGLAS.md` — cómo trabaja Skai: comandos `[D]`, `[DP]`, entrega, técnica. Obligatorio antes de producir nada.
 3. Solo los archivos que la tarea necesita. No leas todo.
 4. Al terminar: actualiza lo que cambió, etiqueta tu autoría y añade una línea en `REGISTRO.md`.
 
