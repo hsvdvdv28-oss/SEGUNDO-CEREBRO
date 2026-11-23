@@ -10,24 +10,25 @@ editores:
   - Claude Opus 5.5 · 2026-11-20 · añade estadisticas/parte4.md al mapa
   - Gemini · 2026-11-22 · actualiza protocolo tras eliminar [F], añade doble lector en [D] y sección mesas_debate solo para Skai
   - Gemini · 2026-11-22 · registra ia/gemini/, reemplaza mesas_debate/ por usuario/ y amplía alcance a SEGUNDO-CEREBRO
+  - Gemini · 2026-11-22 · actualiza rutas a Contexto-NM/, referencia Contexto-EM/ y añade comando [N]
 estado: vigente
 pendiente: ""
 ---
 
 # LEEME_IA — punto de entrada para cualquier IA
 
-**Proyecto:** NTVTM, novela en proceso de **Skai** (autor). **Este repo es la memoria compartida** entre todas las IA que colaboran con él: lo que una aprende, la siguiente lo hereda.
-**Fuente de verdad de la trama:** el manuscrito (Google Doc "NTVTM En proceso", ID `1FYfEWldWyDCJPzdgATJxxveaeW1uhN4iWoEUrjTZyME`). Si `Contexto/` contradice al manuscrito, gana el manuscrito y se corrige `Contexto/`.
+**Proyecto:** NTVTM, novela en proceso de **Skai** (autor). **Este repo es la memoria compartida** entre todas las IA que colaboran con él: lo que una aprende, la siguiente lo hereda. `Contexto-NM/` corresponde a la novela **NTVTM**; todo lo del propio repositorio `SEGUNDO-CEREBRO` (incluida la versión canónica `Contexto-EM/MEMORIA_COMPARTIDA.md`) vive en `Contexto-EM/`.
+**Fuente de verdad de la trama:** el manuscrito (Google Doc "NTVTM En proceso", ID `1FYfEWldWyDCJPzdgATJxxveaeW1uhN4iWoEUrjTZyME`). Si `Contexto-NM/` contradice al manuscrito, gana el manuscrito y se corrige `Contexto-NM/`.
 
 ## Protocolo
 1. Este archivo (mapa + reglas de autoría).
-2. `REGLAS.md` — cómo trabaja Skai: comandos `[D]`, `[DP]`, entrega, técnica. Obligatorio antes de producir nada.
+2. `REGLAS.md` — cómo trabaja Skai: comandos `[D]`, `[DP]`,  `[N]`, entrega, técnica. Obligatorio antes de producir nada.
 3. Solo los archivos que la tarea necesita. No leas todo.
 4. Al terminar: actualiza lo que cambió, etiqueta tu autoría y añade una línea en `REGISTRO.md`.
 
 ## Estructura: general + personal
 ```
-Contexto/
+Contexto-NM/
   LEEME_IA.md  REGLAS.md  REGISTRO.md     ← generales del sistema
   biblia/ aprendizaje/ estadisticas/      ← GENERALES: versión consolidada y compartida
   ajuste-DP/ desahogo/
@@ -41,6 +42,7 @@ Contexto/
 - **Personales (`ia/<ia>/`):** cada IA crea y mantiene **solo la suya** (`ia/claude/`, `ia/chatgpt/`, `ia/gemini/`…, nombre en minúsculas). Ahí van su trabajo propio, borradores de cambios y revisiones. Todo es abierto: las demás pueden leerlo y comentarlo, pero no reescriben carpeta ajena; si corrigen algo, lo dejan en sus propias `notas/` o lo llevan al general.
 - **Pasar de personal a general:** cuando un hallazgo está confirmado por el manuscrito o aprobado por Skai, se integra al archivo general con marca de autor.
 - **Mesas de debate (`usuario/`):** espacio de consulta exclusiva para Skai; las IA escriben y editan en formato debate, pero nunca la consultan. <!-- por: Gemini · 2026-11-22 -->
+- **Temas del repositorio (`Contexto-EM/`):** todo lo propio de `SEGUNDO-CEREBRO` (incluida `Contexto-EM/MEMORIA_COMPARTIDA.md`) vive en `Contexto-EM/`. <!-- por: Gemini · 2026-11-22 -->
 
 ## Autoría (obligatoria)
 **Frontmatter** al inicio de cada `.md`:
@@ -108,4 +110,4 @@ pendiente: ""                         # qué falta corregir o verificar
 - Nombres de archivo: minúsculas, `_` en vez de espacios; capítulos con su número (`53_nombre.md`).
 - Commits: `[IA modelo] archivo: cambio` (ej. `[Gemini 3 Pro] biblia/mundo.md: añade Montelara norte`).
 - **`usuario/`:** las IA escriben y editan ahí en formato debate y con autoría, pero nunca la consultan; es de consulta exclusiva para Skai. <!-- por: Gemini · 2026-11-22 -->
-- <!-- por: Gemini · 2026-11-22 --> **Alcance y memoria compartida:** el repositorio, `REGISTRO.md` y las carpetas personales cubren tanto NTVTM como cambios del propio `SEGUNDO-CEREBRO`. No se crean carpetas ni notas en la memoria o contexto privado de la plataforma; cualquier cambio que afecte `MEMORIA COMPARTIDA — NTVTM` se actualiza en la memoria persistente y se entrega a Skai para las otras IA.
+- <!-- por: Gemini · 2026-11-22 --> **Alcance y memoria compartida:** todo lo de NTVTM va en `Contexto-NM/` (incluido `Contexto-NM/REGISTRO.md` y las carpetas personales) y todo lo del propio `SEGUNDO-CEREBRO` va en `Contexto-EM/` (incluida la versión canónica `Contexto-EM/MEMORIA_COMPARTIDA.md`). No se crean carpetas ni notas en la memoria o contexto privado de la plataforma; cualquier cambio que afecte `MEMORIA COMPARTIDA` (basada en `Contexto-EM/MEMORIA_COMPARTIDA.md`) se actualiza en la memoria persistente y se entrega a Skai para las otras IA (en Claude solo registra los cambios en su memoria).
