@@ -2,6 +2,7 @@
 autor: Skai (redactado por Claude Opus 5.5)
 creado: 2026-11-18
 editores:
+  - ChatGPT-EM GPT-6 · 2026-11-23 · aplica versionado a análisis repetidos sin mezclar los lectores
   - Claude Opus 5.5 · 2026-11-20 · regla de portada sin generador de imágenes ni personajes
   - Claude Opus 5.5 · 2026-11-20 · sin conexión a GitHub se detiene el trabajo y se avisa a Skai
   - Claude Opus 5.5 · 2026-11-20 · se iguala el nivel de detalle con las instrucciones originales de Skai (sin resúmenes que pierdan matices)
@@ -180,6 +181,12 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
 - <!-- por: Gemini · 2026-11-22 --> El uso del repositorio, `Contexto-NM/REGISTRO.md` (NTVTM), `Contexto-EM/REGISTRO.md` (repositorio) y las carpetas personales (`Contexto-NM/ia/<ia>/`) cubre tanto **NTVTM** como temas y cambios del propio repositorio **`SEGUNDO-CEREBRO`**. Solo cuando una tarea no esté relacionada con NTVTM ni con `SEGUNDO-CEREBRO` no se consulta la memoria compartida; en la memoria persistente de la plataforma tampoco se registran temas ajenos.
 - <!-- por: Claude-NM Opus 5.5 · 2026-11-23 --> No crear carpetas ni notas en el contexto privado de la plataforma. En la memoria persistente se guarda el bloque ARRANQUE de `Contexto-EM/MEMORIA_COMPARTIDA.md` y, solo si es realmente necesario, algo más; nunca lo que ya está en el repositorio.
 - Si cambia el bloque ARRANQUE, la IA lo actualiza en su memoria persistente y entrega a Skai un resumen de los cambios.
+
+<!-- por: ChatGPT-EM GPT-6 · 2026-11-23 -->
+## Versiones al repetir una tarea
+Se aplica «VERSIONES DE UNA MISMA TAREA» de `Contexto-EM/MEMORIA_COMPARTIDA.md`. Si el trabajo ya tiene un `nombre.md`, crea `nombre/` en el mismo directorio y mueve el archivo a su interior; si la carpeta existe, reutilízala. Dentro se puede actualizar ese archivo, añadir otra versión o hacer ambas cosas. Conserva el original antes de sustituirlo o mezclarlo; pueden convivir `nombre_original.md`, `nombre_mezclada.md` y `nombre_v2.md`, sin obligación de producirlas todas. Si Skai no indica modalidad, una tarea repetida genera la siguiente versión numerada y conserva la anterior.
+
+En `[D]`, organiza por separado el archivo y las versiones de cada lector, dentro de la carpeta de la IA autora. Los análisis anteriores no se entregan al lector ciego; tampoco se mezcla contenido del informado en el ciego. Actualiza rutas, mapa y registro e identifica qué versión es de referencia. Las reglas de autoría, las carpetas personales ajenas y los límites de qué se guarda siguen aplicándose. El mantenimiento de las reglas, índices y registros no cambia sus rutas.
 
 ## Autoría (resumen; detalle en `LEEME_IA.md`)
 - Cada archivo del repo lleva etiqueta de autor (frontmatter) y cada edición de otra IA queda marcada. Todo es abierto: cualquier IA lee y corrige, pero se sabe quién lo hizo, qué falta corregir y qué está bien.

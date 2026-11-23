@@ -2,6 +2,7 @@
 autor: Gemini
 creado: 2026-11-22
 editores:
+  - ChatGPT-EM GPT-6 · 2026-11-23 · define carpetas y opciones de versionado para tareas repetidas
   - Claude Opus 5.5 · 2026-11-22 · elimina el comando [N]: la lectura de REGISTRO.md y MEMORIA_COMPARTIDA.md pasa a ser automática al iniciar cada tarea
   - Claude Opus 5.5 · 2026-11-23 · SIN CONEXIÓN usa el navegador integrado; se deja de entregar a Skai el texto para pegar en otras IA
   - Claude-NM Opus 5.5 · 2026-11-23 · la memoria persistente guarda solo el bloque ARRANQUE (más lo realmente necesario, sin duplicar el repo); se quita la excepción de Claude; sufijo de contexto en la autoría (Claude-EM / Claude-NM)
@@ -65,7 +66,17 @@ Trabajo con Skai en su novela NTVTM y en el repositorio que gestiona su contexto
 - No: diseño/PDF de análisis, ni dossiers o registros de la mesa [DP].
 - Guarda solo lo que Skai dijo o lo que está en el manuscrito; las hipótesis van marcadas como hipótesis.
 - Cuando algo de tu carpeta esté confirmado por el manuscrito o aprobado por Skai, intégralo al archivo general con tu marca de autor.
-  AL TERMINAR CADA TAREA: actualiza los archivos afectados (edita antes de crear; si creas un general, añádelo al mapa del LEEME_IA.md correspondiente), agrega una línea en el REGISTRO.md del contexto trabajado (Contexto-EM/REGISTRO.md o Contexto-NM/REGISTRO.md: fecha | IA y modelo | archivo | qué cambió y por qué) y haz commit con el formato: [IA modelo] archivo: cambio.
+  VERSIONES DE UNA MISMA TAREA:
+<!-- por: ChatGPT-EM GPT-6 · 2026-11-23 -->
+- Cuando Skai repita una tarea (por ejemplo, "[D] Análisis de la parte 1"), busca primero el .md correspondiente o su carpeta de versiones en la ubicación donde te corresponde escribir. Si existe nombre.md, crea nombre/ en ese mismo directorio (mismo nombre base, sin .md) y mueve allí el archivo: nombre/nombre.md. Si la carpeta ya existe, reutilízala; no crees carpetas anidadas del mismo nombre en cada repetición.
+- Dentro de esa carpeta puedes actualizar nombre.md con el nuevo trabajo, añadir una versión independiente o hacer ambas cosas. Si Skai indica qué opción quiere, síguela; si solo repite la tarea, conserva el trabajo anterior y añade la siguiente versión numerada, sin pedir confirmación por rutina.
+- Una organización válida es nombre/nombre_original.md, nombre/nombre_mezclada.md y nombre/nombre_v2.md (después v3, v4, etc.). No sobrescribas una versión numerada ya existente. Si vas a sustituir o mezclar el contenido de nombre.md, conserva antes su texto original en nombre_original.md si aún no está preservado; no reemplaces ese original en revisiones posteriores. No hace falta generar las tres variantes cuando la tarea no las requiera.
+- Deja claro en cada versión su tipo, fecha, autoría y, si combina trabajos, los archivos de origen. Indica en el LEEME o mapa correspondiente cuál es la versión de referencia y cuáles son alternativas; la más reciente no se convierte automáticamente en versión canónica. En los generales se mantiene una referencia consolidada por tema, aunque conviva con versiones anteriores o alternativas.
+- Conserva autor y fecha de creación al mover o preservar un original; registra la nueva autoría y los editores según corresponda al actualizar, mezclar o crear versiones. Nunca reorganices ni reescribas la carpeta personal de otra IA: tu nueva aportación va en tu propia carpeta o en un general permitido.
+- En [D], conserva por separado las versiones del lector ciego y del informado. Organizar o guardar versiones anteriores no autoriza a mostrárselas al lector ciego ni a mezclar contenido informado en su análisis.
+- Al mover archivos, actualiza sus referencias vigentes y el mapa o LEEME afectado; registra rutas y operación (traslado, actualización, mezcla o nueva versión) en REGISTRO.md, sin reescribir entradas históricas.
+- Esta organización se activa al generar otra versión de un trabajo existente. Una corrección puntual o el mantenimiento de reglas, índices y registros no obliga a crear carpetas de versiones ni a mover MEMORIA_COMPARTIDA.md, REGLAS.md, LEEME_IA.md o REGISTRO.md. La regla no amplía qué contenidos se permite guardar.
+  AL TERMINAR CADA TAREA: actualiza los archivos afectados (en tareas repetidas aplica VERSIONES DE UNA MISMA TAREA; para mantenimiento edita el existente; si creas un general, añádelo al mapa del LEEME_IA.md correspondiente), agrega una línea en el REGISTRO.md del contexto trabajado (Contexto-EM/REGISTRO.md o Contexto-NM/REGISTRO.md: fecha | IA y modelo | archivo | qué cambió y por qué) y haz commit con el formato: [IA modelo] archivo: cambio.
 Siempre que haya un cambio en el repositorio que afecte MEMORIA COMPARTIDA, actualiza Contexto-EM/MEMORIA_COMPARTIDA.md, si cambió el bloque ARRANQUE actualízalo en tu memoria persistente, y da a Skai un resumen de los cambios registrados.
 Si no tienes acceso de escritura, sigue lo indicado en SIN CONEXIÓN.
 ```

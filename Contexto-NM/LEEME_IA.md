@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT-EM GPT-6 · 2026-11-23 · armoniza generales y escritura con las versiones de tareas repetidas
   - Claude-NM Opus 5.5 · 2026-11-23 · memoria persistente = solo bloque ARRANQUE; sufijo de contexto en la autoría
   - ChatGPT GPT-6 · 2026-11-20 · añadió al mapa las estadísticas de Diente de león
   - ChatGPT GPT-6 · 2026-11-20 · incorporó la medición de ChatGPT al mapa de estadísticas de Iceberg
@@ -41,7 +42,7 @@ Contexto-NM/
     notas/        hallazgos, propuestas, revisiones de archivos de otras IA
   usuario/                          ← MESAS DE DEBATE: solo para consulta de Skai (las IA escriben/editan en formato debate, nunca la consultan)
 ```
-- **Generales:** una sola versión por tema, editable por cualquier IA. Es lo que todas leen primero.
+- <!-- por: ChatGPT-EM GPT-6 · 2026-11-23 --> **Generales:** una versión de referencia consolidada por tema, editable por cualquier IA. Puede convivir con originales y alternativas en su carpeta de versiones; el mapa indica cuál consultar.
 - **Personales (`ia/<ia>/`):** cada IA crea y mantiene **solo la suya** (`ia/claude/`, `ia/chatgpt/`, `ia/gemini/`…, nombre en minúsculas). Ahí van su trabajo propio, borradores de cambios y revisiones. Todo es abierto: las demás pueden leerlo y comentarlo, pero no reescriben carpeta ajena; si corrigen algo, lo dejan en sus propias `notas/` o lo llevan al general.
 - **Pasar de personal a general:** cuando un hallazgo está confirmado por el manuscrito o aprobado por Skai, se integra al archivo general con marca de autor.
 - **Mesas de debate (`usuario/`):** espacio de consulta exclusiva para Skai; las IA escriben y editan en formato debate, pero nunca la consultan. <!-- por: Gemini · 2026-11-22 -->
@@ -104,7 +105,7 @@ pendiente: ""                         # qué falta corregir o verificar
 
 ## Reglas de escritura
 - **Todo el contexto persistente va aquí.** No crees carpetas ni docs en contextos privados de otras plataformas.
-- Edita el archivo existente antes de crear uno nuevo. Archivo general nuevo → añádelo al mapa.
+- <!-- por: ChatGPT-EM GPT-6 · 2026-11-23 --> Para tareas repetidas, aplica «VERSIONES DE UNA MISMA TAREA» de `Contexto-EM/MEMORIA_COMPARTIDA.md`: `nombre.md` pasa a `nombre/nombre.md`; dentro se actualiza, se añade una nueva versión o se hacen ambas cosas, preservando el original antes de sustituirlo o mezclarlo. Si Skai solo repite la tarea, añade la siguiente versión numerada y conserva la anterior. Reutiliza la carpeta y actualiza el mapa y los enlaces vigentes. Para correcciones puntuales y mantenimiento, edita el existente. Archivo general nuevo → añádelo al mapa.
 - **Sí se guarda:** biblia (marcando **reservado** lo que el lector aún no sabe y «decisión de Skai» lo que él contó fuera del manuscrito), aprendizaje, estadísticas, desahogo, y análisis en `.md` dentro de tu carpeta personal. Se guardan ambos lectores de `[D]` (ciego e informado) en `.md` en la carpeta personal. <!-- por: Gemini · 2026-11-22 -->
 - **No se guarda:** diseño/PDF de análisis ni dossiers o registros de [DP].
 - La biblia solo se actualiza con la versión oficial de Skai en el manuscrito.
