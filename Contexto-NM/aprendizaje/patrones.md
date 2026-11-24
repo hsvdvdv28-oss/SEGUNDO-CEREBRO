@@ -2,7 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-11-16
 editores:
-  - Claude-NM Opus 5.5 · 2026-11-24 · regla de separadores declarada por Skai
+  - Claude-NM Opus 5.5 · 2026-11-24 · regla de separadores declarada por Skai; repaso de los sí y no de la mesa del 53
   - Claude-NM Opus 5.5 · 2026-11-23 · alcance del «guionazo» declarado por Skai
 estado: vigente
 pendiente: ""
@@ -61,6 +61,7 @@ Solo líneas declaradas u observadas.
   - <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> La regla: el dinkus («• • •») es comúnmente cambio de escena, de día o un margen de horas; el blanco puede enfocar otro punto de vista y también responde a un salto de minutos. *(declarado, 24 nov 2026: mesa del 53)*
 - Reordena bloques, o los mete en escena, cuando eso mueve el sentido. *(observado: 52, Nada)*
 - Cuida la continuidad del espacio: quién está dónde y quién ya salió de cuadro. *(declarado: Nada)*
+  - <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> También la física de la luz: pidió repasar por dónde podía entrar la luz de las patrullas a un cuarto interior, y la descartó. La luz se apaga cuando entran los oficiales. *(declarado, 24 nov 2026: mesa del 53)*
 
 ### Apertura y cierre
 - Abre en lo inmediato: un cuerpo, una acción en curso o repetida, una réplica, una llegada. *(observado: ATÁVICO, 49, 50, Adiós, 52, Nada)*
@@ -122,6 +123,7 @@ Solo líneas declaradas u observadas.
 - La forma que el dossier propone para un tramo, aunque el contenido lo escriba él. *(observado: Nada)*
 - Las ambigüedades de la historia. *(observado: 52, Nada)*
 - La ambigüedad de su borrador frente a la lectura cerrada de la IA. *(observado: 49, 50, 51, 52)*
+  - <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> En la mesa del 53 volvió a quedarse con sus réplicas desnudas frente a las glosas de la mesa: «Él se equivocó» sin explicar y «No lo entendiste…» con la interpretación abierta. *(declarado, 24 nov 2026)*
 - El desvío de la IA que sirve a la idea central. *(declarado: 51)*
 
 ## Lo que Skai transforma
