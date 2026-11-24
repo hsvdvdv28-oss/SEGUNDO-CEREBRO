@@ -2,6 +2,7 @@
 autor: Skai (redactado por Claude Opus 5.5)
 creado: 2026-11-18
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-24 · uso del dinkus y del espacio en blanco
   - Claude-NM Opus 5.5 · 2026-11-23 · alcance del «guionazo»: dentro de un capítulo o de dos o tres párrafos seguidos
   - Claude-NM Opus 5.5 · 2026-11-23 · punto de vista: el manuscrito gira alrededor de Ismael sin quedarse solo en él
   - ChatGPT-EM GPT-6 · 2026-11-23 · aplica versionado a análisis repetidos sin mezclar los lectores
@@ -208,6 +209,7 @@ En `[D]`, organiza por separado el archivo y las versiones de cada lector, dentr
   - Una «imposibilidad» (geográfica, por ejemplo) puede ser la señal de que habla en clave. Para el lector casual se justifica por la escena.
 - El subtexto astrológico es un simbolismo oculto, paralelo a la mitología ficticia, pero el menos usado: su desarrollo está pensado para un segundo volumen. En este volumen está sembrado, sin desarrollar, y la mesa lo usa frenado.
 - <!-- por: Claude-NM Opus 5.5 · 2026-11-23 --> El punto de vista no se queda en un solo personaje: NTVTM rara vez se enfoca en uno. El manuscrito se mueve alrededor de Ismael, que es protagonista «pero a la vez no»; por eso el punto de vista pasa a otros personajes aunque el capítulo lleve su nombre.
+- <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> Separadores: el dinkus («• • •») marca comúnmente un cambio de escena, de día o un margen de horas. El espacio en blanco puede enfocar otro punto de vista y también responde a un salto de minutos.
 - Evita el «guionazo»: no regresa personajes a un espacio que ya dejaron ni repite una escena solo para cumplir un paso del plan. Si el borrador lo exige, busca una salida con lo que ya está en cuadro y deja el trámite pendiente para el capítulo siguiente, en resumen. Por eso un cierre puede cambiar respecto del borrador. <!-- por: Claude-NM Opus 5.5 · 2026-11-23 --> Alcance (Skai, 23 nov 2026): la regla aplica dentro de un mismo capítulo, o entre dos o tres párrafos seguidos; en el capítulo siguiente se reinicia, y los personajes pueden regresar a ese lugar si lo necesitan.
 - De las versiones IA necesita añadidos por intención (que cumplan una función en la escena), no por extensión. Ejemplo: un objeto decorativo que él añadió conserva la función y la forma que la IA le dio, porque servía a la idea central.
 

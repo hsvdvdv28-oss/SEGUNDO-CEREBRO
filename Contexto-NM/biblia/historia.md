@@ -2,6 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-26
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-24 · hora del encabezado 19:33 y del encare ~19:53; quién conduce y adónde vuelven
   - Claude-NM Opus 5.5 · 2026-11-23 · decisiones de Skai sobre el 53: hora, capítulo final, etiqueta ISMAEL y arresto conjunto; Oscar lo ve en el cuarto; libros futuros por personaje; muerte de Marco y volumen 2 (reservado)
   - ChatGPT-NM GPT-6 · 2026-11-23 · coteja frase del Uber y hora de despedida de Óscar con manuscrito actual
   - ChatGPT GPT-6 · 2026-11-20 · actualizó la hora estimada de llegada al encuentro con Rogelio
@@ -154,7 +155,8 @@ Skai lo explicó el 16 nov 2026. No hay fechas exactas: el ancla es la edad de A
     - Alejandra le gira el rostro hacia el viejo auto de la Abuja: «No puede decirme que no».
     - Decisión de Skai (15 nov 2026): en el capítulo siguiente se cerrará, en resumen, que aun así tuvieron que pedírselo a la Abuja.
 - **El 53.** En el manuscrito solo tiene encabezado: «ISMAEL · 5ᵗᵃ Visita · Al rojo, vivo», con la hora 18:42.
-  - Decisión de Skai (23 nov 2026): la hora es 19:53; el manuscrito todavía dice 18:42.
+  - Decisión de Skai (24 nov 2026): el encabezado lleva 19:33 (el manuscrito todavía dice 18:42). El capítulo abre antes de que lleguen al cerco; entre la subida al techo y la infiltración pasan minutos, y el encare con Leo ronda las 19:53.
+  - Decisión de Skai (24 nov 2026): solo Alejandro sabe conducir; ninguno de los otros chicos. Al salir, Alejandro vuelve al puerto de San Ordel, pero eso no se le explicita al lector: regresan al auto y acelera sin encender las luces.
   - Decisión de Skai (23 nov 2026): el 53 es el capítulo final del manuscrito; después solo siguen el epílogo y un último fragmento. Por eso lleva el nombre de Ismael: es la última visita de la serie de Visitas.
   - Decisión de Skai (23 nov 2026): a Ismael y a Leo los arrestan juntos la tarde del 14 de septiembre. Oscar entra con la policía y ve a Ismael en el cuarto con el arma en la mano, pero no puede hablar con él hasta la mañana siguiente, el 15.
   - Decisión de Skai (23 nov 2026): no se define hacia dónde se dirigen los chicos al salir del lugar.

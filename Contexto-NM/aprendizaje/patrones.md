@@ -2,6 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-11-16
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-24 · regla de separadores declarada por Skai
   - Claude-NM Opus 5.5 · 2026-11-23 · alcance del «guionazo» declarado por Skai
 estado: vigente
 pendiente: ""
@@ -57,6 +58,7 @@ Solo líneas declaradas u observadas.
   - Comprime esperas, duelos, persecuciones y llegadas.
   - Gasta en réplicas de poder, escenas de mundo y despedidas con roce.
 - Mezcla cortes con ornamento y cortes en blanco. *(observado: ATÁVICO, 49, 50, Nada)*
+  - <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> La regla: el dinkus («• • •») es comúnmente cambio de escena, de día o un margen de horas; el blanco puede enfocar otro punto de vista y también responde a un salto de minutos. *(declarado, 24 nov 2026: mesa del 53)*
 - Reordena bloques, o los mete en escena, cuando eso mueve el sentido. *(observado: 52, Nada)*
 - Cuida la continuidad del espacio: quién está dónde y quién ya salió de cuadro. *(declarado: Nada)*
 
