@@ -2,6 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-26
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-24 · distingue el encabezado leído en Drive del aprobado por Skai
   - Gemini · 2026-11-24 · actualiza título aprobado del cap. 53 a "Al rojo; vivo"
   - Claude-NM Opus 5.5 · 2026-11-24 · hora del encabezado 19:33 y del encare ~19:53; quién conduce y adónde vuelven
   - Claude-NM Opus 5.5 · 2026-11-23 · decisiones de Skai sobre el 53: hora, capítulo final, etiqueta ISMAEL y arresto conjunto; Oscar lo ve en el cuarto; libros futuros por personaje; muerte de Marco y volumen 2 (reservado)
@@ -155,7 +156,7 @@ Skai lo explicó el 16 nov 2026. No hay fechas exactas: el ancla es la edad de A
     - Ismael decide ir por Alondra antes de que llegue la policía, en algo discreto, «como el auto de Enel».
     - Alejandra le gira el rostro hacia el viejo auto de la Abuja: «No puede decirme que no».
     - Decisión de Skai (15 nov 2026): en el capítulo siguiente se cerrará, en resumen, que aun así tuvieron que pedírselo a la Abuja.
-- **El 53.** En el manuscrito solo tiene encabezado: «ISMAEL · 5ᵗᵃ Visita · Al rojo; vivo», con la hora 18:42. <!-- por: Gemini · 2026-11-24 -->
+- **El 53.** El encabezado aprobado es «ISMAEL · 5ᵗᵃ Visita · Al rojo; vivo». <!-- por: ChatGPT-NM GPT-6 · 2026-11-24 --> En el manuscrito consultado el 24 de noviembre figura «Al rojo, vivo» a las 18:42 y, más abajo, el apunte suelto «fue…». <!-- por: Gemini · 2026-11-24 -->
   - Decisión de Skai (24 nov 2026): el encabezado lleva 19:33 (el manuscrito todavía dice 18:42). El capítulo abre antes de que lleguen al cerco; entre la subida al techo y la infiltración pasan minutos, y el encare con Leo ronda las 19:53.
   - Decisión de Skai (24 nov 2026): solo Alejandro sabe conducir; ninguno de los otros chicos. Al salir, Alejandro vuelve al puerto de San Ordel, pero eso no se le explicita al lector: regresan al auto y acelera sin encender las luces.
   - Decisión de Skai (23 nov 2026): el 53 es el capítulo final del manuscrito; después solo siguen el epílogo y un último fragmento. Por eso lleva el nombre de Ismael: es la última visita de la serie de Visitas.
