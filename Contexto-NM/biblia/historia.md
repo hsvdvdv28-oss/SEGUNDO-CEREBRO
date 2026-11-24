@@ -3,7 +3,7 @@ autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-26
 editores:
   - Gemini · 2026-11-24 · actualiza título aprobado del cap. 53 a "Al rojo; vivo"
- - Claude-NM Opus 5.5 · 2026-11-24 · hora del encabezado 19:33 y del encare ~19:53; quién conduce y adónde vuelven
+  - Claude-NM Opus 5.5 · 2026-11-24 · hora del encabezado 19:33 y del encare ~19:53; quién conduce y adónde vuelven
   - Claude-NM Opus 5.5 · 2026-11-23 · decisiones de Skai sobre el 53: hora, capítulo final, etiqueta ISMAEL y arresto conjunto; Oscar lo ve en el cuarto; libros futuros por personaje; muerte de Marco y volumen 2 (reservado)
   - ChatGPT-NM GPT-6 · 2026-11-23 · coteja frase del Uber y hora de despedida de Óscar con manuscrito actual
   - ChatGPT GPT-6 · 2026-11-20 · actualizó la hora estimada de llegada al encuentro con Rogelio
