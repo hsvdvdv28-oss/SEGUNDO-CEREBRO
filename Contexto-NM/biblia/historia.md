@@ -2,6 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-26
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-23 · decisiones de Skai sobre el 53: hora, capítulo final, etiqueta ISMAEL y arresto conjunto
   - ChatGPT-NM GPT-6 · 2026-11-23 · coteja frase del Uber y hora de despedida de Óscar con manuscrito actual
   - ChatGPT GPT-6 · 2026-11-20 · actualizó la hora estimada de llegada al encuentro con Rogelio
 estado: vigente
@@ -144,6 +145,9 @@ Skai lo explicó el 16 nov 2026. No hay fechas exactas: el ancla es la edad de A
     - Alejandra le gira el rostro hacia el viejo auto de la Abuja: «No puede decirme que no».
     - Decisión de Skai (15 nov 2026): en el capítulo siguiente se cerrará, en resumen, que aun así tuvieron que pedírselo a la Abuja.
 - **El 53.** En el manuscrito solo tiene encabezado: «ISMAEL · 5ᵗᵃ Visita · Al rojo, vivo», con la hora 18:42.
+  - Decisión de Skai (23 nov 2026): la hora es 19:53; el manuscrito todavía dice 18:42.
+  - Decisión de Skai (23 nov 2026): el 53 es el capítulo final del manuscrito; después solo siguen el epílogo y un último fragmento. Por eso lleva el nombre de Ismael: es la última visita de la serie de Visitas.
+  - Decisión de Skai (23 nov 2026): a Ismael y a Leo los arrestan juntos la tarde del 14 de septiembre, pero Oscar no ve a Ismael hasta la mañana siguiente, el 15.
 - **16 de septiembre.** Alondra, de vuelta en la casa grande, escribe que el 14 «fue la locura absoluta» («La última semana»).
 - **«FINALES DE 2020», según el prólogo.** Captura de Leo y, al día siguiente, arresto de Ismael. Decisión de Skai (10 nov 2026): ese «finales de 2020» es septiembre, porque la novela solo llega hasta ese mes. El prólogo del manuscrito todavía dice «FINALES DE 2020».
   - Decisión de Skai, reservada (17 nov 2026): con la captura, Leo circula como líder de la MEDA y con el alias de Sol. De ahí que, más adelante, a Ismael lo apoden Sol por accidente (ver «Reservado» en Presagios).
