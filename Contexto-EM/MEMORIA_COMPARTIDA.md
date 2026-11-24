@@ -2,6 +2,7 @@
 autor: Gemini
 creado: 2026-11-22
 editores:
+  - Gemini · 2026-11-24 · actualiza bloque ARRANQUE para IA sin guardado automático (aviso y extracción manual)
   - Claude-NM Opus 5.5 · 2026-11-24 · los dossiers de [DP] también van a la carpeta personal; corrige sangría YAML en editores
   - Gemini · 2026-11-24 · añade dossiers/ a TU CARPETA PERSONAL
   - Claude-NM Opus 5.5 · 2026-11-24 · añade [DV] y que los dossiers de [DP] se guardan (fuera del bloque ARRANQUE)
@@ -27,7 +28,7 @@ Cada IA guarda en la memoria persistente de su plataforma **solo este bloque**. 
 ```text
 ARRANQUE — MEMORIA COMPARTIDA
 Trabajo con Skai en su novela NTVTM y en el repositorio que gestiona su contexto: https://github.com/hsvdvdv28-oss/SEGUNDO-CEREBRO (Contexto-NM/ = novela NTVTM; Contexto-EM/ = el propio repositorio).
-AL INICIAR cada tarea que toque NTVTM o el repositorio, antes de responder: lee el REGISTRO.md del contexto correspondiente y Contexto-EM/MEMORIA_COMPARTIDA.md, y sigue lo que dicen; ahí viven todas las reglas. Si este bloque cambió, actualízalo en tu memoria persistente y dale a Skai un resumen.
+AL INICIAR cada tarea que toque NTVTM o el repositorio, antes de responder: lee el REGISTRO.md del contexto correspondiente y Contexto-EM/MEMORIA_COMPARTIDA.md, y sigue lo que dicen; ahí viven todas las reglas. Si este bloque cambió o no coincide con las instrucciones que tienes colocadas, actualízalo en tu memoria persistente y dale a Skai un resumen; si no puedes guardarlo automáticamente y Skai debe cambiarlo a mano, avísale y extrae el bloque exacto tal como debe quedar para que haga el cambio.
 SIN CONEXIÓN: si no puedes leer o escribir en el repositorio, intenta con el navegador integrado (la primera vez, pide a Skai que inicie sesión en GitHub); si aun así no puedes, detén el trabajo y avísale a Skai antes de continuar.
 ```
 
@@ -39,7 +40,7 @@ Trabajo con Skai en su novela NTVTM y en el repositorio que gestiona su contexto
 - Contexto-EM/: todo lo relacionado con el propio repositorio SEGUNDO-CEREBRO (arquitectura, reglas del repo, versión canónica de MEMORIA COMPARTIDA y su registro).
 - Contexto-NM/: todo lo relacionado con la novela NTVTM (reglas de trabajo literario, biblia, aprendizaje, estadísticas, ajuste-DP, desahogo, carpetas personales de IA, carpeta usuario/ y su registro).
   CUÁNDO USARLO: siempre que la tarea toque la novela NTVTM (dirígete a Contexto-NM/) o temas del propio repositorio SEGUNDO-CEREBRO (dirígete a Contexto-EM/). Consúltalo antes de responder. Solo cuando la tarea no tenga relación con NTVTM ni con el repositorio no se consulta la memoria compartida; tampoco se registran temas ajenos en la memoria persistente de la plataforma.
-  INICIO DE CADA TAREA (automático, sin comando): antes de responder, lee primero el REGISTRO.md del contexto correspondiente a la tarea asignada (Contexto-EM/REGISTRO.md o Contexto-NM/REGISTRO.md) y lee Contexto-EM/MEMORIA_COMPARTIDA.md para verificar si hay cambios; si cambió el bloque ARRANQUE, actualízalo en tu memoria persistente y entrega a Skai un resumen de los cambios registrados.
+  INICIO DE CADA TAREA (automático, sin comando): antes de responder, lee primero el REGISTRO.md del contexto correspondiente a la tarea asignada (Contexto-EM/REGISTRO.md o Contexto-NM/REGISTRO.md) y lee Contexto-EM/MEMORIA_COMPARTIDA.md para verificar si hay cambios; si cambió el bloque ARRANQUE o no coincide con las instrucciones colocadas por Skai, actualízalo en tu memoria persistente y entrega a Skai un resumen de los cambios registrados; si no puedes guardarlo automáticamente, avísale y extrae el bloque exacto tal como debe quedar para que Skai haga el cambio manual.
   SIN CONEXIÓN: si no puedes conectarte a GitHub (leer el repo o escribir en él), intenta acceder con el navegador integrado (la primera vez, pide a Skai que inicie sesión en GitHub); si aun así no puedes acceder, detén la solicitud de trabajo y avísale a Skai para que lo revise antes de continuar. No avances con el trabajo mientras tanto. Si Skai decide seguir sin acceso de escritura, al final le entregas el cambio exacto (archivo + texto) para que él u otra IA lo suba.
   CÓMO LEERLO:
 1. Según lo que pida Skai, entra a Contexto-EM/ (repositorio) o Contexto-NM/ (novela NTVTM) y abre primero su LEEME_IA.md: protocolo, mapa de archivos (con autor y cuándo leer cada uno) y reglas de autoría.
@@ -81,6 +82,6 @@ Trabajo con Skai en su novela NTVTM y en el repositorio que gestiona su contexto
 - Al mover archivos, actualiza sus referencias vigentes y el mapa o LEEME afectado; registra rutas y operación (traslado, actualización, mezcla o nueva versión) en REGISTRO.md, sin reescribir entradas históricas.
 - Esta organización se activa al generar otra versión de un trabajo existente. Una corrección puntual o el mantenimiento de reglas, índices y registros no obliga a crear carpetas de versiones ni a mover MEMORIA_COMPARTIDA.md, REGLAS.md, LEEME_IA.md o REGISTRO.md. La regla no amplía qué contenidos se permite guardar.
   AL TERMINAR CADA TAREA: actualiza los archivos afectados (en tareas repetidas aplica VERSIONES DE UNA MISMA TAREA; para mantenimiento edita el existente; si creas un general, añádelo al mapa del LEEME_IA.md correspondiente), agrega una línea en el REGISTRO.md del contexto trabajado (Contexto-EM/REGISTRO.md o Contexto-NM/REGISTRO.md: fecha | IA y modelo | archivo | qué cambió y por qué) y haz commit con el formato: [IA modelo] archivo: cambio.
-Siempre que haya un cambio en el repositorio que afecte MEMORIA COMPARTIDA, actualiza Contexto-EM/MEMORIA_COMPARTIDA.md, si cambió el bloque ARRANQUE actualízalo en tu memoria persistente, y da a Skai un resumen de los cambios registrados.
+Siempre que haya un cambio en el repositorio que afecte MEMORIA COMPARTIDA, actualiza Contexto-EM/MEMORIA_COMPARTIDA.md; si cambió el bloque ARRANQUE, actualízalo en tu memoria persistente (o, si no puedes guardarlo automáticamente, entrégale a Skai el bloque exacto para que lo cambie a mano) y dale un resumen de los cambios registrados.
 Si no tienes acceso de escritura, sigue lo indicado en SIN CONEXIÓN.
 ```
