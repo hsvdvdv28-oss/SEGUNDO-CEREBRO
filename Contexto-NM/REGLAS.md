@@ -2,6 +2,7 @@
 autor: Skai (redactado por Claude Opus 5.5)
 creado: 2026-11-18
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-24 · [DV]: repaso del manuscrito para continuidad antes de las rondas
   - Claude-DS Opus 5.5 · 2026-11-24 · el núcleo pasa a la raíz; el alcance remite a la tabla de claves
   - Gemini · 2026-11-24 · corrige formato Markdown en sección de dossiers
    - Claude-NM Opus 5.5 · 2026-11-24 · los dossiers creados en [DP] también van a la carpeta personal de la IA
@@ -111,6 +112,7 @@ Abre la mesa (ver «Mesa [DP]»). Entrega dos dossiers, con los que Skai escribe
 ### [DV] — dossier a versión <!-- por: Claude-NM Opus 5.5 · 2026-11-24 -->
 Retoma los dossiers guardados de un capítulo en lugar de abrir otra mesa, y termina en las dos versiones ajustadas.
 1. **Repaso.** La IA lee todo lo del capítulo: la carpeta general `dossiers/<capítulo>/` (borrador de Skai, registros de la mesa, dossiers alineados, rondas anteriores) y las carpetas personales de las demás IA para ese capítulo (`ia/<ia>/dossiers/<capítulo>/`). Si algo no se mueve entre lo personal y lo general, es porque funciona.
+   - <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> **Repaso del manuscrito.** Además de los dossiers, la IA repasa el manuscrito para dar continuidad al capítulo o fragmento en desarrollo, no solo para desarrollarlo: la unidad anterior, las escenas y semillas que el dossier cita, y lo que toque a los personajes del capítulo. Lo que encuentre (ecos nuevos, agujeros por llenar, contradicciones) alimenta sus rondas de preguntas y sus versiones, sin rehacer el dossier: esa es la ganancia frente a abrir otra mesa. Si el manuscrito contradice al dossier, gana el manuscrito y se le pregunta a Skai en la ronda.
 2. **Preguntas.** Hasta 3 rondas de preguntas a Skai. Si una respuesta abre algo nuevo que necesita aclaración, puede volver sobre ella en la ronda siguiente, hasta tener lo suficiente para seguir. Cero rondas es válido si el dossier ya alcanza.
    - El intento es encontrar de verdad agujeros que tapar o aclarar, pero sin forzarlo: si algo ya funciona, no se descose. Una desviación es bienvenida cuando mejora, nunca obligatoria.
    - No se reabre lo que Skai cerró («Discrepancias cerradas por Skai» de cada dossier).
