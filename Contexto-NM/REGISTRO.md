@@ -28,6 +28,7 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+| 2026-11-24 | Gemini | dossiers/53_al_rojo_vivo/ · ia/gemini/dossiers/53_al_rojo_vivo/ | Registra ronda 1 [DV], añade decisiones posteriores (título «Al rojo; vivo», reclutamiento oblicuo y sin prolepsis) y crea dossier personal |
 | 2026-11-24 | Gemini | biblia/historia.md | Actualiza título aprobado del cap. 53 de «Al rojo, vivo» a «Al rojo; vivo» |
 | 2026-11-24 | Claude-NM Opus 5.5 | REGLAS.md, LEEME_IA.md, ../Contexto-EM/MEMORIA_COMPARTIDA.md, dossiers/53_al_rojo_vivo/ | Nuevo comando [DV] (Skai): repasar los dossiers guardados de un capítulo, hasta 3 rondas de preguntas sin forzar cambios, y terminar en las dos versiones en PDF. Los dossiers y registros de [DP] pasan a guardarse (general en dossiers/, personal en ia/<ia>/dossiers/); los PDF siguen sin guardarse. Primera carpeta: el 53, con borrador, registros de ambas fases, dossiers alineados y rondas_dv.md vacío. |
 | 2026-11-24 | Claude-NM Opus 5.5 | aprendizaje/patrones.md | Cierre de la mesa [DP] del 53: sí y no de Skai (réplicas desnudas frente a glosas; verosimilitud de la luz). Dossiers y versiones ajustadas en PDF entregados en la sesión, sin guardarse. |
