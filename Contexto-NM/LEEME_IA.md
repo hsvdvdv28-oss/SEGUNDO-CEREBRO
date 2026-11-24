@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-24 · la carpeta personal dossiers/ incluye los dossiers de [DP]
   - Claude-NM Opus 5.5 · 2026-11-24 · comando [DV] y carpeta dossiers/ en el mapa
   - Claude-NM Opus 5.5 · 2026-11-23 · registra la quinta medición de la Parte 1
   - ChatGPT-NM GPT-6 · 2026-11-23 · actualiza mapa de Parte 1 con cuarta medición y datos v2
@@ -43,7 +44,7 @@ Contexto-NM/
   ia/<ia>/                                ← PERSONALES: trabajo propio de cada IA
     LEEME.md      qué hay, qué tiene pendiente
     analisis/     análisis en .md (texto, no diseño)
-    dossiers/     versión propia de los dossiers trabajados con [DV] <!-- por: Claude-NM Opus 5.5 · 2026-11-24 -->
+    dossiers/     dossiers creados en su mesa [DP] y versión propia de los trabajados con [DV] <!-- por: Claude-NM Opus 5.5 · 2026-11-24 -->
     notas/        hallazgos, propuestas, revisiones de archivos de otras IA
   usuario/                          ← MESAS DE DEBATE: solo para consulta de Skai (las IA escriben/editan en formato debate, nunca la consultan)
 ```

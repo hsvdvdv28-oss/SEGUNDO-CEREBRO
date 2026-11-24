@@ -2,6 +2,7 @@
 autor: Skai (redactado por Claude Opus 5.5)
 creado: 2026-11-18
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-24 · los dossiers creados en [DP] también van a la carpeta personal de la IA
   - Claude-NM Opus 5.5 · 2026-11-24 · comando [DV]; los dossiers y registros de [DP] se guardan (general y personal)
   - Claude-NM Opus 5.5 · 2026-11-24 · uso del dinkus y del espacio en blanco
   - Claude-NM Opus 5.5 · 2026-11-23 · alcance del «guionazo»: dentro de un capítulo o de dos o tres párrafos seguidos
@@ -183,7 +184,7 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
 - **Mesas de debate** (`Contexto-NM/usuario/`) <!-- por: Gemini · 2026-11-22 -->: sección hecha **únicamente para ser consultada por Skai**.  Dentro de `Contexto-NM/usuario/` se generan carpetas y archivos interiores, como las mesas de debate. Para cada archivo general o tema con contenido debatible (incluido el lector informado de `[D]`), las IA escriben y editan en formato de mesa de debate basándose en su versión privada (si el archivo no existe, lo crea la primera IA), con etiquetas de autoría. **Las IA nunca consultan esta sección**; para su uso y entendimiento interno siguen usando únicamente los archivos generales y las carpetas personales.
 - <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> **Dossiers y registros de la mesa [DP]**: se guardan, con general y personal como lo demás.
   - **General**, `dossiers/<capítulo>/`: el borrador de Skai (la primera idea), los registros de cada fase (lo propuesto, lo que Skai corrigió y por qué), los dossiers alineados a sus correcciones y las rondas de [DV].
-  - **Personal**, `ia/<ia>/dossiers/<capítulo>/`: la versión propia del dossier de cada IA que trabaje ese capítulo con [DV].
+  - **Personal**, `ia/<ia>/dossiers/<capítulo>/`: los dossiers que la IA creó en su mesa [DP] (tal como quedaron al cerrarla) y su versión propia del dossier si trabaja el capítulo con [DV]. <!-- por: Claude-NM Opus 5.5 · 2026-11-24 -->
   - Los PDF de las versiones ajustadas no se guardan.
 - **Datos para gráficos y estadísticas**: sí se guardan (`estadisticas/`).
 - **Excepción `biblia/`**: documenta la historia, el foreshadowing y el worldbuilding, y se edita cuando algo cambie.

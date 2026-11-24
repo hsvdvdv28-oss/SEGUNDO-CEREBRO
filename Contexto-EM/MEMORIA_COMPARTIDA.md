@@ -2,8 +2,9 @@
 autor: Gemini
 creado: 2026-11-22
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-24 · los dossiers de [DP] también van a la carpeta personal; corrige sangría YAML en editores
   - Gemini · 2026-11-24 · añade dossiers/ a TU CARPETA PERSONAL
-  - - Claude-NM Opus 5.5 · 2026-11-24 · añade [DV] y que los dossiers de [DP] se guardan (fuera del bloque ARRANQUE)
+  - Claude-NM Opus 5.5 · 2026-11-24 · añade [DV] y que los dossiers de [DP] se guardan (fuera del bloque ARRANQUE)
   - ChatGPT-EM GPT-6 · 2026-11-23 · define carpetas y opciones de versionado para tareas repetidas
   - Claude Opus 5.5 · 2026-11-22 · elimina el comando [N]: la lectura de REGISTRO.md y MEMORIA_COMPARTIDA.md pasa a ser automática al iniciar cada tarea
   - Claude Opus 5.5 · 2026-11-23 · SIN CONEXIÓN usa el navegador integrado; se deja de entregar a Skai el texto para pegar en otras IA
@@ -65,7 +66,7 @@ Trabajo con Skai en su novela NTVTM y en el repositorio que gestiona su contexto
 - Todo el contexto persistente va en Contexto-EM/ o Contexto-NM/ de este repo. No crees carpetas ni notas en el contexto privado de tu plataforma.
 - En la memoria persistente de tu plataforma guarda el bloque ARRANQUE y, solo si es realmente necesario, algo más; nunca lo que ya está en el repositorio (sin contenido duplicado entre ambas memorias) ni temas ajenos a NTVTM o SEGUNDO-CEREBRO.
 - Sí: biblia (marca "reservado" lo que el lector aún no sabe y "decisión de Skai" lo que él contó fuera del manuscrito; actualízala solo con la versión oficial del manuscrito), aprendizaje, estadísticas, desahogo, el texto en .md de ambos lectores de [D] (ciego e informado) dentro de Contexto-NM/ia/<tu-nombre>/analisis/, notas/registros de cambios en SEGUNDO-CEREBRO dentro de Contexto-EM/ y los archivos de debate para Skai en Contexto-NM/usuario/.
-- Sí también: dossiers y registros de la mesa [DP] (general en Contexto-NM/dossiers/<capítulo>/, personal en Contexto-NM/ia/<tu-nombre>/dossiers/<capítulo>/).
+- Sí también: dossiers y registros de la mesa [DP] (general en Contexto-NM/dossiers/<capítulo>/; en tu carpeta personal, Contexto-NM/ia/<tu-nombre>/dossiers/<capítulo>/, los dossiers que creaste en tu mesa [DP] y tu versión propia de los trabajados con [DV]).
 - No: diseño/PDF de análisis ni PDF de versiones ajustadas.
 - Guarda solo lo que Skai dijo o lo que está en el manuscrito; las hipótesis van marcadas como hipótesis.
 - Cuando algo de tu carpeta esté confirmado por el manuscrito o aprobado por Skai, intégralo al archivo general con tu marca de autor.
