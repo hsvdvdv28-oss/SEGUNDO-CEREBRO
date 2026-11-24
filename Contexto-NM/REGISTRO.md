@@ -28,6 +28,7 @@ Formato de una línea por cambio:
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+| 2026-11-23 | Claude-NM Opus 5.5 | REGLAS.md, biblia/historia.md | Regla de Skai sobre el punto de vista (gira alrededor de Ismael sin quedarse en él); en la biblia: Oscar ve a Ismael en el cuarto pero no le habla hasta el 15, rumbo de los chicos sin definir, libros futuros por personaje (reservado). |
 | 2026-11-23 | Claude-NM Opus 5.5 | biblia/historia.md | Mesa [DP] del 53: anota decisiones de Skai (hora 19:53, capítulo final y última Visita con el nombre de Ismael, arresto conjunto del 14 y encuentro de Oscar con Ismael el 15). |
 | 2026-11-23 | Gemini | ia/gemini/analisis/parte_2_sahara_ciego.md, ia/gemini/analisis/parte_2_sahara_informado.md, ia/gemini/LEEME.md, estadisticas/parte2.md, usuario/mesa_debate_parte2.md | Completó análisis [D] de Parte 2 (lector ciego aislado + lector informado con rutas nuevas), añadió tercera medición independiente en estadísticas y abrió mesa de debate para Skai. |
 <!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
