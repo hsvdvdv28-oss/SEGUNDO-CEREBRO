@@ -1,0 +1,28 @@
+# autor: Claude-NM Opus 5.5 (anotador de la mesa [DP]) · creado: 2026-11-24 · leyenda: + añadido/aprobado · − eliminado · ~ cambiado · ! hallazgo del guardián · ? pendiente · = cierre
+
+MESA [DP] · CAPÍTULO 53 · REGISTRO FASE 2 (poética)
+[Apertura] Entran tres desarrolladores nuevos (estructura y ritmo; personajes y arcos; motivos, presagios, oficio y tono). Reciben el dossier neutral aprobado con sus discrepancias.
+
+[Ronda 1 · entregas]
+PERSONAJES: + Leo da el porqué y nunca el cómo; «¿Qué dijo? —Lo que dicen todos» como grieta; + «Le gané por un segundo»; ? «Me esperó en la casa como si nada» (demasiado cerca de lo reservado); + «No me voy sin ti»; ? Oscar en su punto de vista con humor («la versión larguísima»); − Liliana al volante (choca con el borrador: conduce Alejandro).
+MOTIVOS: + la cerca como anillo (entrada/salida; Alejandra en el alambre como Liliana; «entrada por salida» incumplido); + círculo cenital (eco de «HADO»), calor de la piel quemada bajo las palmas; + eco del sueño del gato-reloj (17, «¿por qué lo mataste?») VERIFICADO; + «No lo entendiste. Nunca preguntaste por qué paró»; + opción única de nivel 2 (último anaranjado apagándose sobre Leo, rojo de patrullas detrás de Ismael); + cinco ecos como máximo; − puesta de sol a las 19:05 (corregido por el guardián: hacia 19:35–19:40 con horario de verano 2020; 19:53 = crepúsculo).
+ESTRUCTURA: + reloj de arena (descenso de Ismael / ascenso de Westties); + puntos de vista Ismael → Westties → Ismael → Oscar → Westties, con Oscar entrando en el alzamiento del arma; + hipótesis de cortes (ornamento = mismo instante; blanco = tiempo corrido), tentativa; + sirenas como pulso; + la 5ª Visita invierte la serie: Ismael visita; + «Eso qué importa» rima con «Que importa… Es hombre muerto»; + «ve por los chicos» se cumple; + «Yo me encargo» en Leo: «Siempre se encargaba él. Mira cómo se encargó»; ? cierre con «¿Para dónde?» sin respuesta; − copiloto vacío como objeto (débil).
+GUARDIÁN: «Sensorial azul» es el fragmento posterior al 40, no su subtítulo (sin discrepancia). «Siempre se encargaba él» es compatible con lo reservado (Leo pedía tiempo para San Zenaro).
+
+[Skai · correcciones]
+~ Armas (corrige el borrador y los dossiers): Alejandro le da a Ismael la PISTOLA que le pidió y le dio la Abuja; al notar que Alejandra lleva su revólver, se lo quita y se queda con él. Ismael va con la pistola de la Abuja; el revólver se queda afuera, con Alejandro.
+− Ismael NO responde a la amenaza final de Leo: solo sostiene la mirada. Se descartan «Entonces vas a tener que dejarme vivo» y «Vas a necesitarme vivo». La palabra del título no se dice.
+= Sin respuesta sobre nivel 2, Oscar con humor, «No me voy sin ti», la hipótesis de cortes y las objeciones del crítico → el dossier poético toma la opción por defecto del moderador y las deja abiertas.
+
+[Skai · correcciones finales al dossier poético]
+~ Hora: encabezado 19:33; el encare con Leo ronda las 19:53 (el capítulo abre antes del cerco; la infiltración toma minutos).
+− «Me esperó en la casa como si nada»: se corta.
+− Glosa de «Él se equivocó»: queda solo «Él se equivocó».
+− «Nunca preguntaste por qué paró»: fuera; «No lo entendiste…» con la interpretación abierta.
++ Conduce Alejandro; ninguno de los demás sabe conducir. Alejandra de copiloto (solo fija que volvieron al auto).
++ Alejandro vuelve al puerto de San Ordel, sin explicitarlo: regresan al auto y acelera sin encender las luces. Descartado el cierre con «¿Para dónde?».
++ Separadores (regla de Skai): dinkus para cambio de escena, día o margen de horas; blanco para otro punto de vista o salto de minutos. La escena final de Westties con los chicos va separada por espacio en blanco.
+~ Luz: se apaga cuando entran los oficiales. Las torretas no pueden entrar al cuarto interior (revisado por el guardián): solo existen afuera; adentro entran las linternas.
++ Oscar: interioridad mínima, sin humor desinflado.
++ Alondra: «Por supuesto que no» (en lugar de «No me voy sin ti»).
+= Dossier poético aprobado con correcciones → dossier_poetico.md (alineado). Cierra la fase 2. Versiones ajustadas I y II entregadas en PDF (no se guardan).

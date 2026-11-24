@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-24 · comando [DV] y carpeta dossiers/ en el mapa
   - Claude-NM Opus 5.5 · 2026-11-23 · registra la quinta medición de la Parte 1
   - ChatGPT-NM GPT-6 · 2026-11-23 · actualiza mapa de Parte 1 con cuarta medición y datos v2
   - ChatGPT-EM GPT-6 · 2026-11-23 · armoniza generales y escritura con las versiones de tareas repetidas
@@ -28,7 +29,7 @@ pendiente: ""
 
 ## Protocolo
 1. Este archivo (mapa + reglas de autoría).
-2. `REGLAS.md` — cómo trabaja Skai: comandos `[D]`, `[DP]`, entrega, técnica. Obligatorio antes de producir nada.
+2. `REGLAS.md` — cómo trabaja Skai: comandos `[D]`, `[DP]`, `[DV]`, entrega, técnica. Obligatorio antes de producir nada.
 3. Solo los archivos que la tarea necesita. No leas todo.
 4. Al terminar: actualiza lo que cambió, etiqueta tu autoría y añade una línea en `REGISTRO.md`.
 
@@ -38,9 +39,11 @@ Contexto-NM/
   LEEME_IA.md  REGLAS.md  REGISTRO.md     ← generales del sistema
   biblia/ aprendizaje/ estadisticas/      ← GENERALES: versión consolidada y compartida
   ajuste-DP/ desahogo/
+  dossiers/<capítulo>/                    ← GENERAL de cada mesa [DP]: borrador, registros, dossiers, rondas [DV] <!-- por: Claude-NM Opus 5.5 · 2026-11-24 -->
   ia/<ia>/                                ← PERSONALES: trabajo propio de cada IA
     LEEME.md      qué hay, qué tiene pendiente
     analisis/     análisis en .md (texto, no diseño)
+    dossiers/     versión propia de los dossiers trabajados con [DV] <!-- por: Claude-NM Opus 5.5 · 2026-11-24 -->
     notas/        hallazgos, propuestas, revisiones de archivos de otras IA
   usuario/                          ← MESAS DE DEBATE: solo para consulta de Skai (las IA escriben/editan en formato debate, nunca la consultan)
 ```
@@ -91,6 +94,7 @@ pendiente: ""                         # qué falta corregir o verificar
 | `estadisticas/parte3.md` | Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> · ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> | Parte 3 «Iceberg», dos mediciones independientes de ramas, cierres, solidez y detectabilidad de [D] | Gráficos, mapa de opacidad |
 | `estadisticas/parte4.md` | ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> · Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> | Parte 4 «Diente de león»: dos mediciones independientes de ramas, cierres, solidez y detectabilidad de [D] | Gráficos y mapa de opacidad |
 | `estadisticas/parte5.md` | Claude · ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> | Parte 5 «Tercer Tipo»: dos mediciones independientes, ramas por personaje y detectabilidad de [D] | Ídem |
+| `dossiers/53_al_rojo_vivo/` | Claude-NM <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> | Mesa [DP] del 53: borrador de Skai, registros de las dos fases, dossiers neutral y poético alineados | [DV] del 53; aprendizaje del 53 |
 | `ajuste-DP/estado.md` | Claude | Estado de versiones ajustadas [DP], convenciones de diseño de PDF | Antes de producir PDF de versión ajustada |
 | `ajuste-DP/club_x9k.md` · `club_x9k_fuente.txt` | Claude | Versiones I y II (IA) del cap. 49; `_fuente` con marcas de ensamblado | Reconstruir/editar esos PDF |
 | `ajuste-DP/metanoia.md` · `metanoia_fuente.txt` | Claude | Ídem cap. 50 | Ídem |
@@ -110,7 +114,7 @@ pendiente: ""                         # qué falta corregir o verificar
 - **Todo el contexto persistente va aquí.** No crees carpetas ni docs en contextos privados de otras plataformas.
 - <!-- por: ChatGPT-EM GPT-6 · 2026-11-23 --> Para tareas repetidas, aplica «VERSIONES DE UNA MISMA TAREA» de `Contexto-EM/MEMORIA_COMPARTIDA.md`: `nombre.md` pasa a `nombre/nombre.md`; dentro se actualiza, se añade una nueva versión o se hacen ambas cosas, preservando el original antes de sustituirlo o mezclarlo. Si Skai solo repite la tarea, añade la siguiente versión numerada y conserva la anterior. Reutiliza la carpeta y actualiza el mapa y los enlaces vigentes. Para correcciones puntuales y mantenimiento, edita el existente. Archivo general nuevo → añádelo al mapa.
 - **Sí se guarda:** biblia (marcando **reservado** lo que el lector aún no sabe y «decisión de Skai» lo que él contó fuera del manuscrito), aprendizaje, estadísticas, desahogo, y análisis en `.md` dentro de tu carpeta personal. Se guardan ambos lectores de `[D]` (ciego e informado) en `.md` en la carpeta personal. <!-- por: Gemini · 2026-11-22 -->
-- **No se guarda:** diseño/PDF de análisis ni dossiers o registros de [DP].
+- **No se guarda:** diseño/PDF de análisis ni los PDF de versiones ajustadas. <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> Los dossiers y registros de [DP] sí se guardan (general en `dossiers/`, personal en `ia/<ia>/dossiers/`).
 - La biblia solo se actualiza con la versión oficial de Skai en el manuscrito.
 - Nunca inventes: solo lo que Skai dijo o lo que está en el manuscrito. Hipótesis → marcadas como hipótesis.
 - Español, tercera persona, el autor es "Skai".

@@ -2,6 +2,7 @@
 autor: Gemini
 creado: 2026-11-22
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-24 · añade [DV] y que los dossiers de [DP] se guardan (fuera del bloque ARRANQUE)
   - ChatGPT-EM GPT-6 · 2026-11-23 · define carpetas y opciones de versionado para tareas repetidas
   - Claude Opus 5.5 · 2026-11-22 · elimina el comando [N]: la lectura de REGISTRO.md y MEMORIA_COMPARTIDA.md pasa a ser automática al iniciar cada tarea
   - Claude Opus 5.5 · 2026-11-23 · SIN CONEXIÓN usa el navegador integrado; se deja de entregar a Skai el texto para pegar en otras IA
@@ -40,7 +41,7 @@ Trabajo con Skai en su novela NTVTM y en el repositorio que gestiona su contexto
   SIN CONEXIÓN: si no puedes conectarte a GitHub (leer el repo o escribir en él), intenta acceder con el navegador integrado (la primera vez, pide a Skai que inicie sesión en GitHub); si aun así no puedes acceder, detén la solicitud de trabajo y avísale a Skai para que lo revise antes de continuar. No avances con el trabajo mientras tanto. Si Skai decide seguir sin acceso de escritura, al final le entregas el cambio exacto (archivo + texto) para que él u otra IA lo suba.
   CÓMO LEERLO:
 1. Según lo que pida Skai, entra a Contexto-EM/ (repositorio) o Contexto-NM/ (novela NTVTM) y abre primero su LEEME_IA.md: protocolo, mapa de archivos (con autor y cuándo leer cada uno) y reglas de autoría.
-2. Si la tarea toca NTVTM, lee Contexto-NM/REGLAS.md antes de producir nada: comandos [D], [DP], formato de entrega y técnica de escritura de Skai.
+2. Si la tarea toca NTVTM, lee Contexto-NM/REGLAS.md antes de producir nada: comandos [D], [DP], [DV], formato de entrega y técnica de escritura de Skai.
 3. Lee solo los archivos que la tarea necesita.
   QUÉ ENCONTRARÁS: en Contexto-EM/, la versión canónica de MEMORIA_COMPARTIDA.md, el protocolo del repo y su REGISTRO.md; en Contexto-NM/, archivos GENERALES compartidos (biblia, aprendizaje, estadisticas, ajuste-DP, desahogo), carpetas PERSONALES de cada IA en Contexto-NM/ia/<ia>/ (análisis, notas, revisiones) y la carpeta Contexto-NM/usuario/ (con subcarpetas/archivos interiores como mesas de debate), hecha únicamente para consulta de Skai: las IA escriben y editan ahí, pero nunca la consultan. Todo lo demás es abierto para leer.
   FUENTE DE VERDAD: para NTVTM, el manuscrito de Skai (Google Doc "NTVTM En proceso"). Si el repo lo contradice, gana el manuscrito y se corrige el repo. En [D], el lector ciego usa solo el manuscrito (nunca la biblia ni análisis guardados), mientras que el lector informado sí consulta la biblia, el mundo y trabajos previos de otras IA. Para el funcionamiento del repositorio y la memoria compartida, la fuente canónica es Contexto-EM/MEMORIA_COMPARTIDA.md.
@@ -63,7 +64,8 @@ Trabajo con Skai en su novela NTVTM y en el repositorio que gestiona su contexto
 - Todo el contexto persistente va en Contexto-EM/ o Contexto-NM/ de este repo. No crees carpetas ni notas en el contexto privado de tu plataforma.
 - En la memoria persistente de tu plataforma guarda el bloque ARRANQUE y, solo si es realmente necesario, algo más; nunca lo que ya está en el repositorio (sin contenido duplicado entre ambas memorias) ni temas ajenos a NTVTM o SEGUNDO-CEREBRO.
 - Sí: biblia (marca "reservado" lo que el lector aún no sabe y "decisión de Skai" lo que él contó fuera del manuscrito; actualízala solo con la versión oficial del manuscrito), aprendizaje, estadísticas, desahogo, el texto en .md de ambos lectores de [D] (ciego e informado) dentro de Contexto-NM/ia/<tu-nombre>/analisis/, notas/registros de cambios en SEGUNDO-CEREBRO dentro de Contexto-EM/ y los archivos de debate para Skai en Contexto-NM/usuario/.
-- No: diseño/PDF de análisis, ni dossiers o registros de la mesa [DP].
+- Sí también: dossiers y registros de la mesa [DP] (general en Contexto-NM/dossiers/<capítulo>/, personal en Contexto-NM/ia/<tu-nombre>/dossiers/<capítulo>/).
+- No: diseño/PDF de análisis ni PDF de versiones ajustadas.
 - Guarda solo lo que Skai dijo o lo que está en el manuscrito; las hipótesis van marcadas como hipótesis.
 - Cuando algo de tu carpeta esté confirmado por el manuscrito o aprobado por Skai, intégralo al archivo general con tu marca de autor.
   VERSIONES DE UNA MISMA TAREA:

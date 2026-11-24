@@ -2,6 +2,7 @@
 autor: Skai (redactado por Claude Opus 5.5)
 creado: 2026-11-18
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-24 · comando [DV]; los dossiers y registros de [DP] se guardan (general y personal)
   - Claude-NM Opus 5.5 · 2026-11-24 · uso del dinkus y del espacio en blanco
   - Claude-NM Opus 5.5 · 2026-11-23 · alcance del «guionazo»: dentro de un capítulo o de dos o tres párrafos seguidos
   - Claude-NM Opus 5.5 · 2026-11-23 · punto de vista: el manuscrito gira alrededor de Ismael sin quedarse solo en él
@@ -104,6 +105,15 @@ No basta con que nada la contradiga, y lo esperable es que pocas lo sean. Si dos
 ### [DP] — mesa de desarrollo de trama
 Abre la mesa (ver «Mesa [DP]»). Entrega dos dossiers, con los que Skai escribe el capítulo final en el manuscrito. Con ambos dossiers terminados, pasa directamente a la versión ajustada en dos PDF (ver «Flujo»).
 
+### [DV] — dossier a versión <!-- por: Claude-NM Opus 5.5 · 2026-11-24 -->
+Retoma los dossiers guardados de un capítulo en lugar de abrir otra mesa, y termina en las dos versiones ajustadas.
+1. **Repaso.** La IA lee todo lo del capítulo: la carpeta general `dossiers/<capítulo>/` (borrador de Skai, registros de la mesa, dossiers alineados, rondas anteriores) y las carpetas personales de las demás IA para ese capítulo (`ia/<ia>/dossiers/<capítulo>/`). Si algo no se mueve entre lo personal y lo general, es porque funciona.
+2. **Preguntas.** Hasta 3 rondas de preguntas a Skai. Si una respuesta abre algo nuevo que necesita aclaración, puede volver sobre ella en la ronda siguiente, hasta tener lo suficiente para seguir. Cero rondas es válido si el dossier ya alcanza.
+   - El intento es encontrar de verdad agujeros que tapar o aclarar, pero sin forzarlo: si algo ya funciona, no se descose. Una desviación es bienvenida cuando mejora, nunca obligatoria.
+   - No se reabre lo que Skai cerró («Discrepancias cerradas por Skai» de cada dossier).
+3. **Registro.** Las preguntas y respuestas de cada ronda se guardan en la carpeta general (`dossiers/<capítulo>/rondas_dv.md`, una sección por IA, con autoría), para que Skai no conteste dos veces lo mismo. La versión propia del dossier, con los ajustes de la IA, va en su carpeta personal. Lo que Skai fije en las rondas pasa al dossier general, en «Decisiones posteriores», con marca de autor y sin reescribir lo anterior.
+4. **Final.** Igual que [DP]: dos PDF, uno poético/profético con mitología secreta del manuscrito y uno de registro habitual con el subtexto del título, sin entrega intermedia. Los PDF no se guardan, para que cada IA haga su interpretación final del capítulo, y ninguna ve las versiones de las demás.
+
 ### Sin comando
 Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, genera una definición enciclopédica centrada en la entidad, desde su primera hasta su última aparición.
 
@@ -143,7 +153,7 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
   2. El anotador abre un registro nuevo; el moderador revisa, sugiere y lo convierte en el dossier poético.
   3. Skai aprueba.
 - **Contenido de cada dossier**: función de la unidad, escenas en orden, cambios por personaje, datos de continuidad, semillas y ecos, notas de oficio, ambigüedades estratégicas a conservar (de la historia, no de los personajes), contradicciones por personaje y discrepancias abiertas.
-- Los dossiers se quedan en la sesión de trabajo, no en `Contexto-NM/`, y se entregan a Skai al cierre de cada fase.
+- <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> Los dossiers se entregan a Skai al cierre de cada fase y se guardan, con todo el proceso, en `Contexto-NM/dossiers/<capítulo>/` (ver «Qué se guarda»).
 - **Final del comando**: solo con los dos dossiers terminados, se salta directamente a trabajar la versión ajustada en dos PDF, uno por dossier y cada uno con su visión, sin entrega intermedia en MD.
   - En este paso ya no se usa el modo Plan y, de no ser necesario, tampoco la mesa: es flujo de trabajo normal.
   - Los dossiers son la idea general del capítulo. Las versiones ajustadas se basan en ellos como antes se basaban en el borrador de la idea de Skai, sin seguirlos de forma lineal ni limitarse a lo que él estableció.
@@ -171,7 +181,10 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
 - Si no se puede conectar a GitHub (leer o escribir en este repo), se intenta con el navegador integrado (la primera vez se pide a Skai que inicie sesión); si aun así no hay acceso, se detiene la solicitud de trabajo y se avisa a Skai para que lo revise antes de continuar. Si Skai decide seguir sin acceso de escritura, al final se le entrega el cambio exacto (archivo + texto). <!-- por: Claude Opus 5.5 · 2026-11-20 --> <!-- por: Claude Opus 5.5 · 2026-11-23 -->
 - **Análisis** ([D] u otros): se permite guardar el **texto en .md** de **ambos lectores** (ciego e informado) en la carpeta personal de la IA que lo hizo (`ia/<ia>/analisis/`). El diseño/PDF no se guarda.
 - **Mesas de debate** (`Contexto-NM/usuario/`) <!-- por: Gemini · 2026-11-22 -->: sección hecha **únicamente para ser consultada por Skai**.  Dentro de `Contexto-NM/usuario/` se generan carpetas y archivos interiores, como las mesas de debate. Para cada archivo general o tema con contenido debatible (incluido el lector informado de `[D]`), las IA escriben y editan en formato de mesa de debate basándose en su versión privada (si el archivo no existe, lo crea la primera IA), con etiquetas de autoría. **Las IA nunca consultan esta sección**; para su uso y entendimiento interno siguen usando únicamente los archivos generales y las carpetas personales.
-- **Dossiers y registros de la mesa [DP]**: no se guardan (se entregan en la sesión).
+- <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> **Dossiers y registros de la mesa [DP]**: se guardan, con general y personal como lo demás.
+  - **General**, `dossiers/<capítulo>/`: el borrador de Skai (la primera idea), los registros de cada fase (lo propuesto, lo que Skai corrigió y por qué), los dossiers alineados a sus correcciones y las rondas de [DV].
+  - **Personal**, `ia/<ia>/dossiers/<capítulo>/`: la versión propia del dossier de cada IA que trabaje ese capítulo con [DV].
+  - Los PDF de las versiones ajustadas no se guardan.
 - **Datos para gráficos y estadísticas**: sí se guardan (`estadisticas/`).
 - **Excepción `biblia/`**: documenta la historia, el foreshadowing y el worldbuilding, y se edita cuando algo cambie.
   - Lo que es conocimiento del proyecto y no del lector va marcado como **reservado**: al lector se le revelará mucho después.

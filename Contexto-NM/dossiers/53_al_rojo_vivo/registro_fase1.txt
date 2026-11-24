@@ -1,0 +1,39 @@
+# autor: Claude-NM Opus 5.5 (anotador de la mesa [DP]) · creado: 2026-11-24 · leyenda: + añadido/aprobado · − eliminado · ~ cambiado · ! hallazgo del guardián · ? pendiente · = cierre
+
+MESA [DP] · CAPÍTULO 53 «ISMAEL · 5ᵗᵃ Visita · Al rojo, vivo» · REGISTRO FASE 1 (neutral)
+Posición: posterior al fragmento «Nada es lo que parece». Entrada: borrador de Skai (PDF «Borrador»).
+
+[23 nov 2026 · apertura]
++ TÍTULO: se revisa y se conserva «Al rojo, vivo» (Skai no lo cambia). Encaja en la serie color+adjetivo (rojo vivo); la coma separa «vivo». Progresión naranja (41, primera llegada de Leo) → rojo (53, su captura).
++ HORA: 19:53, no 18:42 (Skai; el manuscrito aún dice 18:42). La coincidencia 19:53 / cap. 53 no fue intencional.
++ ESTATUS: el 53 es el capítulo final del manuscrito; luego epílogo y un último fragmento. El nombre ISMAEL en el encabezado: última visita de la serie.
++ ARRESTO: Ismael y Leo son arrestados juntos el 14; Oscar no ve a Ismael hasta la mañana del 15.
+~ Guardián: la biblia anotaba el prólogo como «captura de Leo y, al día siguiente, arresto de Ismael». Queda conciliado con la decisión de Skai (arresto conjunto; el encuentro con Oscar, al día siguiente).
+→ Biblia actualizada en el repo (historia.md) con las cuatro decisiones.
+
+[Fase 1 · ronda 1] Entran tres desarrolladores neutrales: estructura y ritmo; personajes y arcos (incluye el porqué de Leo); motivos, presagios, oficio y tono.
+
+[Fase 1 · ronda 1 · entregas]
+ESTRUCTURA: + reparto ~3000 palabras, 47 % a Leo; + abrir en acción (Tsuru en el filo); + auto de la Abuja resuelto en la cerca junto con el arma prestada; + orden interno de la confrontación (7 pasos); + sirenas sembradas desde el cerco; − propone quitar el bloque final de Westties y los chicos (punto de vista solo de Ismael); − propone quitar «maldeciría en su mente» de Oscar; + cierre «Entonces vas a tener que dejarme vivo».
+PERSONAJES: + porqué de Leo en tres variantes (A «el que dejó de hacer falta», B «razón de Estado», C «la salida que no pidió»); recomienda C como detonante + A como fondo + B solo como pretexto dicho; + «Me preguntó cuántos años tenía…»; + Oscar: ver sin mirarse (pregunta a Skai); + aviso de edades.
+MOTIVOS: + «al rojo» en piel quemada y luz; «vivo» en el cuerpo; + «Yo me encargo» en dos usos; + gesto de las mejillas pasa de mano en mano; + luz cenital eco de «HADO» sin comentario; + «Hasta por el agujero de las ratas entras»; + alias Sol nivel 1, una sola vez; + cierre de humor «Esta ni es mía. Es prestada.»
+GUARDIÁN: ! «Ese chico te mataría sin dudarlo apenas intuyera que la siguiente es ella» se lo dijo Marco A LEO, en la camioneta, cuando Leo preguntó «¿Me encargo?» (28). Ancla «Él se equivocó». ! Las sirenas tienen autor: Ismael dio la ubicación a Oscar (18:18, «Nada»); corrige a MOTIVOS. ! 19:53 a mediados de septiembre queda alrededor de la puesta de sol (horario de verano 2020): la luz roja es verosímil; corrige a ESTRUCTURA y MOTIVOS. ! Liliana: coherente que vaya (espera a Alondra). ? Edades de Leo/Marco (aprox. de Skai).
+CRÍTICO: discrepancia abierta sobre el bloque de Westties (borrador de Skai vs. punto de vista único).
+
+[Skai · respuesta a ronda 1]
++ Oscar: (a) ve a Ismael en el cuarto con el arma en la mano; no puede hablar con él hasta la mañana del 15.
++ Punto de vista: se conserva el bloque de Westties (NTVTM rara vez se queda en un solo personaje; gira alrededor de Ismael). Se descarta la propuesta de punto de vista único (registrada como discrepancia cerrada por Skai).
++ No se define el rumbo de los chicos al salir.
+→ Regla de punto de vista a REGLAS.md; libros futuros por personaje a la biblia (reservado).
+GUARDIÁN (nuevo): el arma que Alejandro le da a Ismael es SU revólver, el que Alejandra guardaba desde el 52 («Y le dije que yo mismo lo mataría»); a Alejandra le da la de la Abuja. Corrige la lectura de ESTRUCTURA.
+MODERADOR: sin respuesta de Skai sobre variante del porqué, «Leocadio» y edades → van como discrepancias abiertas en el dossier, con propuesta por defecto.
+
+[Skai · correcciones al dossier neutral]
++ «Guionazo»: aplica dentro de un capítulo o de dos o tres párrafos seguidos; se reinicia en el capítulo siguiente (→ REGLAS.md y patrones.md).
++ Luz: juego entre anaranjado fuerte y rojo (acepta).
++ Marco NO rogó (reservado: San Zenaro, la reunión forzada, el remate por la espalda por miedo; vol. 2, Teressa antagonista) → biblia. Se eliminan las variantes A/B/C: queda la versión que Leo cuenta, compatible con lo reservado.
+− Alias Sol y ficha leída: fuera. Lo que digan los oficiales más allá de las órdenes básicas es inaudible.
++ Cierre con Westties y los chicos.
++ Nombre real de Leo: al epílogo.
++ Edades aproximadas: cuadran por ahora.
+= Dossier neutral aprobado con correcciones → dossier_neutral_aprobado.md. Cierra la fase 1.
