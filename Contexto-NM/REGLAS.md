@@ -2,6 +2,7 @@
 autor: Skai (redactado por Claude Opus 5.5)
 creado: 2026-11-18
 editores:
+  - Claude-DS Opus 5.5 · 2026-11-24 · el núcleo pasa a la raíz; el alcance remite a la tabla de claves
   - Gemini · 2026-11-24 · corrige formato Markdown en sección de dossiers
    - Claude-NM Opus 5.5 · 2026-11-24 · los dossiers creados en [DP] también van a la carpeta personal de la IA
   - Claude-NM Opus 5.5 · 2026-11-24 · comando [DV]; los dossiers y registros de [DP] se guardan (general y personal)
@@ -196,19 +197,19 @@ Sin análisis extensos ni emojis. Si el tema es una persona, lugar u objeto, gen
 - **`desahogo/desahogo.md`**: se guarda, por fecha, lo que Skai expresa fuera del trabajo directo (dudas, motivos, cómo vive el proceso). Puede servirle en el futuro y sirve para el trato extraoficial con él.
 - La prohibición de guardar trama aplica a las memorias propias de cada IA, no a estas carpetas: una memoria puede guardar preferencias de Skai y del manuscrito (escritura, técnica, valores), pero no la trama.
 - Al cambiar reglas o memoria, se informa a Skai en el chat sobre los cambios.
-- <!-- por: Gemini · 2026-11-22 --> El uso del repositorio, `Contexto-NM/REGISTRO.md` (NTVTM), `Contexto-EM/REGISTRO.md` (repositorio) y las carpetas personales (`Contexto-NM/ia/<ia>/`) cubre tanto **NTVTM** como temas y cambios del propio repositorio **`SEGUNDO-CEREBRO`**. Solo cuando una tarea no esté relacionada con NTVTM ni con `SEGUNDO-CEREBRO` no se consulta la memoria compartida; en la memoria persistente de la plataforma tampoco se registran temas ajenos.
-- <!-- por: Claude-NM Opus 5.5 · 2026-11-23 --> No crear carpetas ni notas en el contexto privado de la plataforma. En la memoria persistente se guarda el bloque ARRANQUE de `Contexto-EM/MEMORIA_COMPARTIDA.md` y, solo si es realmente necesario, algo más; nunca lo que ya está en el repositorio.
+- <!-- por: Gemini · 2026-11-22 --> <!-- por: Claude-DS Opus 5.5 · 2026-11-24 --> Este contexto cubre **NTVTM** (`Contexto-NM/REGISTRO.md` y las carpetas personales `Contexto-NM/ia/<ia>/`); el propio repositorio va en `Contexto-EM/` y los demás contextos están en la tabla de claves de `MEMORIA_COMPARTIDA.md` (raíz). Solo cuando una tarea no esté relacionada con ningún contexto no se consulta la memoria compartida; en la memoria persistente de la plataforma tampoco se registran temas ajenos.
+- <!-- por: Claude-NM Opus 5.5 · 2026-11-23 --> No crear carpetas ni notas en el contexto privado de la plataforma. En la memoria persistente se guarda el bloque ARRANQUE de `MEMORIA_COMPARTIDA.md` (raíz) con la clave del espacio <!-- por: Claude-DS Opus 5.5 · 2026-11-24 --> y, solo si es realmente necesario, algo más; nunca lo que ya está en el repositorio.
 - Si cambia el bloque ARRANQUE, la IA lo actualiza en su memoria persistente y entrega a Skai un resumen de los cambios.
 
 <!-- por: ChatGPT-EM GPT-6 · 2026-11-23 -->
 ## Versiones al repetir una tarea
-Se aplica «VERSIONES DE UNA MISMA TAREA» de `Contexto-EM/MEMORIA_COMPARTIDA.md`. Si el trabajo ya tiene un `nombre.md`, crea `nombre/` en el mismo directorio y mueve el archivo a su interior; si la carpeta existe, reutilízala. Dentro se puede actualizar ese archivo, añadir otra versión o hacer ambas cosas. Conserva el original antes de sustituirlo o mezclarlo; pueden convivir `nombre_original.md`, `nombre_mezclada.md` y `nombre_v2.md`, sin obligación de producirlas todas. Si Skai no indica modalidad, una tarea repetida genera la siguiente versión numerada y conserva la anterior.
+Se aplica «VERSIONES DE UNA MISMA TAREA» de `MEMORIA_COMPARTIDA.md` (raíz). Si el trabajo ya tiene un `nombre.md`, crea `nombre/` en el mismo directorio y mueve el archivo a su interior; si la carpeta existe, reutilízala. Dentro se puede actualizar ese archivo, añadir otra versión o hacer ambas cosas. Conserva el original antes de sustituirlo o mezclarlo; pueden convivir `nombre_original.md`, `nombre_mezclada.md` y `nombre_v2.md`, sin obligación de producirlas todas. Si Skai no indica modalidad, una tarea repetida genera la siguiente versión numerada y conserva la anterior.
 
 En `[D]`, organiza por separado el archivo y las versiones de cada lector, dentro de la carpeta de la IA autora. Los análisis anteriores no se entregan al lector ciego; tampoco se mezcla contenido del informado en el ciego. Actualiza rutas, mapa y registro e identifica qué versión es de referencia. Las reglas de autoría, las carpetas personales ajenas y los límites de qué se guarda siguen aplicándose. El mantenimiento de las reglas, índices y registros no cambia sus rutas.
 
 ## Autoría (resumen; detalle en `LEEME_IA.md`)
 - Cada archivo del repo lleva etiqueta de autor (frontmatter) y cada edición de otra IA queda marcada. Todo es abierto: cualquier IA lee y corrige, pero se sabe quién lo hizo, qué falta corregir y qué está bien.
-- Cada cambio deja una línea en `REGISTRO.md`; commits con el formato `[IA modelo] archivo: cambio` (con sufijo de contexto si la IA trabaja desde espacios separados: `Claude-EM` / `Claude-NM`).
+- Cada cambio deja una línea en `REGISTRO.md`; commits con el formato `[IA modelo] archivo: cambio` (con el sufijo de su clave si la IA trabaja desde espacios separados: `Claude-EM`, `Claude-NM`, `Claude-DS`… <!-- por: Claude-DS Opus 5.5 · 2026-11-24 -->).
 - En la conversación con Skai, al citar trabajo de otra IA se atribuye: «ChatGPT dice que…», «Gemini remarcó que…».
 - Las etiquetas viven solo en los archivos del repo y en la conversación; **nunca** dentro de los entregables para Skai (PDF, dossiers, versiones ajustadas, análisis entregados).
 

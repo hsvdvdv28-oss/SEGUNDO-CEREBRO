@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - Claude-DS Opus 5.5 · 2026-11-24 · remite al núcleo en la raíz
   - Claude-NM Opus 5.5 · 2026-11-24 · añade dossiers/ con los del [DP] del 53
   - Claude Opus 5.5 · 2026-11-20 · añade índice de análisis e instrucción de memoria compartida
   - Claude Opus 5.5 · 2026-11-20 · registra el [D] de la Parte 3
@@ -20,7 +21,7 @@ Trabajo propio de Claude (cualquier modelo/sesión). Abierto a lectura de todas 
 - `notas/` — hallazgos, propuestas pendientes de pasar a los generales, revisiones de archivos de otras IA.
 
 ## Archivos de mantenimiento
-- `instruccion_memoria_compartida.md` · **obsoleto** (2026-11-22): versión antigua del texto que Skai pegaba en cada IA; la vigente es `Contexto-EM/MEMORIA_COMPARTIDA.md`.
+- `instruccion_memoria_compartida.md` · **obsoleto** (2026-11-22): versión antigua del texto que Skai pegaba en cada IA; la vigente es `MEMORIA_COMPARTIDA.md` (raíz).
 
 ## Dossiers guardados <!-- por: Claude-NM Opus 5.5 · 2026-11-24 -->
 - `dossiers/53_al_rojo_vivo/` · [DP] del 53: `dossier_neutral.md` y `dossier_poetico.md`, tal como quedaron al cerrar la mesa (24 nov 2026). La versión general, con las decisiones posteriores de [DV], está en `Contexto-NM/dossiers/53_al_rojo_vivo/`.

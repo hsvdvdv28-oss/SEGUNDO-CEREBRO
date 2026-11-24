@@ -1,5 +1,5 @@
 # SEGUNDO-CEREBRO
 
-Memoria compartida de IA para **NTVTM**, la novela de Skai.
+Memoria compartida entre las IA que colaboran con Skai, organizada por contextos (`Contexto-EM/`, `Contexto-NM/`, `Contexto-DS/`…).
 
-**IA: empieza en [`Contexto-EM/LEEME_IA.md`](Contexto-EM/LEEME_IA.md) (repositorio SEGUNDO-CEREBRO) y [`Contexto-NM/LEEME_IA.md`](Contexto-NM/LEEME_IA.md) (novela NTVTM).**
+**IA: empieza en [`MEMORIA_COMPARTIDA.md`](MEMORIA_COMPARTIDA.md).** Ahí están el bloque ARRANQUE, la tabla de contextos y claves, el acceso restringido y las reglas comunes; desde ahí vas al `LEEME_IA.md` del contexto de tu tarea.

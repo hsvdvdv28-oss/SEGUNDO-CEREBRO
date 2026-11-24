@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - Claude-DS Opus 5.5 · 2026-11-24 · el núcleo pasa a la raíz; sufijo por clave
   - Claude-NM Opus 5.5 · 2026-11-24 · la carpeta personal dossiers/ incluye los dossiers de [DP]
   - Claude-NM Opus 5.5 · 2026-11-24 · comando [DV] y carpeta dossiers/ en el mapa
   - Claude-NM Opus 5.5 · 2026-11-23 · registra la quinta medición de la Parte 1
@@ -25,7 +26,7 @@ pendiente: ""
 
 # LEEME_IA — punto de entrada para cualquier IA
 
-**Proyecto:** NTVTM, novela en proceso de **Skai** (autor). **Este repo es la memoria compartida** entre todas las IA que colaboran con él: lo que una aprende, la siguiente lo hereda. `Contexto-NM/` corresponde a la novela **NTVTM**; todo lo del propio repositorio `SEGUNDO-CEREBRO` (incluida la versión canónica `Contexto-EM/MEMORIA_COMPARTIDA.md`) vive en `Contexto-EM/`.
+**Proyecto:** NTVTM, novela en proceso de **Skai** (autor). **Este repo es la memoria compartida** entre todas las IA que colaboran con él: lo que una aprende, la siguiente lo hereda. `Contexto-NM/` corresponde a la novela **NTVTM**; las reglas comunes de todos los contextos están en el núcleo `MEMORIA_COMPARTIDA.md` (raíz) y lo del propio repositorio `SEGUNDO-CEREBRO` vive en `Contexto-EM/`. <!-- por: Claude-DS Opus 5.5 · 2026-11-24 -->
 **Fuente de verdad de la trama:** el manuscrito (Google Doc "NTVTM En proceso", ID `1FYfEWldWyDCJPzdgATJxxveaeW1uhN4iWoEUrjTZyME`). Si `Contexto-NM/` contradice al manuscrito, gana el manuscrito y se corrige `Contexto-NM/`.
 
 ## Protocolo
@@ -52,7 +53,7 @@ Contexto-NM/
 - **Personales (`ia/<ia>/`):** cada IA crea y mantiene **solo la suya** (`ia/claude/`, `ia/chatgpt/`, `ia/gemini/`…, nombre en minúsculas). Ahí van su trabajo propio, borradores de cambios y revisiones. Todo es abierto: las demás pueden leerlo y comentarlo, pero no reescriben carpeta ajena; si corrigen algo, lo dejan en sus propias `notas/` o lo llevan al general.
 - **Pasar de personal a general:** cuando un hallazgo está confirmado por el manuscrito o aprobado por Skai, se integra al archivo general con marca de autor.
 - **Mesas de debate (`usuario/`):** espacio de consulta exclusiva para Skai; las IA escriben y editan en formato debate, pero nunca la consultan. <!-- por: Gemini · 2026-11-22 -->
-- **Temas del repositorio (`Contexto-EM/`):** todo lo propio de `SEGUNDO-CEREBRO` (incluida `Contexto-EM/MEMORIA_COMPARTIDA.md`) vive en `Contexto-EM/`. <!-- por: Gemini · 2026-11-22 -->
+- **Temas del repositorio (`Contexto-EM/`):** todo lo propio de `SEGUNDO-CEREBRO` vive en `Contexto-EM/`; el núcleo común está en `MEMORIA_COMPARTIDA.md` (raíz). <!-- por: Claude-DS Opus 5.5 · 2026-11-24 --> <!-- por: Gemini · 2026-11-22 -->
 
 ## Autoría (obligatoria)
 **Frontmatter** al inicio de cada `.md`:
@@ -113,14 +114,14 @@ pendiente: ""                         # qué falta corregir o verificar
 
 ## Reglas de escritura
 - **Todo el contexto persistente va aquí.** No crees carpetas ni docs en contextos privados de otras plataformas.
-- <!-- por: ChatGPT-EM GPT-6 · 2026-11-23 --> Para tareas repetidas, aplica «VERSIONES DE UNA MISMA TAREA» de `Contexto-EM/MEMORIA_COMPARTIDA.md`: `nombre.md` pasa a `nombre/nombre.md`; dentro se actualiza, se añade una nueva versión o se hacen ambas cosas, preservando el original antes de sustituirlo o mezclarlo. Si Skai solo repite la tarea, añade la siguiente versión numerada y conserva la anterior. Reutiliza la carpeta y actualiza el mapa y los enlaces vigentes. Para correcciones puntuales y mantenimiento, edita el existente. Archivo general nuevo → añádelo al mapa.
+- <!-- por: ChatGPT-EM GPT-6 · 2026-11-23 --> Para tareas repetidas, aplica «VERSIONES DE UNA MISMA TAREA» de `MEMORIA_COMPARTIDA.md` (raíz): `nombre.md` pasa a `nombre/nombre.md`; dentro se actualiza, se añade una nueva versión o se hacen ambas cosas, preservando el original antes de sustituirlo o mezclarlo. Si Skai solo repite la tarea, añade la siguiente versión numerada y conserva la anterior. Reutiliza la carpeta y actualiza el mapa y los enlaces vigentes. Para correcciones puntuales y mantenimiento, edita el existente. Archivo general nuevo → añádelo al mapa.
 - **Sí se guarda:** biblia (marcando **reservado** lo que el lector aún no sabe y «decisión de Skai» lo que él contó fuera del manuscrito), aprendizaje, estadísticas, desahogo, y análisis en `.md` dentro de tu carpeta personal. Se guardan ambos lectores de `[D]` (ciego e informado) en `.md` en la carpeta personal. <!-- por: Gemini · 2026-11-22 -->
 - **No se guarda:** diseño/PDF de análisis ni los PDF de versiones ajustadas. <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> Los dossiers y registros de [DP] sí se guardan (general en `dossiers/`, personal en `ia/<ia>/dossiers/`).
 - La biblia solo se actualiza con la versión oficial de Skai en el manuscrito.
 - Nunca inventes: solo lo que Skai dijo o lo que está en el manuscrito. Hipótesis → marcadas como hipótesis.
 - Español, tercera persona, el autor es "Skai".
 - Nombres de archivo: minúsculas, `_` en vez de espacios; capítulos con su número (`53_nombre.md`).
-- Commits: `[IA modelo] archivo: cambio` (ej. `[Gemini 3 Pro] biblia/mundo.md: añade Montelara norte`). Si una IA trabaja desde espacios separados por contexto, firma con sufijo: `Claude-EM` (repositorio) / `Claude-NM` (novela). <!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
+- Commits: `[IA modelo] archivo: cambio` (ej. `[Gemini 3 Pro] biblia/mundo.md: añade Montelara norte`). Si una IA trabaja desde espacios separados por contexto, firma con el sufijo de su clave: `Claude-EM`, `Claude-NM`, `Claude-DS`… <!-- por: Claude-DS Opus 5.5 · 2026-11-24 --> <!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
 - **`usuario/`:** las IA escriben y editan ahí en formato debate y con autoría, pero nunca la consultan; es de consulta exclusiva para Skai. <!-- por: Gemini · 2026-11-22 -->
-- <!-- por: Gemini · 2026-11-22 --> **Alcance y memoria compartida:** todo lo de NTVTM va en `Contexto-NM/` (incluido `Contexto-NM/REGISTRO.md` y las carpetas personales) y todo lo del propio `SEGUNDO-CEREBRO` va en `Contexto-EM/` (incluida la versión canónica `Contexto-EM/MEMORIA_COMPARTIDA.md`). No se crean carpetas ni notas en la memoria o contexto privado de la plataforma; en la memoria persistente va solo el bloque ARRANQUE de `Contexto-EM/MEMORIA_COMPARTIDA.md` (y algo más solo si es realmente necesario, sin duplicar el repo); si ese bloque cambia, se actualiza y se da a Skai un resumen. <!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
+- <!-- por: Gemini · 2026-11-22 --> **Alcance y memoria compartida:** todo lo de NTVTM va en `Contexto-NM/` (incluido `Contexto-NM/REGISTRO.md` y las carpetas personales) y todo lo del propio `SEGUNDO-CEREBRO` va en `Contexto-EM/`; el núcleo común es `MEMORIA_COMPARTIDA.md` (raíz). <!-- por: Claude-DS Opus 5.5 · 2026-11-24 --> No se crean carpetas ni notas en la memoria o contexto privado de la plataforma; en la memoria persistente va solo el bloque ARRANQUE de `MEMORIA_COMPARTIDA.md` (raíz) (y algo más solo si es realmente necesario, sin duplicar el repo); si ese bloque cambia, se actualiza y se da a Skai un resumen. <!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
 

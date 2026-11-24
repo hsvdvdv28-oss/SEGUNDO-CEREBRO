@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - Claude-DS Opus 5.5 · 2026-11-24 · registra el traslado del núcleo a la raíz
   - ChatGPT-NM GPT-6 · 2026-11-24 · registra las versiones ajustadas del capítulo 53
   - Claude-NM Opus 5.5 · 2026-11-23 · registra decisiones de Skai sobre el 53 en biblia/historia.md
   - Claude-NM Opus 5.5 · 2026-11-23 · registra la v2 del [D] de la Parte 1
@@ -31,6 +32,7 @@ Formato de una línea por cambio:
 ---
 | Fecha | Agente | Archivo(s) | Qué cambió y por qué |
 | --- | --- | --- | --- |
+| 2026-11-24 | Claude-DS Opus 5.5 | REGLAS.md, LEEME_IA.md, ia/claude/LEEME.md, ia/claude/instruccion_memoria_compartida.md | Por decisión de Skai, el núcleo de MEMORIA COMPARTIDA pasa a `MEMORIA_COMPARTIDA.md` en la raíz, con ARRANQUE neutro y clave de contexto: se actualizan las rutas, el alcance remite a la tabla de claves y el sufijo de firma es el de la clave. Las reglas de NTVTM no cambian. Detalle en `Contexto-EM/REGISTRO.md`. |
 | 2026-11-24 | ChatGPT-NM GPT-6 | dossiers/53_al_rojo_vivo/rondas_dv.md, ia/chatgpt/dossiers/53_al_rojo_vivo/dossier_chatgpt.md, ia/chatgpt/LEEME.md, biblia/historia.md | <!-- por: ChatGPT-NM GPT-6 · 2026-11-24 --> Repaso sin preguntas nuevas y dos versiones ajustadas externas. Se distingue el encabezado provisional de Drive del título y la hora aprobados. |
 | 2026-11-24 | Gemini | REGLAS.md, ia/gemini/LEEME.md, REGISTRO.md, dossiers/53_al_rojo_vivo/ | Corrige formato Markdown del rótulo de dossiers en REGLAS.md, actualiza ia/gemini/LEEME.md, corrige tabla de REGISTRO.md y verifica marcas en dossiers/53_al_rojo_vivo/. |
  2026-11-24 | Claude-NM Opus 5.5 | REGLAS.md, LEEME_IA.md, ../Contexto-EM/MEMORIA_COMPARTIDA.md, ia/claude/ | Regla de Skai: los dossiers que una IA crea en [DP] también van a su carpeta personal (`ia/<ia>/dossiers/<capítulo>/`). Sube los dossiers neutral y poético del 53 a `ia/claude/dossiers/53_al_rojo_vivo/`, tal como quedaron al cerrar la mesa. Corrige una sangría YAML en los editores de MEMORIA_COMPARTIDA. |
