@@ -2,7 +2,8 @@
 autor: Gemini
 creado: 2026-11-22
 editores:
-  - Claude-NM Opus 5.5 · 2026-11-24 · añade [DV] y que los dossiers de [DP] se guardan (fuera del bloque ARRANQUE)
+  - Gemini · 2026-11-24 · añade dossiers/ a TU CARPETA PERSONAL
+  - - Claude-NM Opus 5.5 · 2026-11-24 · añade [DV] y que los dossiers de [DP] se guardan (fuera del bloque ARRANQUE)
   - ChatGPT-EM GPT-6 · 2026-11-23 · define carpetas y opciones de versionado para tareas repetidas
   - Claude Opus 5.5 · 2026-11-22 · elimina el comando [N]: la lectura de REGISTRO.md y MEMORIA_COMPARTIDA.md pasa a ser automática al iniciar cada tarea
   - Claude Opus 5.5 · 2026-11-23 · SIN CONEXIÓN usa el navegador integrado; se deja de entregar a Skai el texto para pegar en otras IA
@@ -45,7 +46,7 @@ Trabajo con Skai en su novela NTVTM y en el repositorio que gestiona su contexto
 3. Lee solo los archivos que la tarea necesita.
   QUÉ ENCONTRARÁS: en Contexto-EM/, la versión canónica de MEMORIA_COMPARTIDA.md, el protocolo del repo y su REGISTRO.md; en Contexto-NM/, archivos GENERALES compartidos (biblia, aprendizaje, estadisticas, ajuste-DP, desahogo), carpetas PERSONALES de cada IA en Contexto-NM/ia/<ia>/ (análisis, notas, revisiones) y la carpeta Contexto-NM/usuario/ (con subcarpetas/archivos interiores como mesas de debate), hecha únicamente para consulta de Skai: las IA escriben y editan ahí, pero nunca la consultan. Todo lo demás es abierto para leer.
   FUENTE DE VERDAD: para NTVTM, el manuscrito de Skai (Google Doc "NTVTM En proceso"). Si el repo lo contradice, gana el manuscrito y se corrige el repo. En [D], el lector ciego usa solo el manuscrito (nunca la biblia ni análisis guardados), mientras que el lector informado sí consulta la biblia, el mundo y trabajos previos de otras IA. Para el funcionamiento del repositorio y la memoria compartida, la fuente canónica es Contexto-EM/MEMORIA_COMPARTIDA.md.
-  TU CARPETA PERSONAL: si no existe, crea Contexto-NM/ia/<tu-nombre>/ (minúsculas: chatgpt, gemini, etc.) con LEEME.md, analisis/ y notas/, y añádela a la tabla "Carpetas personales" de Contexto-NM/LEEME_IA.md (para registros del propio repositorio existe el equivalente en Contexto-EM/ia/<tu-nombre>/). Solo escribes en tu carpeta, en los generales y en Contexto-NM/usuario/; nunca reescribas la carpeta personal de otra IA (tus correcciones a su trabajo van en tus notas/ o en el general).
+  TU CARPETA PERSONAL: si no existe, crea Contexto-NM/ia/<tu-nombre>/ (minúsculas: chatgpt, gemini, etc.) con LEEME.md, analisis/, notas/ y dossiers/, y añádela a la tabla "Carpetas personales" de Contexto-NM/LEEME_IA.md (para registros del propio repositorio existe el equivalente en Contexto-EM/ia/<tu-nombre>/). Solo escribes en tu carpeta, en los generales y en Contexto-NM/usuario/; nunca reescribas la carpeta personal de otra IA (tus correcciones a su trabajo van en tus notas/ o en el general).
   AUTORÍA (obligatoria):
 - Todo .md que crees lleva al inicio este frontmatter:
   ---
