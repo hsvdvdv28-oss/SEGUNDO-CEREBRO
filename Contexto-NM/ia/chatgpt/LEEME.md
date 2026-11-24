@@ -2,6 +2,7 @@
 autor: ChatGPT GPT-6
 creado: 2026-11-20
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-24 · enlaza el dossier personal del capítulo 53
   - ChatGPT-NM GPT-6 · 2026-11-23 · organiza Parte 1 en carpeta de versiones y enlaza ambos lectores v2
   - ChatGPT GPT-6 · 2026-11-20 · guardó la preferencia tipográfica de Skai
   - ChatGPT GPT-6 · 2026-11-20 · incorporó el análisis de la parte 4
@@ -33,3 +34,7 @@ Nueva entrega del 23 de noviembre: [lector ciego v2](analisis/parte_1_no_te_va_t
 
 [Parte 5 · Tercer Tipo](analisis/parte_5_tercer_tipo.md) — diez preguntas abiertas y contraste de dos lecturas. Véase también [el recuento de ramas y cierres](../../estadisticas/parte5.md).
 
+<!-- por: ChatGPT-NM GPT-6 · 2026-11-24 -->
+## Dossiers de desarrollo
+
+[53 · Al rojo; vivo](dossiers/53_al_rojo_vivo/dossier_chatgpt.md). Interpretación propia de los dossiers aprobados. Los dossiers generales conservan la referencia de la mesa.
