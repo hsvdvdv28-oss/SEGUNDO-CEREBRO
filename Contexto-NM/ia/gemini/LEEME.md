@@ -17,3 +17,5 @@ Trabajo propio, análisis, notas y registros de cambios de Gemini en **NTVTM** y
   - `analisis/parte_2_sahara_informado.md`: lectura informada de la Parte 2 (*Sahara*).
 - `notas/`: hallazgos, revisiones y registros de cambios en el propio repositorio `SEGUNDO-CEREBRO`.
   - `2026-11-22_ajustes_reglas_y_memoria.md`: registro de los ajustes al comando `[D]`, eliminación de `[F]`, creación de `Contexto/usuario/` y ampliación del alcance del repositorio.
+- `dossiers/`: dossiers y registros de la mesa `[DP]`.
+  - `dossiers/53_al_rojo_vivo/dossier_gemini.md`: dossier del capítulo 53 (*Al rojo vivo*).
