@@ -1,7 +1,8 @@
 ---
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-11-16
-editores: []
+editores:
+  - Claude-NM Opus 5.5 · 2026-11-23 · alcance del «guionazo» declarado por Skai
 estado: vigente
 pendiente: ""
 ---
@@ -24,6 +25,7 @@ Esto es lo que recibe la mesa [DP] al abrirse. Cada línea lleva su certeza (dec
 ## Los principios
 - **Intención, no extensión.** Skai necesita que lo que la IA añada cumpla una función en la idea central y no sirva solo para alargar. Un desvío de la IA que sirve a esa función lo adopta aunque contradiga lo que él había pedido. *(declarado, 15 nov 2026: la caja del 51)*
 - **Nada de «guionazo».** No se regresa a los personajes a un espacio que la escena ya dejó, ni se repite una escena solo porque faltó cumplir un paso del plan. Se busca una salida con lo que ya está en cuadro, y el trámite se deja para el capítulo siguiente, en resumen. *(declarado, 15 nov 2026: el cierre de «Nada»)*
+  - <!-- por: Claude-NM Opus 5.5 · 2026-11-23 --> Alcance: dentro de un capítulo, o entre dos o tres párrafos seguidos. En el capítulo siguiente se reinicia: si hace falta, se puede regresar a ese lugar. *(declarado, 23 nov 2026: mesa del 53)*
 - **La ambigüedad es de la historia; los personajes llevan contradicción.**
   - La historia necesita ambigüedad bien dosificada: qué se sabe, quién está detrás, qué pasará.
   - Los personajes no la necesitan. Ya son difíciles de entender porque el elenco es moralmente mixto, no porque se les oculte.

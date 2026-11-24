@@ -2,7 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-26
 editores:
-  - Claude-NM Opus 5.5 · 2026-11-23 · decisiones de Skai sobre el 53: hora, capítulo final, etiqueta ISMAEL y arresto conjunto; Oscar lo ve en el cuarto; libros futuros por personaje
+  - Claude-NM Opus 5.5 · 2026-11-23 · decisiones de Skai sobre el 53: hora, capítulo final, etiqueta ISMAEL y arresto conjunto; Oscar lo ve en el cuarto; libros futuros por personaje; muerte de Marco y volumen 2 (reservado)
   - ChatGPT-NM GPT-6 · 2026-11-23 · coteja frase del Uber y hora de despedida de Óscar con manuscrito actual
   - ChatGPT GPT-6 · 2026-11-20 · actualizó la hora estimada de llegada al encuentro con Rogelio
 estado: vigente
@@ -21,6 +21,14 @@ Cronología de lo que ya está en el manuscrito. Se actualiza solo con la versi�
   - El linaje del fundador de Montelara es expulsado de su propia capital y pasa a mandar desde el crimen organizado. Su capo es un Montelara de sangre.
   - El linaje del fundador de Massaul se pierde: no queda rastro de él desde antes de que la ciudad se volviera entidad federativa (unos 40 años, según Skai), y nadie pregunta.
 - **Hace décadas.** La vieja carretera a Montelara queda clausurada y los árboles la cubren en un túnel (52). Decisión de Skai: se rompió una presa, cayó el puente y murieron cientos.
+
+## La muerte de Marco (decisión de Skai, reservada, 23 nov 2026)
+- **Marco no rogó.** Lo que Leo dice en el 53 no es lo que pasó.
+- **San Zenaro.** Más allá de lo que muestra la Parte 3 («Iceberg»), Marco vivía ocupado también por temas concretos con la facción de San Zenaro. Leo le pedía tiempo para que trataran con ellos y no obtenía de Marco ni respuesta concreta ni tiempo.
+- **La reunión forzada.** Tras acabar con la familia Larios, Leo fuerza la reunión. Había confiado demasiado en los de San Zenaro: tras una discusión abren fuego y hieren a Marco.
+- **La casa.** Molesto, Marco abandona a Leo, va a la casa, donde se encuentra con Ismael («Cuarto creciente»), y luego sale.
+- **La casa de seguridad.** Leo, nervioso por su posición dentro de la organización y por que lo tomen por traidor, se alivia al ver a Marco regresar a la casa de seguridad (donde después lo encuentran muerto). Pero Marco sí lo toma por traidor, o por idiota por haber confiado en los de San Zenaro. El miedo a que Marco lo mate hace reaccionar a Leo: saca el arma antes y lo remata por la espalda.
+- **Volumen 2.** Teressa será la antagonista la mayor parte del tiempo. Caza a Leo, «cumpliendo» de forma retorcida la solicitud de Leo; se burla de su nombre real y pregunta, confundida, cómo alguien como él pudo matar a Marco. Leo revela que en realidad no lo mató [como lo contaba] y cuenta lo anterior. La facción de San Zenaro también será un problema en el volumen 2.
 
 ## Massaul antes de 2017: FEM, MEDA y De la Villa (decisión de Skai, reservada)
 
@@ -150,6 +158,11 @@ Skai lo explicó el 16 nov 2026. No hay fechas exactas: el ancla es la edad de A
   - Decisión de Skai (23 nov 2026): el 53 es el capítulo final del manuscrito; después solo siguen el epílogo y un último fragmento. Por eso lleva el nombre de Ismael: es la última visita de la serie de Visitas.
   - Decisión de Skai (23 nov 2026): a Ismael y a Leo los arrestan juntos la tarde del 14 de septiembre. Oscar entra con la policía y ve a Ismael en el cuarto con el arma en la mano, pero no puede hablar con él hasta la mañana siguiente, el 15.
   - Decisión de Skai (23 nov 2026): no se define hacia dónde se dirigen los chicos al salir del lugar.
+  - Decisión de Skai (23 nov 2026): la luz juega entre un anaranjado fuerte y un rojo.
+  - Decisión de Skai (23 nov 2026): fuera de las órdenes básicas («arriba las manos», «tira el arma»), lo que dicen los oficiales queda inaudible en la escena; nunca se oye si un agente lee una ficha.
+  - Decisión de Skai (23 nov 2026): el capítulo cierra con Westties y los chicos.
+  - Decisión de Skai (23 nov 2026): el nombre real de Leo se revela en el epílogo.
+  - Decisión de Skai (23 nov 2026): edades aproximadas que «cuadran por ahora»: Marco tenía unos 21 años al iniciar el reclutamiento; Leo tenía unos 19 y dijo tener 15.
 - **16 de septiembre.** Alondra, de vuelta en la casa grande, escribe que el 14 «fue la locura absoluta» («La última semana»).
 - **«FINALES DE 2020», según el prólogo.** Captura de Leo y, al día siguiente, arresto de Ismael. Decisión de Skai (10 nov 2026): ese «finales de 2020» es septiembre, porque la novela solo llega hasta ese mes. El prólogo del manuscrito todavía dice «FINALES DE 2020».
   - Decisión de Skai, reservada (17 nov 2026): con la captura, Leo circula como líder de la MEDA y con el alias de Sol. De ahí que, más adelante, a Ismael lo apoden Sol por accidente (ver «Reservado» en Presagios).
