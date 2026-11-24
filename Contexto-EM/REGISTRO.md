@@ -14,6 +14,7 @@ Formato de una línea por cambio (más reciente arriba):
 `AAAA-MM-DD | agente (modelo/plataforma) | archivo(s) | qué cambió y por qué`
 
 ---
+| 2026-11-24 | Gemini | Contexto-EM/MEMORIA_COMPARTIDA.md | Actualiza el bloque `ARRANQUE` (y las menciones en `INICIO DE CADA TAREA` y `AL TERMINAR CADA TAREA`) para que, si una IA no puede guardarlo automáticamente y no coincide con las instrucciones colocadas por Skai, le avise y extraiga el bloque exacto para el cambio manual (commit `fc265f0`). |
 | 2026-11-24 | Gemini | Contexto-EM/MEMORIA_COMPARTIDA.md | Añade `dossiers/` a `TU CARPETA PERSONAL` (junto a `LEEME.md`, `analisis/` y `notas/`). |
 | 2026-11-24 | Claude-NM Opus 5.5 | Contexto-EM/MEMORIA_COMPARTIDA.md | Actualización de `MEMORIA_COMPARTIDA.md` para comando `[DV]` y guardado de dossiers (commit `55d6452`). |
 | 2026-11-23 | Gemini | ia/gemini/notas/acceso_github_navegador.md | Documenta causa y solución práctica ante errores de acceso/visualización de GitHub desde el navegador integrado (a petición de Skai). |
