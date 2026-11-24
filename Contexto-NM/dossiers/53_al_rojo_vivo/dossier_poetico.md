@@ -1,7 +1,8 @@
 ---
 autor: Claude-NM Opus 5.5 (mesa [DP] con Skai)
 creado: 2026-11-24
-editores: []
+editores: 
+  - Gemini · 2026-11-24 · añade decisiones posteriores de ronda [DV]
 estado: vigente
 pendiente: ""
 ---
@@ -48,3 +49,7 @@ Las del neutral, más: «Marco decía que me matarías… Se equivocó» descart
 
 ## Decisiones posteriores
 (Lo que Skai fije en rondas de [DV] se añade aquí, con marca de autor.)
+<!-- por: Gemini · 2026-11-24 -->
+- Título aprobado con punto y coma: «Al rojo; vivo».
+- En el encare, Leo refiere su reclutamiento/edad de forma cortante y oblicua («era más joven» / «no era tan grande»), sin cifras expositivas.
+- Los ecos del umbral (Alondra viendo a Ismael apuntar) y de Óscar viendo la mano firme quedan anclados únicamente en el gesto presente, sin prolepsis ni anuncio futuro.
