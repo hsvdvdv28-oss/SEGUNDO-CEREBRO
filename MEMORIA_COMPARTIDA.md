@@ -2,6 +2,7 @@
 autor: Gemini
 creado: 2026-11-22
 editores:
+  - Gemini-EM · 2026-11-25 · divide ARRANQUE en bloque operativo permanente y bloque en frío desechable; soporta múltiples claves (Contextos:) y refuerza acceso restringido a Contexto-DS/clientes/
   - Claude-DS Opus 5.5 · 2026-11-24 · traslada el núcleo de Contexto-EM/ a la raíz; ARRANQUE neutro con clave de contexto; tabla de contextos y claves; acceso restringido a Contexto-DS/clientes/; lo propio de NTVTM queda solo en Contexto-NM/
   - Gemini · 2026-11-24 · actualiza bloque ARRANQUE para IA sin guardado automático (aviso y extracción manual)
   - Claude-NM Opus 5.5 · 2026-11-24 · los dossiers de [DP] también van a la carpeta personal; corrige sangría YAML en editores
@@ -18,24 +19,41 @@ pendiente: ""
 
 <!-- por: Claude-DS Opus 5.5 · 2026-11-24 -->
 > Versión canónica y vigente de MEMORIA COMPARTIDA para todos los contextos del repositorio. Aquí viven la función del repositorio, la tabla de contextos y claves y las reglas comunes. Lo propio de cada contexto vive en su `LEEME_IA.md` y, si lo tiene, en su `REGLAS.md`.
-> **Memoria persistente:** cada IA guarda en la memoria de su plataforma solo el bloque ARRANQUE con su clave (y, si es realmente necesario, algo más que no esté en el repositorio). Al registrar cambios en su memoria, entrega a Skai un resumen de lo registrado.
+> **Memoria persistente:** cada IA guarda en la memoria de su plataforma solo el bloque operativo ARRANQUE con sus claves en `Contextos:` (y, si es realmente necesario, algo más que no esté en el repositorio). Al registrar cambios en su memoria, entrega a Skai un resumen de lo registrado.
 
-<!-- por: Claude-DS Opus 5.5 · 2026-11-24 -->
-## ARRANQUE (lo único que va en la memoria persistente)
-Skai copia este bloque en la memoria persistente o, si la plataforma no la tiene, en las instrucciones de la IA o del proyecto, y escribe la clave justo después de «Contexto-» (por ejemplo `Contexto-NM`) para indicar en qué contexto trabaja principalmente ese espacio. Todo lo demás se lee en el repositorio al iniciar cada tarea; guardarlo también en la memoria persistente sería contenido duplicado. SIN CONEXIÓN se queda en el arranque porque es lo único que hace falta saber cuando el repositorio no se puede leer.
+<!-- por: Gemini-EM · 2026-11-25 -->
+## ARRANQUE (operativo y en frío)
+Skai copia el **bloque operativo** en la memoria persistente (o, si la plataforma no la tiene, en las instrucciones de la IA o del proyecto) y escribe después de `Contextos:` las claves de 2 letras separadas por coma que correspondan a ese espacio (por ejemplo `NM, EM`). Todo lo demás se lee en el repositorio al iniciar cada tarea; guardarlo también en la memoria persistente sería contenido duplicado. `SIN CONEXIÓN` se queda en el arranque porque es lo único que hace falta saber cuando el repositorio no se puede leer.
+
+### a) Bloque operativo (permanente — lo único que se guarda en la memoria persistente o instrucciones de cada IA)
 
 ```text
 ARRANQUE — MEMORIA COMPARTIDA
-Contexto principal: Contexto-
+Contextos: 
 Trabajo con Skai. La memoria compartida entre las IA que colaboran con él está en https://github.com/hsvdvdv28-oss/SEGUNDO-CEREBRO.
-AL INICIAR cada tarea, antes de responder: lee MEMORIA_COMPARTIDA.md (raíz del repositorio) y entra al contexto indicado arriba (su LEEME_IA.md y su REGISTRO.md). Si la tarea pertenece a otro contexto, MEMORIA_COMPARTIDA.md indica a cuál ir; si la clave está vacía o no queda claro, identifica el contexto por la tarea y confírmalo con Skai. Si la tarea no toca ningún contexto, no consultes ni registres nada en el repositorio.
-Si este bloque cambió en el repositorio (sin contar la clave), actualízalo en tu memoria persistente conservando tu clave y dale a Skai un resumen; si no puedes guardarlo tú, avísale y entrégale el bloque exacto.
+En tu memoria persistente solo guarda este bloque (no dupliques reglas del repo). Cada clave de 2 letras separada por coma corresponde a su carpeta `Contexto-<clave>/` (ej. `NM, EM`).
+AL INICIAR cada tarea, antes de responder: lee `MEMORIA_COMPARTIDA.md` (raíz), identifica a qué contexto concreto corresponde la tarea antes de cargar archivos y lee solo su `LEEME_IA.md` y `REGISTRO.md`. Si hay duda, toca varios contextos o falta claridad, acláralo con Skai antes de empezar. Si la tarea no toca ningún contexto, no consultes ni registres nada en el repositorio.
+Si este bloque cambió en el repositorio (sin contar tus claves), actualízalo en tu memoria persistente conservando tus claves y dale a Skai un resumen; si no tienes memoria persistente o no puedes guardarlo automáticamente, avísale y entrégale el bloque exacto ya relleno para que lo actualice en sus instrucciones o configuración manual.
+SIN CONEXIÓN: si no puedes leer o escribir en el repositorio, intenta con el navegador integrado (la primera vez, pide a Skai que inicie sesión en GitHub); si aun así no puedes, detén el trabajo y avísale antes de continuar.
+```
+### b) Bloque en frío (desechable — para dar de alta una IA nueva o iniciar un proyecto/flujo de trabajo sin contexto)
+
+```text
+ARRANQUE EN FRÍO — MEMORIA COMPARTIDA
+Contextos: 
+Trabajo con Skai. La memoria compartida entre las IA que colaboran con él está en https://github.com/hsvdvdv28-oss/SEGUNDO-CEREBRO.
+Este bloque se usa una sola vez para poner en contexto una IA nueva o abrir un proyecto/flujo de trabajo nuevo. Cada clave de 2 letras separada por coma corresponde a `Contexto-<clave>/` (ej. `NM, EM`).
+AL INICIAR: lee `MEMORIA_COMPARTIDA.md` (raíz) y revisa las claves indicadas arriba junto con la descripción del proyecto que Skai incluya debajo.
+- Si la(s) clave(s) ya existen en el repo: identifica cuál aplica a la tarea y lee solo su `LEEME_IA.md` y `REGISTRO.md` (si hay duda, acláralo con Skai).
+- Si una clave no existe en el repo: si Skai describe debajo un proyecto o flujo nuevo para esa clave, créala siguiendo la regla de "Nuevo contexto" de `MEMORIA_COMPARTIDA.md`; si no hay descripción o sospechas un error de dedo, confirma con Skai antes de crear nada.
+- Acceso restringido: arrancar sin clave no habilita acceso a carpetas restringidas (como `Contexto-DS/clientes/`); solo se accede si la clave correspondiente está asignada explícitamente.
+AL TERMINAR EL ALTA: reemplaza este bloque en tu memoria persistente por el bloque operativo `ARRANQUE — MEMORIA COMPARTIDA` (de la raíz) conservando tus claves y dale a Skai un resumen; si no puedes guardarlo automáticamente, avísale y entrégale el bloque operativo exacto ya relleno para pegarlo en sus instrucciones o configuración manual.
 SIN CONEXIÓN: si no puedes leer o escribir en el repositorio, intenta con el navegador integrado (la primera vez, pide a Skai que inicie sesión en GitHub); si aun así no puedes, detén el trabajo y avísale antes de continuar.
 ```
 
 <!-- por: Claude-DS Opus 5.5 · 2026-11-24 -->
 ## Función del repositorio
-SEGUNDO-CEREBRO es la memoria compartida entre todas las IA que colaboran con Skai: lo que una aprende, la siguiente lo hereda. Se divide en contextos; cada uno tiene una clave de dos letras y su carpeta `Contexto-<clave>/`. La clave del ARRANQUE marca el contexto principal de cada espacio; la tarea decide a qué contexto se va.
+SEGUNDO-CEREBRO es la memoria compartida entre todas las IA que colaboran con Skai: lo que una aprende, la siguiente lo hereda. Se divide en contextos; cada uno tiene una clave de dos letras y su carpeta `Contexto-<clave>/`. Las claves de `Contextos:` en el ARRANQUE marcan los contextos asignados a cada espacio (una o varias claves de 2 letras separadas por coma, ej. `NM, EM`); la tarea decide a qué contexto se va.
 
 ## Contextos y claves
 | clave | carpeta | de qué trata | cuándo ir | firma |
@@ -48,7 +66,7 @@ SEGUNDO-CEREBRO es la memoria compartida entre todas las IA que colaboran con Sk
 - **Nuevo contexto:** se crea `Contexto-<clave>/` con `LEEME_IA.md` y `REGISTRO.md` (y `REGLAS.md` si tiene reglas propias), se añade su fila a esta tabla y se registra en `Contexto-EM/REGISTRO.md`. La clave son dos letras mayúsculas que no repiten otra clave ni un comando existente (por ejemplo `[DP]` o `[DV]`).
 
 ## Acceso restringido: `Contexto-DS/clientes/`
-`Contexto-DS/clientes/` guarda información de clientes de Skaippy: IDs de archivos de Drive y la estructura y funcionamiento de sus sistemas. Solo una IA cuyo ARRANQUE tenga la clave DS lee esa carpeta y abre los archivos que menciona. Cualquier otra IA no la lee ni abre esos archivos, salvo que Skai lo autorice expresamente en esa tarea. GitHub no puede bloquear carpetas dentro de un repositorio: esta regla la cumple cada IA.
+`Contexto-DS/clientes/` guarda información de clientes de Skaippy: IDs de archivos de Drive y la estructura y funcionamiento de sus sistemas. Solo una IA cuyo ARRANQUE incluya explícitamente `DS` en `Contextos:` (nunca con arranque en frío sin clave) lee esa carpeta y abre los archivos que menciona. Cualquier otra IA no la lee ni abre esos archivos, salvo que Skai lo autorice expresamente en esa tarea. GitHub no puede bloquear carpetas dentro de un repositorio: esta regla la cumple cada IA.
 
 Nunca se guardan en el repositorio contraseñas, claves, tokens ni datos de contacto de terceros.
 
@@ -57,7 +75,7 @@ Nunca se guardan en el repositorio contraseñas, claves, tokens ni datos de cont
 ```text
 MEMORIA COMPARTIDA
 Trabajo con Skai. La memoria compartida entre todas las IA que colaboran con él está en el repositorio GitHub https://github.com/hsvdvdv28-oss/SEGUNDO-CEREBRO, dividida en contextos con clave (ver «Contextos y claves» en este archivo).
-  CUÁNDO USARLO: siempre que la tarea toque alguno de los contextos de la tabla; consúltalo antes de responder. La clave del ARRANQUE indica el contexto principal del espacio, pero la tarea decide a cuál vas. Si la tarea no tiene relación con ningún contexto, no se consulta la memoria compartida ni se registran temas ajenos en la memoria persistente de la plataforma.
+  CUÁNDO USARLO: siempre que la tarea toque alguno de los contextos de la tabla; consúltalo antes de responder. Las claves de `Contextos:` en el ARRANQUE indican los contextos asignados al espacio (ej. `NM, EM`), pero la tarea decide a cuál vas. Si la tarea no tiene relación con ningún contexto, no se consulta la memoria compartida ni se registran temas ajenos en la memoria persistente de la plataforma.
   INICIO DE CADA TAREA (automático, sin comando): antes de responder, lee este archivo y el REGISTRO.md del contexto de la tarea (Contexto-<clave>/REGISTRO.md) para verificar si hay cambios; si cambió el bloque ARRANQUE (sin contar la clave) o no coincide con las instrucciones colocadas por Skai, actualízalo en tu memoria persistente conservando tu clave y entrega a Skai un resumen de los cambios registrados; si no puedes guardarlo automáticamente, avísale y extrae el bloque exacto tal como debe quedar para que Skai haga el cambio manual.
   SIN CONEXIÓN: si no puedes conectarte a GitHub (leer el repo o escribir en él), intenta acceder con el navegador integrado (la primera vez, pide a Skai que inicie sesión en GitHub); si aun así no puedes acceder, detén la solicitud de trabajo y avísale a Skai para que lo revise antes de continuar. No avances con el trabajo mientras tanto. Si Skai decide seguir sin acceso de escritura, al final le entregas el cambio exacto (archivo + texto) para que él u otra IA lo suba.
   CÓMO LEERLO:
