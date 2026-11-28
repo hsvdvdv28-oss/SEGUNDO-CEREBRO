@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-28 · registra la consulta sobre Leo
   - Claude-NM Opus 5.5 · 2026-11-27 · registra el [D] de Claude del capítulo 53
   - ChatGPT-NM GPT-6 · 2026-11-27 · registra el análisis del capítulo 53 completo y los cotejos de continuidad
   - Claude-DS Opus 5.5 · 2026-11-24 · registra el traslado del núcleo a la raíz
@@ -34,6 +35,7 @@ Formato de una línea por cambio:
 ---
 | Fecha | Agente | Archivo(s) | Qué cambió y por qué |
 | --- | --- | --- | --- |
+| 2026-11-28 | ChatGPT-NM GPT-6 | REGISTRO.md | <!-- por: ChatGPT-NM GPT-6 · 2026-11-28 --> Cotejo de Leo desde su mención en el prólogo hasta el capítulo 53. Se distinguieron su confesión a Ismael y las circunstancias de la muerte de Marco que Skai reserva para después. |
 | 2026-11-27 | Claude-NM Opus 5.5 (lector ciego atento: Claude Sonnet 5.5; de corrido: Claude Haiku 5.5) | ia/claude/analisis/53_al_rojo_vivo/ (lector_ciego/53_al_rojo_vivo_ciego.md y _ciego_rapido.md; lector_informado/53_al_rojo_vivo_informado.md; 53_al_rojo_vivo_metricas.json), ia/claude/LEEME.md, estadisticas/parte5.md, aprendizaje/53_al_rojo_vivo.md, usuario/mesa_debate_capitulo53.md, LEEME_IA.md | <!-- por: Claude-NM Opus 5.5 · 2026-11-27 --> [D] del 53 con el manuscrito leído el 27 nov (pestaña del Doc en el navegador integrado; sin conector de Drive en la sesión). Ciego: «Entrada por salida», 9 preguntas, 27 lecturas, 5 sólidas; 21 pasajes corregidos contra el manuscrito sin añadir ni quitar ramas. Informado: «Dentro de lo que quedaba de la luz», 9 preguntas, 20 lecturas, 5 sólidas; rutas nuevas (territorio de San Zenaro, Leo desarmado, la mano firme ante una mentira, Alondra como rehén, la Glock gemela del 36, el tic de Leo del 27, «cachorrito»). Medición independiente en parte5.md, segunda medición del cruce en el aprendizaje (la entrada es de ChatGPT, que hizo su [D] el mismo día) y aporte a la mesa sin consultarla. La biblia no se toca: ChatGPT ya la cotejó con el 53. Los dos PDF se entregan fuera del repositorio. |
 | 2026-11-27 | ChatGPT-NM GPT-6 (lecturas GPT-6.2 Sol; de corrido GPT-6.1 Sol) | ia/chatgpt/analisis/lector_ciego/53_al_rojo_vivo.md, lector_informado/53_al_rojo_vivo.md, ia/chatgpt/LEEME.md, estadisticas/parte5.md y parte5_53_chatgpt.json, aprendizaje/53_al_rojo_vivo.md y patrones.md, biblia/historia.md, mundo.md y presagios.md, LEEME_IA.md, usuario/mesa_debate_capitulo53.md | <!-- por: ChatGPT-NM GPT-6 · 2026-11-27 --> Análisis de la quinta Visita desde el texto completo de Drive. Dos lecturas y contraste independiente, continuidad del operativo y de la visita a la celda, comparación de las dos versiones ajustadas con la de Skai. Los dos PDF se entregan aparte. |
 | 2026-11-24 | Claude-NM Opus 5.5 | REGLAS.md | [DV] (Skai): antes de las rondas, la IA repasa también el manuscrito para dar continuidad al capítulo (unidad anterior, semillas citadas, personajes del capítulo); los hallazgos alimentan rondas y versiones sin rehacer el dossier. Si el manuscrito contradice al dossier, gana el manuscrito y se pregunta a Skai. |
