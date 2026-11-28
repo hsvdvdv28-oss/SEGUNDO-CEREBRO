@@ -1,0 +1,900 @@
+{
+ "unidad": "53 · ISMAEL · 5ᵗᵃ Visita · Al rojo; vivo",
+ "fecha": "2026-11-27",
+ "autor": "Claude-NM Opus 5.5",
+ "manuscrito": "Google Doc NTVTM En proceso, leído el 27 nov 2026 (mobilebasic)",
+ "unidad_conteos": {
+  "parrafos": 112,
+  "palabras": 2471,
+  "lineas_dialogo": 57,
+  "palabras_en_dialogo": 744,
+  "pct_dialogo": 30.1,
+  "palabras_habladas": 405,
+  "lineas_por_mil": 23.1,
+  "parrafo_mas_largo": 107,
+  "tramos_parrafos_palabras_lineasdial_pctdial": {
+   "acceso (Tsuru a la sala)": [
+    33,
+    1019,
+    12,
+    16.6
+   ],
+   "rescate de Westties": [
+    9,
+    200,
+    4,
+    12.0
+   ],
+   "encare 1 (hasta el umbral)": [
+    16,
+    309,
+    11,
+    44.0
+   ],
+   "umbral (Westties)": [
+    9,
+    163,
+    4,
+    12.9
+   ],
+   "encare 2": [
+    21,
+    399,
+    14,
+    72.7
+   ],
+   "irrupción": [
+    8,
+    117,
+    3,
+    32.5
+   ],
+   "afuera": [
+    16,
+    264,
+    9,
+    25.0
+   ]
+  },
+  "nombres": {
+   "Ismael (incl. Isma)": 21,
+   "Alejandro": 14,
+   "Leo": 10,
+   "Alondra": 9,
+   "Alejandra": 8,
+   "Westties/Westt": 4,
+   "Liliana/Lili": 4,
+   "Alo": 1,
+   "Oscar": 1,
+   "Abuja": 1,
+   "MEDA": 1,
+   "San Zenaro": 1,
+   "Marco": 0
+  },
+  "lexico": {
+   "arma/pistola/Glock/revólver": 10,
+   "escalera(s)": 5,
+   "sirena(s)": 3,
+   "talón": 3,
+   "cristal/vidrio": 3,
+   "rojo/roja": 2,
+   "ratas": 2,
+   "cachorrito": 2,
+   "luz": 2,
+   "anaranjado": 1,
+   "puntos suspensivos": 10
+  }
+ },
+ "lector_ciego_atento": {
+  "unidad": "53 Al rojo; vivo",
+  "preguntas": [
+   {
+    "id": "p1",
+    "pregunta": "¿Por qué entrar a la nave de Leo es tan fácil?",
+    "tipo": "historia",
+    "personaje": "Leo",
+    "lecturas": [
+     {
+      "id": "p1a",
+      "resumen": "Leo dejó entrar: la nave es una trampa de tempo",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "53: Leo aparece donde termina el ojo abierto",
+       "52: ofensiva de Abuja",
+       "1: cámaras fuera de servicio"
+      ]
+     },
+     {
+      "id": "p1b",
+      "resumen": "La nave está vacía porque Leo ya no tiene hombres",
+      "peso": "alto",
+      "solida": false,
+      "anclajes": [
+       "52: Abuja pacta replegar facciones",
+       "53: dos guardias y ratas"
+      ]
+     },
+     {
+      "id": "p1c",
+      "resumen": "Alguien más facilitó el camino (Rogelio u otro)",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "52: botón rojo y 'saludame a Alecita'",
+       "1: cámaras fuera de servicio"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p2",
+    "pregunta": "¿Cómo llega Ismael a ser el verdadero líder del prólogo?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "lecturas": [
+     {
+      "id": "p2a",
+      "resumen": "Por mandato de Rogelio y nombre Montelara",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "52: Rogelio exige regresar",
+       "33: Ahora eres un Montelara"
+      ]
+     },
+     {
+      "id": "p2b",
+      "resumen": "Por el vacío de Leo y el trato con Teressa",
+      "peso": "medio",
+      "solida": true,
+      "anclajes": [
+       "51: ofrece la ciudad a Teressa",
+       "52: Leo lo acusa de topo",
+       "prólogo: verdadero líder"
+      ]
+     },
+     {
+      "id": "p2c",
+      "resumen": "Alejandra le cede el lugar",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "52: Yo se lo pedí",
+       "53: cede el revólver"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p3",
+    "pregunta": "¿Qué quiere hacer Ismael con Leo?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "lecturas": [
+     {
+      "id": "p3a",
+      "resumen": "Atrapado entre parecerse a Marco o a Héctor",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       "52: No quiero ser como tú",
+       "46: campo de tiro",
+       "33: Falle",
+       "53: arma sube y baja"
+      ]
+     },
+     {
+      "id": "p3b",
+      "resumen": "Apunta para retener a Leo hasta que llegue la policía",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "52: pidió ayuda a Oscar",
+       "53: Nos iremos, tú ganas"
+      ]
+     },
+     {
+      "id": "p3c",
+      "resumen": "Quiere matarlo y se miente",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "46: Fernanda y la cuenta",
+       "53: segunda subida firme"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p4",
+    "pregunta": "¿Qué pasó realmente con Marco?",
+    "tipo": "historia",
+    "personaje": "Leo",
+    "lecturas": [
+     {
+      "id": "p4a",
+      "resumen": "Leo lo mató o mandó matarlo",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       "53: Me rogó por su vida",
+       "46: Leo promete traer al asesino",
+       "41: Leo detrás de las mentiras de Alejandra",
+       "38: Leo y Marco"
+      ]
+     },
+     {
+      "id": "p4b",
+      "resumen": "La muerte tuvo otro autor (Patrulla, Rogelio, San Zenaro)",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "41: Patrulla desaparecido",
+       "52: Rogelio sorprendido"
+      ]
+     },
+     {
+      "id": "p4c",
+      "resumen": "La súplica es mentira de Leo",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "53: cachorrito",
+       "38: Marco dispara sin titubear"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p5",
+    "pregunta": "¿Quién es Leo cuando no da órdenes?",
+    "tipo": "personaje",
+    "personaje": "Leo",
+    "lecturas": [
+     {
+      "id": "p5a",
+      "resumen": "El agravio como mano derecha es verdadero",
+      "peso": "alto",
+      "solida": false,
+      "anclajes": [
+       "53: carne de cañón",
+       "38: Leo titubea ante el niño",
+       "41: solecito"
+      ]
+     },
+     {
+      "id": "p5b",
+      "resumen": "Actúa para reclutar a Ismael",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "53: Mírate tú",
+       "52: supuesto Montelara"
+      ]
+     },
+     {
+      "id": "p5c",
+      "resumen": "Edad ocultada, no es quien dice",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "53: ni más grande de lo que le hice pensar",
+       "50: una década de arraigo"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p6",
+    "pregunta": "¿Cómo llegó la policía en ese segundo?",
+    "tipo": "historia",
+    "personaje": "Oscar",
+    "lecturas": [
+     {
+      "id": "p6a",
+      "resumen": "La trae Oscar con la ubicación de Ismael",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       "52: entrega ubicación",
+       "prólogo: Oscar en la Fiscalía",
+       "53: No, no, no"
+      ]
+     },
+     {
+      "id": "p6b",
+      "resumen": "Leo permitió el cerco",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "53: calma ante las sirenas"
+      ]
+     },
+     {
+      "id": "p6c",
+      "resumen": "El cerco responde a Teressa y Abuja",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "52: operativos de la mujer de oro"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p7",
+    "pregunta": "¿Qué es Oscar para Ismael y qué es Ismael para Oscar?",
+    "tipo": "personaje",
+    "personaje": "Oscar",
+    "lecturas": [
+     {
+      "id": "p7a",
+      "resumen": "Ayuda por amistad sabiendo que lo pagará",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       "prólogo: Es mi amigo",
+       "2: amistad escolar",
+       "52: puñetazo sin fuerza"
+      ]
+     },
+     {
+      "id": "p7b",
+      "resumen": "Ismael lo usa y lo sabe",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "52: no te busqué por tu rango"
+      ]
+     },
+     {
+      "id": "p7c",
+      "resumen": "Oscar ya sospecha de Ismael",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "52: eso te vuelve cómplice"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p8",
+    "pregunta": "¿Qué siente Alejandra y por quién?",
+    "tipo": "personaje",
+    "personaje": "Alejandra",
+    "lecturas": [
+     {
+      "id": "p8a",
+      "resumen": "Le atrae Alondra",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "48: beso",
+       "51: Los Enamorados"
+      ]
+     },
+     {
+      "id": "p8b",
+      "resumen": "Le importa Ismael",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "47: dormir con ella",
+       "46: Isma",
+       "50: abrazo en el cementerio"
+      ]
+     },
+     {
+      "id": "p8c",
+      "resumen": "Le importa Alejandro",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "51: Dos de Copas",
+       "53: copiloto"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p9",
+    "pregunta": "¿Cuánto de lo que Alondra vive le pertenece y cuánto escribe?",
+    "tipo": "personaje",
+    "personaje": "Alondra",
+    "lecturas": [
+     {
+      "id": "p9a",
+      "resumen": "Escribir es su manera de sobrevivir",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "Última semana: FASCINADA",
+       "48: cubre la libreta"
+      ]
+     },
+     {
+      "id": "p9b",
+      "resumen": "Se calla lo que vio en la nave",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "Última semana: Ismael estuvo… no, no",
+       "53: beso de despedida"
+      ]
+     },
+     {
+      "id": "p9c",
+      "resumen": "Sabe más de lo que aparenta",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "47: No me equivoqué"
+      ]
+     }
+    ]
+   }
+  ],
+  "ramas_por_personaje": {
+   "Leo": {
+    "historia": {
+     "nacidas": 2,
+     "cerradas": 1,
+     "vivas": 2
+    },
+    "personaje": {
+     "nacidas": 1,
+     "cerradas": 0,
+     "vivas": 1
+    }
+   },
+   "Ismael": {
+    "historia": {
+     "nacidas": 1,
+     "cerradas": 0,
+     "vivas": 1
+    },
+    "personaje": {
+     "nacidas": 1,
+     "cerradas": 0,
+     "vivas": 1
+    }
+   },
+   "Oscar": {
+    "historia": {
+     "nacidas": 1,
+     "cerradas": 0,
+     "vivas": 1
+    },
+    "personaje": {
+     "nacidas": 1,
+     "cerradas": 0,
+     "vivas": 1
+    }
+   },
+   "Alejandra": {
+    "historia": {
+     "nacidas": 0,
+     "cerradas": 0,
+     "vivas": 0
+    },
+    "personaje": {
+     "nacidas": 1,
+     "cerradas": 0,
+     "vivas": 1
+    }
+   },
+   "Alondra": {
+    "historia": {
+     "nacidas": 0,
+     "cerradas": 1,
+     "vivas": 0
+    },
+    "personaje": {
+     "nacidas": 1,
+     "cerradas": 0,
+     "vivas": 1
+    }
+   }
+  },
+  "cierres_de_ramas_anteriores": [
+   {
+    "rama": "¿Dónde está Alondra?",
+    "capitulo_origen": "52",
+    "como_cierra": "total"
+   },
+   {
+    "rama": "¿Quién mató a Marco?",
+    "capitulo_origen": "44-46",
+    "como_cierra": "parcial"
+   },
+   {
+    "rama": "Leo promete traer al asesino de Marco",
+    "capitulo_origen": "46",
+    "como_cierra": "total"
+   },
+   {
+    "rama": "Qué fue de Oscar tras la llamada de hace tres años",
+    "capitulo_origen": "52 y prólogo",
+    "como_cierra": "parcial"
+   },
+   {
+    "rama": "Quién rodea a Ismael (topos y traidores)",
+    "capitulo_origen": "52",
+    "como_cierra": "parcial"
+   }
+  ],
+  "totales": {
+   "preguntas": 9,
+   "lecturas": 27,
+   "solidas": 5,
+   "historia": 4,
+   "personaje": 5
+  }
+ },
+ "lector_ciego_atento_gradacion": {
+  "declarado": 52,
+  "insinuado": 3,
+  "hipotesis": 17
+ },
+ "lector_ciego_pasajes_corregidos": 21,
+ "lector_informado": {
+  "preguntas": [
+   {
+    "id": "i1",
+    "pregunta": "¿Por qué el escondite de Leo está «ya en territorio de San Zenaro»?",
+    "tipo": "historia",
+    "personaje": "Leo",
+    "lecturas": [
+     {
+      "id": "i1a",
+      "resumen": "Leo se esconde donde tiene trato",
+      "peso": "medio",
+      "solida": true,
+      "anclajes": [
+       "46",
+       "53"
+      ]
+     },
+     {
+      "id": "i1b",
+      "resumen": "La policía que entra trabaja para alguien",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "Nada es lo que parece",
+       "53",
+       "decisión de Skai: Amado Requema"
+      ]
+     },
+     {
+      "id": "i1c",
+      "resumen": "Pura frontera",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "53"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i2",
+    "pregunta": "¿Sabe Leo que la policía llegó por Ismael?",
+    "tipo": "historia",
+    "personaje": "Leo",
+    "lecturas": [
+     {
+      "id": "i2a",
+      "resumen": "Lo sabe y lo dice de lado",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "53"
+      ]
+     },
+     {
+      "id": "i2b",
+      "resumen": "No lo sabe y amenaza a todos",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "53"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i3",
+    "pregunta": "¿Qué valía Alondra como rehén?",
+    "tipo": "historia",
+    "personaje": "Alondra",
+    "lecturas": [
+     {
+      "id": "i3a",
+      "resumen": "Cebo para traer a Ismael solo",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       "52",
+       "Nada es lo que parece",
+       "53"
+      ]
+     },
+     {
+      "id": "i3b",
+      "resumen": "La rehén más valiosa (vínculo con Teressa, reservado)",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "52",
+       "53",
+       "reservado"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i4",
+    "pregunta": "Ismael: la mano que baja y la mano que sube",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "lecturas": [
+     {
+      "id": "i4a",
+      "resumen": "Lo arma la humillación de Marco, que es mentira",
+      "peso": "medio-alto",
+      "solida": true,
+      "anclajes": [
+       "28",
+       "36",
+       "53"
+      ]
+     },
+     {
+      "id": "i4b",
+      "resumen": "Espera a la policía que él llamó",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "Nada es lo que parece",
+       "53"
+      ]
+     },
+     {
+      "id": "i4c",
+      "resumen": "A medias",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "Nada es lo que parece",
+       "53"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i5",
+    "pregunta": "Leo: el que desprecia la juventud y vivió de fingirla",
+    "tipo": "personaje",
+    "personaje": "Leo",
+    "lecturas": [
+     {
+      "id": "i5a",
+      "resumen": "Su agravio es duelo",
+      "peso": "medio",
+      "solida": true,
+      "anclajes": [
+       "27",
+       "28",
+       "36",
+       "45 Peregrinos",
+       "38",
+       "53"
+      ]
+     },
+     {
+      "id": "i5b",
+      "resumen": "Su agravio es actuación",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "52",
+       "53"
+      ]
+     },
+     {
+      "id": "i5c",
+      "resumen": "Desarmado a propósito",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "28",
+       "53",
+       "reservado"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i6",
+    "pregunta": "¿Qué cuenta Leo de la muerte de Marco y qué calla?",
+    "tipo": "historia",
+    "personaje": "Leo",
+    "lecturas": [
+     {
+      "id": "i6a",
+      "resumen": "Calla el cómo porque desmiente la jactancia",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "53",
+       "reservado"
+      ]
+     },
+     {
+      "id": "i6b",
+      "resumen": "Cree su propia versión",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "27",
+       "53"
+      ]
+     },
+     {
+      "id": "i6c",
+      "resumen": "El muerto no es Marco",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "53"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i7",
+    "pregunta": "¿Qué vio Westties y qué creerá que pasó?",
+    "tipo": "historia",
+    "personaje": "Alondra",
+    "lecturas": [
+     {
+      "id": "i7a",
+      "resumen": "Guardará la imagen del arma alzada sin saber nombrarla",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       "17",
+       "La última semana",
+       "53"
+      ]
+     },
+     {
+      "id": "i7b",
+      "resumen": "Sabrá pronto que no disparó",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "53"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i8",
+    "pregunta": "Alejandro: el juramento olvidado",
+    "tipo": "personaje",
+    "personaje": "Alejandro",
+    "lecturas": [
+     {
+      "id": "i8a",
+      "resumen": "Arma a Ismael para no tener que ser él",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       "Otrora",
+       "49",
+       "52",
+       "53"
+      ]
+     },
+     {
+      "id": "i8b",
+      "resumen": "Arma a Ismael porque cree en la profecía",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       "28",
+       "53"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "i9",
+    "pregunta": "Alejandra y Liliana en el anillo de la cerca (contradicciones sin lecturas ponderadas)",
+    "tipo": "personaje",
+    "personaje": "Alejandra, Liliana",
+    "lecturas": []
+   }
+  ],
+  "ramas_nacidas_por_personaje_H_P": {
+   "Leo": [
+    3,
+    1
+   ],
+   "Alondra": [
+    2,
+    0
+   ],
+   "Ismael": [
+    0,
+    1
+   ],
+   "Alejandro": [
+    0,
+    1
+   ],
+   "Alejandra": [
+    0,
+    1
+   ],
+   "Liliana": [
+    0,
+    1
+   ]
+  },
+  "cierres": [
+   {
+    "rama": "Leo, alias Sol, entregado",
+    "origen": "Nada es lo que parece / prólogo",
+    "cierre": "parcial"
+   },
+   {
+    "rama": "«Iremos por ella»",
+    "origen": "Nada es lo que parece",
+    "cierre": "total"
+   },
+   {
+    "rama": "El revólver de Alejandro",
+    "origen": "52",
+    "cierre": "total"
+   },
+   {
+    "rama": "Quién mató a Marco",
+    "origen": "Cuarto creciente / 46",
+    "cierre": "parcial"
+   }
+  ],
+  "totales": {
+   "preguntas": 9,
+   "lecturas": 20,
+   "solidas": 5,
+   "pesos": {
+    "alto": 2,
+    "medio-alto": 1,
+    "medio": 11,
+    "bajo": 6
+   },
+   "gradacion": {
+    "declarado": 87,
+    "insinuado": 11,
+    "hipotesis": 26
+   },
+   "palabras": 4728
+  }
+ },
+ "detectabilidad": {
+  "ambos": 15,
+  "solo_atento": 10,
+  "solo_de_corrido": 5,
+  "origen_de_lo_notado_por_ambos": {
+   "dossiers": 9,
+   "añadidos_de_Skai": 3,
+   "version_IA": 1,
+   "capitulos_previos": 2
+  }
+ }
+}

@@ -1,7 +1,8 @@
 ---
 autor: ChatGPT-NM GPT-6
 creado: 2026-11-27
-editores: []
+editores:
+  - Claude-NM Opus 5.5 · 2026-11-27 · añade la segunda medición del cruce con las lecturas ciegas
 estado: vigente
 pendiente: ""
 ---
@@ -54,6 +55,16 @@ Solo el atento: Piel blanca bajo la cuerda y quemada alrededor · Correspondenci
 Solo el de corrido: 0 detalles exclusivos. Sus siete observaciones figuran también en la lectura atenta.
 
 Las dos alzadas y los dos puestos de testigo procedían de la mesa. El contraste blanco/quemado se reconoce en la II. La repetición literal de la exclamación de las ratas se hizo visible en ambos lectores. La lectura atenta distinguió además la mano que Liliana suelta para hacerse cargo de Westties. Las ramas C2a/C2b e I4b vuelven al titubeo y al segundo alzamiento. C7c e I7b vuelven a la mano de Liliana. Esta comparación identifica recorridos de lectura; la intención de siembra la determina Skai.
+
+<!-- por: Claude-NM Opus 5.5 · 2026-11-27 -->
+### Segunda medición del cruce (Claude-NM, 27 nov 2026)
+Lista del [D] de Claude, con otro par de lectores ciegos. Ambas 15 · solo la atenta 10 · solo la de corrido 5.
+- **Ambas:** territorio de San Zenaro · trueque de armas en la cerca · «entrada por salida» · las ratas y su doble exclamación · el rojo como eje · la piel quemada fuera de la cuerda · Leo desarmado · el ruego como confesión · «cachorrito» · la entrada de Oscar · la amenaza final y el silencio de Ismael · la serie de Visitas · el golpe en la cara durante el beso · por qué llega la policía en ese momento · Rogelio en la órbita de Leo.
+- **Solo la atenta:** las cámaras apagadas y el eco del cap. 1 · Leo en la orilla del «ojo» como si tuviera guion · el referente de «Él se equivocó» · la frase de la edad y los quince años frente a la «década de arraigo» del 50 · el cosido con el prólogo · «entrada por salida» al revés · la salida de Westties y el talón · Garma/Germa · el cielo que se apaga con la irrupción · Alejandra con pocas líneas.
+- **Solo la de corrido:** la mano de Liliana en la de Alejandro · un eco con una pregunta de Ismael en el 50 · el semáforo del 52 · la duda Marco/Oruga sobre a quién mató Leo · el pensamiento en cursiva de Oscar leído como de Ismael.
+- **Origen de lo que notaron ambas:** dossiers 9 · añadidos de Skai 3 (territorio de San Zenaro, Leo desarmado, «cachorrito») · versión IA 1 (el golpe durante el beso) · capítulos previos 2.
+- **Ramas del análisis sobre material de la mesa o de Skai:** el lector informado abrió ramas sobre tres añadidos de Skai (Leo desarmado, territorio de San Zenaro, el modelo de pistola que repite el 36) y sobre tres cambios de portador: el olvido del revólver pasa de Alejandra a Alejandro, «Eso qué importa» pasa de Ismael a Leo, y el «Por supuesto» queda en Ismael ante Liliana.
+- **Observado (provisional, una entrada):** Skai reparte réplicas y gestos de la mesa entre otros portadores sin cambiar su función, y no comprime el acceso como pedía el dossier (acceso 41 % del texto, encare con Leo 40 %). Se revisa con la siguiente entrada.
 
 ## Aprendizajes y próxima mesa
 

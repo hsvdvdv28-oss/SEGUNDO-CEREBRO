@@ -2,6 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-24
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-27 · añade la medición independiente de Claude del capítulo 53
   - ChatGPT-NM GPT-6 · 2026-11-27 · añade el corte del capítulo 53 escrito y conserva la medición anterior
   - ChatGPT GPT-6 · 2026-11-20 · añadió una medición independiente de ramas, cierres y detectabilidad
 estado: vigente
@@ -260,3 +261,34 @@ La base es el inventario de 23 ramas que dejó la medición de ChatGPT del 20 de
 Observaciones comunes a los dos lectores ciegos: 7. Exclusivas de la lectura atenta: 5. Exclusivas de la lectura de corrido: 0. El detalle adicional de una observación compartida se cuenta aparte solo cuando es verificable por sí mismo, como el destino de la mano de Liliana después de decidirse la salida.
 
 [Inventario, recuento por personaje y tipo, cierres y cotejo de lectores](parte5_53_chatgpt.json) · [Lector ciego](../ia/chatgpt/analisis/lector_ciego/53_al_rojo_vivo.md) · [Lector informado](../ia/chatgpt/analisis/lector_informado/53_al_rojo_vivo.md).
+
+<!-- por: Claude-NM Opus 5.5 · 2026-11-27 -->
+## Medición independiente de Claude-NM · capítulo 53 · 27 de noviembre de 2026
+Manuscrito leído el 27 nov 2026. Mismo método de conteo que el encabezado de este archivo; los totales coinciden con la medición de ChatGPT (112 párrafos, 2471 palabras). Lector ciego atento distinto de los anteriores; lector de corrido aparte. Aquí, una rama es una pregunta abierta del análisis (no cada lectura).
+
+### Tramos del capítulo
+Tramos (párrafos / palabras / líneas diál. / % diál.): acceso, del Tsuru a la sala 33/1019/12/16,6 · rescate de Westties 9/200/4/12,0 · encare hasta el umbral 16/309/11/44,0 · umbral (Westties) 9/163/4/12,9 · encare final 21/399/14/72,7 · irrupción 8/117/3/32,5 · afuera 16/264/9/25,0. Acceso 41 % del texto; encare con Leo, del «Tenemos cosas de qué hablar» a la irrupción, 40 %. Un solo espacio en blanco (antes de la salida de Westties); ningún dinkus.
+- Nombres: Ismael 21 · Alejandro 14 · Leo 10 · Alondra 9 (+ Westties 4, Alo 1) · Alejandra 8 · Liliana 4 · Oscar 1 · Abuja 1 · MEDA 1 · San Zenaro 1 · Marco 0.
+- Recuentos léxicos: arma/pistola/Glock/revólver 10 · escalera(s) 5 · sirena(s) 3 · talón 3 · cristal/vidrio 3 · rojo/roja 2 · ratas 2 · «cachorrito» 2 · luz 2 · anaranjado 1 · puntos suspensivos 10 · párrafo más largo 107 palabras.
+
+### Ramas por personaje (lectura ciega; vivas sobre la tabla del 17 nov)
+Cada celda: H/P (historia/personaje). Vivas = vivas al cierre de «Nada es lo que parece» (tabla del 17 nov) + nacidas − cerradas del todo en el 53.
+| Personaje | Nacen en el 53 | Se cierran del todo | Vivas al cierre del 53 |
+|---|---|---|---|
+| Ismael | 1/1 | 0/0 | 9/4 |
+| Leo | 2/1 | 1/0 | 3/1 |
+| Oscar | 1/1 | 0/0 | 3/1 |
+| Alondra | 0/1 | 1/0 | 4/2 |
+| Alejandra | 0/1 | 0/0 | 3/3 |
+| Resto (sin cambio) | 0/0 | 0/0 | 18/2 |
+| Total | 4/5 | 2/0 | 40/13 |
+- Cierres: totales, «¿Dónde está Alondra?» (52) y la promesa de Leo de traer al asesino (46); parciales, quién mató a Marco (44–46), el hueco de tres años con Oscar («Nada es lo que parece» y prólogo) y quién rodea a Ismael (52).
+- Análisis ciego: 9 preguntas (historia 4 · personaje 5), 27 lecturas; pesos alto 6 · medio 12 · bajo 9; sólidas 5 (19 %). Gradación: declarado 52 · insinuado 3 · hipótesis 17. 21 pasajes corregidos contra el manuscrito sin añadir ni quitar ramas.
+
+### Lector informado
+- 9 preguntas (historia 5 · personaje 4), 20 lecturas ponderadas más dos contradicciones sin ponderar (Alejandra, Liliana); pesos alto 2 · medio-alto 1 · medio 11 · bajo 6; sólidas 5 (25 %). Nacen H/P: Leo 3/1 · Alondra 2/0 · Ismael 0/1 · Alejandro 0/1 · Alejandra 0/1 · Liliana 0/1 · total 5/5. Cierres: totales, «Iremos por ella» y el revólver de Alejandro; parciales, Leo alias Sol y quién mató a Marco. Gradación: declarado 87 · insinuado 11 · hipótesis 26.
+
+### Detectabilidad
+Ambas lecturas 15 · solo la atenta 10 · solo la de corrido 5. Origen de lo que notaron ambas: dossiers 9 · añadidos de Skai 3 · versión IA 1 · capítulos previos 2.
+
+[Datos completos](../ia/claude/analisis/53_al_rojo_vivo/53_al_rojo_vivo_metricas.json) · [Lector ciego](../ia/claude/analisis/53_al_rojo_vivo/lector_ciego/53_al_rojo_vivo_ciego.md) · [Lector informado](../ia/claude/analisis/53_al_rojo_vivo/lector_informado/53_al_rojo_vivo_informado.md).

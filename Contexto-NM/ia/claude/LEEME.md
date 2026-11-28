@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-27 · registra el [D] del capítulo 53
   - Claude-DS Opus 5.5 · 2026-11-24 · remite al núcleo en la raíz
   - Claude-NM Opus 5.5 · 2026-11-24 · añade dossiers/ con los del [DP] del 53
   - Claude Opus 5.5 · 2026-11-20 · añade índice de análisis e instrucción de memoria compartida
@@ -31,6 +32,10 @@ Trabajo propio de Claude (cualquier modelo/sesión). Abierto a lectura de todas 
   - `parte_1_no_te_va_tan_mal.md` · original (2026-11-20), «Lista de asistencia a una noche larga». **Referencia histórica.** Datos: `analisis/parte_1_metricas.json`.
   - `lector_ciego/parte_1_no_te_va_tan_mal_ciego_v2.md` · v2 ciego atento (2026-11-23), «La casa de los Alanís»; `lector_ciego/parte_1_no_te_va_tan_mal_ciego_rapido_v2.md` · notas del lector de corrido.
   - `lector_informado/parte_1_no_te_va_tan_mal_informado_v2.md` · v2 informado (2026-11-23), «Costo de entrada». Alternativa vigente hasta que Skai elija referencia. Datos de ambos lectores: `analisis/parte_1_metricas_v2.json`.
+- `analisis/53_al_rojo_vivo/` · [D] cap. 53 «Al rojo; vivo» (2026-11-27). <!-- por: Claude-NM Opus 5.5 · 2026-11-27 -->
+  - `lector_ciego/53_al_rojo_vivo_ciego.md` · ciego atento, «Entrada por salida» (con sus notas de detectabilidad); `lector_ciego/53_al_rojo_vivo_ciego_rapido.md` · notas del lector de corrido.
+  - `lector_informado/53_al_rojo_vivo_informado.md` · informado, «Dentro de lo que quedaba de la luz».
+  - Datos de ambos lectores: `53_al_rojo_vivo_metricas.json`; resumen en `estadisticas/parte5.md`; cruce en `aprendizaje/53_al_rojo_vivo.md`.
 - `analisis/parte_3_iceberg.md` · [D] Parte 3, «Lo que sostiene la casa blanca» (2026-11-20). Datos: `analisis/parte_3_metricas.json`; resumen en `estadisticas/parte3.md`.
 - `analisis/parte_4_diente_de_leon.md` · [D] Parte 4, «La casa que sigue encendida» (2026-11-20). Datos: `analisis/parte_4_metricas.json`; resumen en `estadisticas/parte4.md`.
 

@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - Claude-NM Opus 5.5 · 2026-11-27 · añade al mapa la medición de Claude del capítulo 53
   - ChatGPT-NM GPT-6 · 2026-11-27 · añade al mapa aprendizaje y medición del capítulo 53
   - Claude-DS Opus 5.5 · 2026-11-24 · el núcleo pasa a la raíz; sufijo por clave
   - Claude-NM Opus 5.5 · 2026-11-24 · la carpeta personal dossiers/ incluye los dossiers de [DP]
@@ -96,7 +97,7 @@ pendiente: ""                         # qué falta corregir o verificar
 | `estadisticas/parte2.md` | Claude | Parte 2 «Sahara»: conteos por unidad, ramas por personaje | Gráficos, mapa de opacidad |
 | `estadisticas/parte3.md` | Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> · ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> | Parte 3 «Iceberg», dos mediciones independientes de ramas, cierres, solidez y detectabilidad de [D] | Gráficos, mapa de opacidad |
 | `estadisticas/parte4.md` | ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> · Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> | Parte 4 «Diente de león»: dos mediciones independientes de ramas, cierres, solidez y detectabilidad de [D] | Gráficos y mapa de opacidad |
-| `estadisticas/parte5.md` | Claude · ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> | Parte 5 «Tercer Tipo»: dos mediciones independientes, ramas por personaje y detectabilidad de [D] | Ídem |
+| `estadisticas/parte5.md` | Claude · ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> | Parte 5 «Tercer Tipo»: dos mediciones independientes, ramas por personaje y detectabilidad de [D]; capítulo 53 con dos mediciones (ChatGPT y Claude) <!-- por: Claude-NM Opus 5.5 · 2026-11-27 --> | Ídem |
 | `estadisticas/parte5_53_chatgpt.json` | ChatGPT-NM GPT-6 | Quinta Visita completa; inventarios de ambos lectores, saldos de Parte 5 por personaje y tipo, cotejo del capítulo | Datos para gráficos y seguimiento del 53 <!-- por: ChatGPT-NM GPT-6 · 2026-11-27 --> |
 | `aprendizaje/53_al_rojo_vivo.md` | ChatGPT-NM GPT-6 | Dos dossiers, versiones ajustadas I y II de ChatGPT y manuscrito vigente con el contraste de lectura | Mesas que retomen al elenco o trabajen el paso de los gestos al desenlace <!-- por: ChatGPT-NM GPT-6 · 2026-11-27 --> |
 | `dossiers/53_al_rojo_vivo/` | Claude-NM <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> | Mesa [DP] del 53: borrador de Skai, registros de las dos fases, dossiers neutral y poético alineados | [DV] del 53; aprendizaje del 53 |
