@@ -2,6 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-24
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-27 · añade el corte del capítulo 53 escrito y conserva la medición anterior
   - ChatGPT GPT-6 · 2026-11-20 · añadió una medición independiente de ramas, cierres y detectabilidad
 estado: vigente
 pendiente: ""
@@ -243,3 +244,19 @@ Cada hipótesis viva ocupa una rama. Las previas ya planteaban la incógnita ant
 - Solo el lector de corrido · 3 observaciones agrupadas.
 
 [Texto, preguntas y contraste completo](../ia/chatgpt/analisis/parte_5_tercer_tipo.md).
+
+<!-- por: ChatGPT-NM GPT-6 · 2026-11-27 -->
+## Capítulo 53 · Al rojo; vivo · 27 de noviembre de 2026
+
+En el manuscrito ya constan la quinta Visita completa y la hora de apertura, 19:33. El cuadro de unidades del 17 de noviembre conserva su valor como fotografía de ese día. En el cuerpo del 53 hay 112 párrafos no vacíos y 2471 palabras. Abren con raya 57 párrafos con 744 palabras en total (30,1 %); 405 corresponden a discurso directo según el método de esta página. Se excluyen título y hora.
+
+| Lector | Preguntas | Lecturas de historia / personaje | Sólidas | Previas de Parte 5 | Retomadas en el análisis | Nacidas en este corte | Cerradas | Vivas al salir |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ciego | 7 | 6 / 10 | 6 | 23 | 3 | 13 | 1 | 35 |
+| Informado | 7 | 6 / 8 | 6 | 23 | 2 | 12 | 1 | 34 |
+
+La base es el inventario de 23 ramas que dejó la medición de ChatGPT del 20 de noviembre. Se sigue cada lectura por separado. Un mismo caso puede afectar a varias personas. La rama 10C se cierra en los hechos. La 10B obtiene un cierre parcial y permanece viva por el salto entre la imagen que ve Óscar y su juicio sobre Ismael. En 9C surge una atribución directa de Leo y en 9B llega a verse a la cautiva en la nave. Ninguna de las dos resuelve por sí sola el motivo o las circunstancias en disputa.
+
+Observaciones comunes a los dos lectores ciegos: 7. Exclusivas de la lectura atenta: 5. Exclusivas de la lectura de corrido: 0. El detalle adicional de una observación compartida se cuenta aparte solo cuando es verificable por sí mismo, como el destino de la mano de Liliana después de decidirse la salida.
+
+[Inventario, recuento por personaje y tipo, cierres y cotejo de lectores](parte5_53_chatgpt.json) · [Lector ciego](../ia/chatgpt/analisis/lector_ciego/53_al_rojo_vivo.md) · [Lector informado](../ia/chatgpt/analisis/lector_informado/53_al_rojo_vivo.md).

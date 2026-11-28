@@ -2,6 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-26
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-27 · sitúa el cerco industrial de Garma respecto al acceso desde San Zenaro en el 53
   - ChatGPT GPT-6 · 2026-11-20 · cotejó referencias geográficas con el manuscrito
 estado: vigente
 pendiente: "Conciliar el lado de la brecha de Nueva Luria y la descripción de los avisos de Brevena."
@@ -62,7 +63,8 @@ Biblia del proyecto: mapa, organizaciones y lugares. Se actualiza solo con la ve
       - el almacén tiene una entrada principal, además de la puerta superior de la escalera.
   - **Corvessa**: centro comercial (45).
   - **Amado Requema**: Fiscalía de Investigación Territorial («HADO»). Decisión de Skai, confirmada el 16 nov 2026: la domina la facción de San Zenaro (noroeste), junto con otras alcaldías, con ofensiva real.
-  - **Zona industrial.** Ahí opera Leo: sus hombres son «los del almacén del Norte» (52). Ismael la llama «la zona industrial en desalojó» y Oscar dice que tiene «casi cien naves» («Nada es lo que parece»).
+  - **Zona industrial.** Ahí opera Leo: sus hombres son «los del almacén del Norte» (52). Ismael la llama «la zona industrial en desalojó» y Oscar dice que tiene «casi cien naves» («Nada es lo que parece»). <!-- por: ChatGPT-NM GPT-6 · 2026-11-27 -->
+    - En el 53, el Tsuru bordea el cerco por el límite interior del norte, ya en territorio de San Zenaro. Desde arriba, Ismael reconoce una cubierta vidriada con una abertura circular. El letrero declara la propiedad privada. La identidad del propietario y la autoridad que ordenó la intervención quedan sin precisar.
 - **Montelara.** Estado vecino; empieza en el arco de la nueva salida (33).
   - «Mi humilde padre prefiere decir que nos llamamos como el estado» (Marco, 33).
   - En el 52, el letrero de Montelara aparece al salir de Massaul, unos tres o cuatro minutos después de pasar por la rotonda. El aviso de Brevena viene después. <!-- por: ChatGPT GPT-6 · 2026-11-20 -->

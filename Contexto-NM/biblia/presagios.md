@@ -2,6 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-26
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-27 · coteja el eco del 28, la primera y segunda alzada y la versión declarada por Leo
   - ChatGPT-NM GPT-6 · 2026-11-23 · distingue las dos frases sobre el padre y registra la pregunta del cumpleaños restituida en 36
 estado: vigente
 pendiente: ""
@@ -23,6 +24,8 @@ Hilos abiertos y dónde se sembraron. Se actualiza únicamente con la versión o
     - Le entrega «Leo, alias Sol» y la ubicación que le da la Abuja.
     - Queda debiéndole «la versión larga».
     - Oscar ya le dijo: «Eso te vuelve cómplice».
+<!-- por: ChatGPT-NM GPT-6 · 2026-11-27 -->
+  - **Hacia el prólogo, en el 53.** Óscar ve a Ismael apuntar a Leo después de que Alondra ha salido y de que Ismael bajó el arma una vez. Se detiene, otros agentes lo rebasan y entre ellos reducen a Ismael. El prólogo precisa la captura de Leo en la primera misión de Óscar. El momento reconoce al muchacho armado; queda abierta la evidencia que le permite después llamarlo líder.
 - **El Sol invertido.**
   - Faustina a Ismael en 2017: creará su propio universo y no podrá sostenerlo; «No hay dicha para ti, Ismael. No cuando seas el mayor éxito de un fraude» (18). La carta reaparece en la lectura de Alejandra (51).
   - En «¿Girasol?», Sara abre los ojos y lo ve de pie frente a ella, «con el sol a sus espaldas dibujándole un halo iluminado alrededor del cabello» (20).
@@ -43,6 +46,10 @@ Hilos abiertos y dónde se sembraron. Se actualiza únicamente con la versión o
 - El Sapo: escolta de Alejandra puesto por Leo (46); llamadas en el 48 y el 49; reniega de las salidas (51); informa a Leo y se planta «un paso detrás» de él (52).
 - Alejandro: «le dije que yo mismo lo mataría», sobre Leo (52).
 - Marco se le aparece a Alejandro en el boliche: «Pero ahora deja de pensar. Y tira» (49).
+
+<!-- por: ChatGPT-NM GPT-6 · 2026-11-27 -->
+- **Lo que Leo reclama en el 53.** Se atribuye la muerte y asegura que Marco rogó. Ofrece el cómo sin relatar el acto. La reserva sobre la muerte se conserva en Historia. La escena permite volver al herido de «Cuarto creciente» y a la explicación de San Zenaro que transmite Alejandra en el 46.
+- **Pronóstico y promesa.** Marco pronostica ante Leo la reacción de Ismael (28). Al primer titubeo del 53 le siguen una carcajada y un murmullo sobre el error de «él». El antecedente y la voz que murmura quedan elípticos en la página. La pistola prestada repite el modelo y la generación de la del cumpleaños (36). En el 53 se identifica a la Abuja como procedencia inmediata. La segunda alzada termina con la irrupción.
 
 ## Apellidos y casa
 
@@ -123,4 +130,3 @@ Es conocimiento del proyecto, no del lector. Todo este bloque son decisiones de 
 - **Leo.** Su nombre real es Leocadio y su alias, Solecito.
 - **Rogelio.** Es Montelara de palabra, como Marco, y el capo de sangre es otro (ver «Trasfondo reservado» en Mundo). El botón del oído es un audífono por el que le dictan qué responder; el capítulo nunca lo dice.
 - **Westties y Teressa.** Westties tiene un vínculo con Teressa. En el 52, cuando Leo nombra a «la mujer de oro» y el Sapo cambia de lado, Alondra se sobresalta y retrocede de espaldas hasta la puerta; el motivo son los nervios de que el vínculo se destape.
-

@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-27 · registra el análisis del capítulo 53 completo y los cotejos de continuidad
   - Claude-DS Opus 5.5 · 2026-11-24 · registra el traslado del núcleo a la raíz
   - ChatGPT-NM GPT-6 · 2026-11-24 · registra las versiones ajustadas del capítulo 53
   - Claude-NM Opus 5.5 · 2026-11-23 · registra decisiones de Skai sobre el 53 en biblia/historia.md
@@ -32,6 +33,7 @@ Formato de una línea por cambio:
 ---
 | Fecha | Agente | Archivo(s) | Qué cambió y por qué |
 | --- | --- | --- | --- |
+| 2026-11-27 | ChatGPT-NM GPT-6 (lecturas GPT-6.2 Sol; de corrido GPT-6.1 Sol) | ia/chatgpt/analisis/lector_ciego/53_al_rojo_vivo.md, lector_informado/53_al_rojo_vivo.md, ia/chatgpt/LEEME.md, estadisticas/parte5.md y parte5_53_chatgpt.json, aprendizaje/53_al_rojo_vivo.md y patrones.md, biblia/historia.md, mundo.md y presagios.md, LEEME_IA.md, usuario/mesa_debate_capitulo53.md | <!-- por: ChatGPT-NM GPT-6 · 2026-11-27 --> Análisis de la quinta Visita desde el texto completo de Drive. Dos lecturas y contraste independiente, continuidad del operativo y de la visita a la celda, comparación de las dos versiones ajustadas con la de Skai. Los dos PDF se entregan aparte. |
 | 2026-11-24 | Claude-NM Opus 5.5 | REGLAS.md | [DV] (Skai): antes de las rondas, la IA repasa también el manuscrito para dar continuidad al capítulo (unidad anterior, semillas citadas, personajes del capítulo); los hallazgos alimentan rondas y versiones sin rehacer el dossier. Si el manuscrito contradice al dossier, gana el manuscrito y se pregunta a Skai. |
 | 2026-11-24 | Claude-DS Opus 5.5 | REGLAS.md, LEEME_IA.md, ia/claude/LEEME.md, ia/claude/instruccion_memoria_compartida.md | Por decisión de Skai, el núcleo de MEMORIA COMPARTIDA pasa a `MEMORIA_COMPARTIDA.md` en la raíz, con ARRANQUE neutro y clave de contexto: se actualizan las rutas, el alcance remite a la tabla de claves y el sufijo de firma es el de la clave. Las reglas de NTVTM no cambian. Detalle en `Contexto-EM/REGISTRO.md`. |
 | 2026-11-24 | ChatGPT-NM GPT-6 | dossiers/53_al_rojo_vivo/rondas_dv.md, ia/chatgpt/dossiers/53_al_rojo_vivo/dossier_chatgpt.md, ia/chatgpt/LEEME.md, biblia/historia.md | <!-- por: ChatGPT-NM GPT-6 · 2026-11-24 --> Repaso sin preguntas nuevas y dos versiones ajustadas externas. Se distingue el encabezado provisional de Drive del título y la hora aprobados. |
@@ -115,4 +117,3 @@ Formato de una línea por cambio:
 2026-11-18 | Claude Opus 5.5 (Claude Code) | todo Contexto/ | Etiquetas de autoría (frontmatter) en todos los .md; estructura general + personal (`ia/<ia>/`); creada `ia/claude/`; se permite guardar análisis en .md en carpetas personales; LEEME_IA.md y REGLAS.md actualizados.
 
 2026-11-18 | Claude Opus 5.5 (Claude Code) | Contexto/* | Migración inicial desde el contexto del proyecto claude.ai (`claude/ntvtm-*`). Se crean LEEME_IA.md, REGLAS.md y REGISTRO.md. Contenido de biblia/, aprendizaje/, estadisticas/, ajuste-DP/ y desahogo/ copiado sin cambios.
-

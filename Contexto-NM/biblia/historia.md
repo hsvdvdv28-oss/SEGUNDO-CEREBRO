@@ -2,6 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-10-26
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-27 · incorpora el capítulo 53 de Drive y distingue el operativo de la visita a la celda
   - ChatGPT-NM GPT-6 · 2026-11-24 · distingue el encabezado leído en Drive del aprobado por Skai
   - Gemini · 2026-11-24 · actualiza título aprobado del cap. 53 a "Al rojo; vivo"
   - Claude-NM Opus 5.5 · 2026-11-24 · hora del encabezado 19:33 y del encare ~19:53; quién conduce y adónde vuelven
@@ -156,22 +157,25 @@ Skai lo explicó el 16 nov 2026. No hay fechas exactas: el ancla es la edad de A
     - Ismael decide ir por Alondra antes de que llegue la policía, en algo discreto, «como el auto de Enel».
     - Alejandra le gira el rostro hacia el viejo auto de la Abuja: «No puede decirme que no».
     - Decisión de Skai (15 nov 2026): en el capítulo siguiente se cerrará, en resumen, que aun así tuvieron que pedírselo a la Abuja.
-- **El 53.** El encabezado aprobado es «ISMAEL · 5ᵗᵃ Visita · Al rojo; vivo». <!-- por: ChatGPT-NM GPT-6 · 2026-11-24 --> En el manuscrito consultado el 24 de noviembre figura «Al rojo, vivo» a las 18:42 y, más abajo, el apunte suelto «fue…». <!-- por: Gemini · 2026-11-24 -->
-  - Decisión de Skai (24 nov 2026): el encabezado lleva 19:33 (el manuscrito todavía dice 18:42). El capítulo abre antes de que lleguen al cerco; entre la subida al techo y la infiltración pasan minutos, y el encare con Leo ronda las 19:53.
+<!-- por: ChatGPT-NM GPT-6 · 2026-11-27 -->
+- **14 de septiembre · 53, ISMAEL · 5ᵗᵃ Visita · Al rojo; vivo.** Así se lee el título en la versión vigente de Drive. Hora impresa de apertura: **19:33**. La conversación con Leo llega después del trayecto hasta el cerco y del recorrido interior. **Hacia las 19:53** es una referencia de composición fijada por Skai el 24 de noviembre; el texto no imprime esa segunda hora.
+  - Alejandro conduce el Tsuru blanco. Ismael entra solo. Recibe la pistola que la Abuja entregó con las llaves. Al encontrar a Westties, deja el arma en el suelo para soltarla. Se dispone a salir con ella hasta que Leo se atribuye la muerte de Marco.
+  - Alondra ve a Ismael apuntar por primera vez y se marcha. En su ausencia, Ismael baja la pistola. Cuando Leo asegura que Marco le rogó por su vida, Ismael la vuelve a alzar con la mano firme. La súplica es la versión de Leo; la reserva de Skai se conserva arriba.
+  - Óscar entra entre los primeros agentes, reconoce a Ismael y se detiene, sin hablarle. La orden se dirige a ambos. Se muestra el derribo de Ismael y se oye la amenaza de Leo. La captura de Leo está narrada en el prólogo.
+  - Alondra vuelve sola al cerco. Tras ser vistos por la policía, Alejandro pide a Liliana que confíe en él. Ella toma su mano, la suelta para ayudar a Westties y Alejandra ocupa el asiento del copiloto. Alejandro arranca sin luces.
   - Decisión de Skai (24 nov 2026): solo Alejandro sabe conducir; ninguno de los otros chicos. Al salir, Alejandro vuelve al puerto de San Ordel, pero eso no se le explicita al lector: regresan al auto y acelera sin encender las luces.
   - Decisión de Skai (23 nov 2026): el 53 es el capítulo final del manuscrito; después solo siguen el epílogo y un último fragmento. Por eso lleva el nombre de Ismael: es la última visita de la serie de Visitas.
   - Decisión de Skai (23 nov 2026): a Ismael y a Leo los arrestan juntos la tarde del 14 de septiembre. Oscar entra con la policía y ve a Ismael en el cuarto con el arma en la mano, pero no puede hablar con él hasta la mañana siguiente, el 15.
-  - Decisión de Skai (23 nov 2026): no se define hacia dónde se dirigen los chicos al salir del lugar.
+  - En la página, el lugar al que se dirigen queda abierto. El destino de composición quedó fijado en la decisión del 24 de noviembre, arriba.
   - Decisión de Skai (23 nov 2026): la luz juega entre un anaranjado fuerte y un rojo.
   - Decisión de Skai (23 nov 2026): fuera de las órdenes básicas («arriba las manos», «tira el arma»), lo que dicen los oficiales queda inaudible en la escena; nunca se oye si un agente lee una ficha.
   - Decisión de Skai (23 nov 2026): el capítulo cierra con Westties y los chicos.
   - Decisión de Skai (23 nov 2026): el nombre real de Leo se revela en el epílogo.
   - Decisión de Skai (23 nov 2026): edades aproximadas que «cuadran por ahora»: Marco tenía unos 21 años al iniciar el reclutamiento; Leo tenía unos 19 y dijo tener 15.
 - **16 de septiembre.** Alondra, de vuelta en la casa grande, escribe que el 14 «fue la locura absoluta» («La última semana»).
-- **«FINALES DE 2020», según el prólogo.** Captura de Leo y, al día siguiente, arresto de Ismael. Decisión de Skai (10 nov 2026): ese «finales de 2020» es septiembre, porque la novela solo llega hasta ese mes. El prólogo del manuscrito todavía dice «FINALES DE 2020».
+- **«FINALES DE 2020», según el prólogo.** El prólogo recuerda la captura de Leo el día anterior y sitúa a Ismael ya en la celda cuando Óscar le lee sus derechos. El 53 muestra el primer derribo de Ismael durante la intervención; la conversación de la mañana siguiente ocurre después del arresto conjunto, según la decisión de Skai. Decisión de Skai (10 nov 2026): ese «finales de 2020» es septiembre, porque la novela solo llega hasta ese mes. El prólogo del manuscrito todavía dice «FINALES DE 2020».
   - Decisión de Skai, reservada (17 nov 2026): con la captura, Leo circula como líder de la MEDA y con el alias de Sol. De ahí que, más adelante, a Ismael lo apoden Sol por accidente (ver «Reservado» en Presagios).
 
 ## 2021
 
 - **Principios.** El sueño del gato-reloj con el cristal estrellado (17).
-

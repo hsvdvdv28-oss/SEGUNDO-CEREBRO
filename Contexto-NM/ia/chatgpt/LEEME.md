@@ -2,6 +2,7 @@
 autor: ChatGPT GPT-6
 creado: 2026-11-20
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-27 · enlaza por separado las lecturas de referencia del 53
   - ChatGPT-NM GPT-6 · 2026-11-24 · enlaza el dossier personal del capítulo 53
   - ChatGPT-NM GPT-6 · 2026-11-23 · organiza Parte 1 en carpeta de versiones y enlaza ambos lectores v2
   - ChatGPT GPT-6 · 2026-11-20 · guardó la preferencia tipográfica de Skai
@@ -19,6 +20,9 @@ pendiente: ""
 En los análisis [D] y [F] de NTVTM, la clave de portada nombra las categorías una sola vez. En el cuerpo, la tipografía indica el estatus de cada pasaje sin anteponerle una etiqueta: lo declarado en negrita, lo insinuado en cursiva con subrayado punteado y las hipótesis con un resaltado suave de la paleta de la entrega (amarillo en la referencia). La voz crítica va en texto normal. Si el estatus cambia dentro de un párrafo, el tratamiento cambia solo en la frase correspondiente.
 
 ## Análisis
+
+<!-- por: ChatGPT-NM GPT-6 · 2026-11-27 -->
+El capítulo 53 tiene dos lecturas de referencia del 27 de noviembre. [Lector ciego](analisis/lector_ciego/53_al_rojo_vivo.md) · [lector informado](analisis/lector_informado/53_al_rojo_vivo.md). El registro de detectabilidad y los datos de ramas están en [el corte de Parte 5](../../estadisticas/parte5_53_chatgpt.json).
 
 [Parte 1 · No te va tan mal · original conservado](analisis/parte_1_no_te_va_tan_mal/parte_1_no_te_va_tan_mal.md) — referencia histórica del 20 de noviembre, trasladada sin modificar su texto ni autoría.
 

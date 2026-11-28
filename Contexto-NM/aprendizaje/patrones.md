@@ -2,6 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-11-16
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-27 · incorpora el cotejo del 53 y su comparación gestual con Nada es lo que parece
   - Claude-NM Opus 5.5 · 2026-11-24 · regla de separadores declarada por Skai; repaso de los sí y no de la mesa del 53
   - Claude-NM Opus 5.5 · 2026-11-23 · alcance del «guionazo» declarado por Skai
 estado: vigente
@@ -22,6 +23,7 @@ Esto es lo que recibe la mesa [DP] al abrirse. Cada línea lleva su certeza (dec
 | 51 | no | completas | indicaciones de Skai |
 | 52 | solo el I | completas | sobre el arranque de Skai |
 | Nada es lo que parece | I + parte del II | completas | borrador y correcciones de Skai en la mesa |
+| [53 · Al rojo; vivo](53_al_rojo_vivo.md) | I + II | ambas de ChatGPT | manuscrito completo, borrador, correcciones de la mesa y doble lectura | <!-- por: ChatGPT-NM GPT-6 · 2026-11-27 -->
 
 ## Los principios
 - **Intención, no extensión.** Skai necesita que lo que la IA añada cumpla una función en la idea central y no sirva solo para alargar. Un desvío de la IA que sirve a esa función lo adopta aunque contradiga lo que él había pedido. *(declarado, 15 nov 2026: la caja del 51)*
@@ -165,6 +167,9 @@ Solo líneas declaradas u observadas.
   - 52: 36 / 14 / 7.
   - Nada: 21 / 22 / 5.
 - En «Nada», el eco gestual que añadió Skai solo lo vio el lector atento. El mismo lector se perdió con la geografía que venía del croquis y del dossier.
+
+<!-- por: ChatGPT-NM GPT-6 · 2026-11-27 -->
+**Observado en dos entradas.** Skai puede cerrar una decisión con el movimiento físico que provoca y retirar la réplica que volvía a explicarla. En la versión ajustada conviene comprobar qué nueva información aporta la aclaración verbal después del gesto. Véanse [Nada es lo que parece](nada_es_lo_que_parece.md) y [53](53_al_rojo_vivo.md).
 
 ## Hipótesis abiertas
 - Quita nombres propios que él mismo puso cuando el lector ya los conoce. *(50)*

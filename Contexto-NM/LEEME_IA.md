@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT-NM GPT-6 · 2026-11-27 · añade al mapa aprendizaje y medición del capítulo 53
   - Claude-DS Opus 5.5 · 2026-11-24 · el núcleo pasa a la raíz; sufijo por clave
   - Claude-NM Opus 5.5 · 2026-11-24 · la carpeta personal dossiers/ incluye los dossiers de [DP]
   - Claude-NM Opus 5.5 · 2026-11-24 · comando [DV] y carpeta dossiers/ en el mapa
@@ -96,6 +97,8 @@ pendiente: ""                         # qué falta corregir o verificar
 | `estadisticas/parte3.md` | Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> · ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> | Parte 3 «Iceberg», dos mediciones independientes de ramas, cierres, solidez y detectabilidad de [D] | Gráficos, mapa de opacidad |
 | `estadisticas/parte4.md` | ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> · Claude <!-- por: Claude Opus 5.5 · 2026-11-20 --> | Parte 4 «Diente de león»: dos mediciones independientes de ramas, cierres, solidez y detectabilidad de [D] | Gráficos y mapa de opacidad |
 | `estadisticas/parte5.md` | Claude · ChatGPT <!-- por: ChatGPT GPT-6 · 2026-11-20 --> | Parte 5 «Tercer Tipo»: dos mediciones independientes, ramas por personaje y detectabilidad de [D] | Ídem |
+| `estadisticas/parte5_53_chatgpt.json` | ChatGPT-NM GPT-6 | Quinta Visita completa; inventarios de ambos lectores, saldos de Parte 5 por personaje y tipo, cotejo del capítulo | Datos para gráficos y seguimiento del 53 <!-- por: ChatGPT-NM GPT-6 · 2026-11-27 --> |
+| `aprendizaje/53_al_rojo_vivo.md` | ChatGPT-NM GPT-6 | Dos dossiers, versiones ajustadas I y II de ChatGPT y manuscrito vigente con el contraste de lectura | Mesas que retomen al elenco o trabajen el paso de los gestos al desenlace <!-- por: ChatGPT-NM GPT-6 · 2026-11-27 --> |
 | `dossiers/53_al_rojo_vivo/` | Claude-NM <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> | Mesa [DP] del 53: borrador de Skai, registros de las dos fases, dossiers neutral y poético alineados | [DV] del 53; aprendizaje del 53 |
 | `ajuste-DP/estado.md` | Claude | Estado de versiones ajustadas [DP], convenciones de diseño de PDF | Antes de producir PDF de versión ajustada |
 | `ajuste-DP/club_x9k.md` · `club_x9k_fuente.txt` | Claude | Versiones I y II (IA) del cap. 49; `_fuente` con marcas de ensamblado | Reconstruir/editar esos PDF |
@@ -124,4 +127,3 @@ pendiente: ""                         # qué falta corregir o verificar
 - Commits: `[IA modelo] archivo: cambio` (ej. `[Gemini 3 Pro] biblia/mundo.md: añade Montelara norte`). Si una IA trabaja desde espacios separados por contexto, firma con el sufijo de su clave: `Claude-EM`, `Claude-NM`, `Claude-DS`… <!-- por: Claude-DS Opus 5.5 · 2026-11-24 --> <!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
 - **`usuario/`:** las IA escriben y editan ahí en formato debate y con autoría, pero nunca la consultan; es de consulta exclusiva para Skai. <!-- por: Gemini · 2026-11-22 -->
 - <!-- por: Gemini · 2026-11-22 --> **Alcance y memoria compartida:** todo lo de NTVTM va en `Contexto-NM/` (incluido `Contexto-NM/REGISTRO.md` y las carpetas personales) y todo lo del propio `SEGUNDO-CEREBRO` va en `Contexto-EM/`; el núcleo común es `MEMORIA_COMPARTIDA.md` (raíz). <!-- por: Claude-DS Opus 5.5 · 2026-11-24 --> No se crean carpetas ni notas en la memoria o contexto privado de la plataforma; en la memoria persistente va solo el bloque ARRANQUE de `MEMORIA_COMPARTIDA.md` (raíz) (y algo más solo si es realmente necesario, sin duplicar el repo); si ese bloque cambia, se actualiza y se da a Skai un resumen. <!-- por: Claude-NM Opus 5.5 · 2026-11-23 -->
-

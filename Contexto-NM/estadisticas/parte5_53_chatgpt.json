@@ -1,0 +1,1407 @@
+{
+  "parte": 5,
+  "unidad": 53,
+  "fecha_cotejo": "2026-11-27",
+  "autor": "ChatGPT-NM GPT-6",
+  "base": {
+    "archivo": "parte5.md",
+    "serie": "Medición independiente de ChatGPT, 20 de noviembre de 2026",
+    "ramas": [
+      "1A",
+      "1B",
+      "2A",
+      "2B",
+      "3A",
+      "3B",
+      "3C",
+      "4A",
+      "4B",
+      "5A",
+      "5B",
+      "6A",
+      "6B",
+      "7A",
+      "7B",
+      "8A",
+      "8B",
+      "9A",
+      "9B",
+      "9C",
+      "10A",
+      "10B",
+      "10C"
+    ]
+  },
+  "criterio": "Cada lector se compara por separado con las mismas 23 ramas vivas. Una hipótesis que se precisa sin cambiar su pregunta central conserva el ID anterior. Una interpretación distinta lleva un ID nuevo aun cuando dialogue con la anterior. Las incidencias por personaje se solapan. La suma de ambos lectores no tiene interpretación acumulativa.",
+  "eventos": [
+    {
+      "id": "10C",
+      "tipo": "historia",
+      "estado": "cerrada",
+      "personajes": [
+        "Ismael",
+        "Alondra",
+        "Óscar"
+      ],
+      "alcance": "La hipótesis de inmediatez se resuelve dentro de la unidad. La misma salida de Alondra y el derribo de Ismael forman parte de la misma intervención. No se traslada al día siguiente el momento del sometimiento."
+    },
+    {
+      "id": "10B",
+      "tipo": "historia",
+      "estado": "cierre_parcial",
+      "personajes": [
+        "Óscar",
+        "Leo",
+        "Ismael"
+      ],
+      "alcance": "La entrega de la ubicación tiene continuidad visible en la llegada de Óscar con el operativo. Quedan fuera de página la transmisión interna y el fundamento exacto de su juicio de jefatura."
+    },
+    {
+      "id": "9C",
+      "tipo": "historia",
+      "estado": "avanza",
+      "personajes": [
+        "Leo",
+        "Marco",
+        "Tostado"
+      ],
+      "alcance": "La anterior sospecha recibe la atribución de Leo en primera persona. El procedimiento y la exactitud de la súplica continúan abiertos en página. La decisión reservada pertenece al archivo de historia."
+    },
+    {
+      "id": "9B",
+      "tipo": "historia",
+      "estado": "avanza",
+      "personajes": [
+        "Leo",
+        "Alondra"
+      ],
+      "alcance": "Se ve a Alondra en el lugar de Leo. Que Leo hubiese calculado el uso de la cautiva para atraer a Ismael continúa siendo interpretación."
+    }
+  ],
+  "manuscrito": {
+    "palabras_de_cuerpo": 2471,
+    "parrafos_no_vacios": 112,
+    "parrafos_de_dialogo": 57,
+    "palabras_en_esos_parrafos": 744,
+    "palabras_habladas_segun_metrica_de_parte5": 405
+  },
+  "detectabilidad": {
+    "ambos": [
+      {
+        "detalle": "La oferta de Leo detiene la salida",
+        "corrido": "rescate_interrumpido",
+        "atento": "C1b y C2c"
+      },
+      {
+        "detalle": "El golpe en la cara durante el beso",
+        "corrido": "golpe_en_el_rostro",
+        "atento": "beso / C6b"
+      },
+      {
+        "detalle": "La edad corta la queja de Leo",
+        "corrido": "resentimiento_de_leo",
+        "atento": "edad / C4a"
+      },
+      {
+        "detalle": "Primera y segunda alzada del arma",
+        "corrido": "dos_veces_el_arma",
+        "atento": "alzadas / C2"
+      },
+      {
+        "detalle": "Óscar se detiene al reconocer a Ismael",
+        "corrido": "oscar_lo_reconoce",
+        "atento": "irrupción / C5"
+      },
+      {
+        "detalle": "La exclamación de las ratas se repite",
+        "corrido": "ratas",
+        "atento": "ratas / salida"
+      },
+      {
+        "detalle": "Retirada con Alondra y sin Ismael",
+        "corrido": "salida_sin_ismael",
+        "atento": "C7 / sin luces"
+      }
+    ],
+    "solo_atento": [
+      {
+        "detalle": "Piel blanca bajo la cuerda y quemada alrededor",
+        "atento": "color"
+      },
+      {
+        "detalle": "Correspondencia del modelo de pistola en 36 y 53",
+        "atento": "modelo"
+      },
+      {
+        "detalle": "Atribución y referente abiertos del murmullo",
+        "atento": "murmuró"
+      },
+      {
+        "detalle": "Liliana pasa de la mano de Alejandro a sostener a Alondra",
+        "atento": "mano"
+      },
+      {
+        "detalle": "Posición de Alejandra y salida del Tsuru sin luces",
+        "atento": "sin luces"
+      }
+    ],
+    "solo_corrido": [],
+    "registro_atento": [
+      {
+        "id": "color",
+        "detalle": "El hueco en la cúpula deja entrar una luz más roja que anaranjada. Las vueltas de cuerda dejan blanca la piel de las muñecas de Alondra, rodeada de piel quemada."
+      },
+      {
+        "id": "modelo",
+        "detalle": "La descripción de la Glock coincide en modelo y generación con la del 36. El 53 menciona la entrega de La Abuja a Alejandro y omite los acabados descritos en el 36."
+      },
+      {
+        "id": "alzadas",
+        "detalle": "Primero Ismael apunta con un hombro levantado casi hasta la mejilla, presiona a medias y baja el arma. Al oír que Marco suplicó, vuelve a apuntar con el brazo recto. Los policías irrumpen mientras la sostiene en alto."
+      },
+      {
+        "id": "beso",
+        "detalle": "Después del beso, Alondra repara en el golpe de Ismael. Oscar le dio el puñetazo durante el reencuentro en «Nada es lo que parece»."
+      },
+      {
+        "id": "edad",
+        "detalle": "Leo habla de más de quince años como mano derecha. Cuando Ismael le pregunta su edad, responde mediante una comparación con la edad de reclutamiento de Ismael."
+      },
+      {
+        "id": "murmuró",
+        "detalle": "«Él se equivocó…» aparece entre la carcajada y «Estás desarmado», sin atribución inequívoca ni antecedente expreso para el pronombre."
+      },
+      {
+        "id": "ratas",
+        "detalle": "La primera exclamación coincide con el revuelo entre las bolsas. La segunda precede a la mirada del hombre armado sobre Alondra."
+      },
+      {
+        "id": "irrupción",
+        "detalle": "Oscar reconoce a Ismael, se detiene y los demás agentes lo rebasan. Ismael es el primero en ser derribado. Se oye amenazar a Leo. El prólogo relata su captura y muestra a Ismael detenido."
+      },
+      {
+        "id": "mano",
+        "detalle": "Liliana aprieta la mano de Alejandro al abalanzarse los policías sobre el cerco. La suelta para ayudar a Alondra a bajar el borde y entrar en la parte trasera del Tsuru."
+      },
+      {
+        "id": "sin luces",
+        "detalle": "Alejandra sube al asiento del copiloto y Alejandro arranca el Tsuru sin luces."
+      }
+    ],
+    "registro_corrido": [
+      {
+        "id": "rescate_interrumpido",
+        "detalle": "Ismael ya tiene a Alondra libre y está dispuesto a concederle la victoria a Leo, pero la alusión a cómo mató a otro lo detiene. La salida se convierte en una confrontación por una provocación muy concreta.",
+        "ancla": "«¿No quieres saber cómo lo maté?»"
+      },
+      {
+        "id": "golpe_en_el_rostro",
+        "detalle": "En medio del peligro y estando ella muy lastimada, Alondra se fija en el golpe del rostro de Ismael y quiere saber quién se lo hizo. Ese pensamiento vuelve íntimo el reencuentro.",
+        "ancla": "El beso antes de que Alondra vaya por los chicos"
+      },
+      {
+        "id": "resentimiento_de_leo",
+        "detalle": "Leo pasa de una seguridad burlona a mostrar resentimiento por los años dedicados a alguien que, según él, no lo valoraba. La pregunta de Ismael por su edad destaca porque interrumpe el discurso justo cuando Leo reclama contra la preferencia por la juventud.",
+        "ancla": "«¿Cuántos años tienes?»"
+      },
+      {
+        "id": "dos_veces_el_arma",
+        "detalle": "Ismael primero no consigue disparar y baja la pistola; después vuelve a apuntar con firmeza cuando Leo afirma que la víctima le rogó por su vida. La llegada policial corta ese segundo momento y lo encuentra a él armado frente a un Leo desarmado.",
+        "ancla": "La pistola sube de golpe y entran los oficiales"
+      },
+      {
+        "id": "oscar_lo_reconoce",
+        "detalle": "Oscar reconoce a Ismael entre los primeros policías y alcanza a reaccionar con alarma, pero la intervención sigue y derriban a Ismael. La ayuda que había facilitado la operación no le garantiza salir protegido de ella.",
+        "ancla": "«No, no, no. Carajo…»"
+      },
+      {
+        "id": "ratas",
+        "detalle": "Las ratas distraen a los hombres durante la entrada de Ismael y la misma exclamación reaparece cuando Alondra intenta salir. Esa repetición se queda como un sonido reconocible del lugar y de sus dos recorridos.",
+        "ancla": "«¡Malditas ratas!»"
+      },
+      {
+        "id": "salida_sin_ismael",
+        "detalle": "El rescate termina con Alondra fuera y con Ismael reducido dentro. Alejandro impone la retirada cuando los policías ya los han visto, mientras Liliana tiene que aceptar marcharse sin su hermano.",
+        "ancla": "«Es mejor a que nos lleven a todos»"
+      }
+    ]
+  },
+  "lecturas": {
+    "ciego": {
+      "resumen": {
+        "preguntas": 7,
+        "analizadas": 16,
+        "historia": 6,
+        "personaje": 10,
+        "solidas": 6,
+        "previas": 23,
+        "retomadas": 3,
+        "nacidas": 13,
+        "cerradas": 1,
+        "vivas": 35
+      },
+      "ramas_analizadas": [
+        {
+          "id": "C1a",
+          "pregunta": "C1",
+          "enunciado": "¿Qué valor acaba teniendo Alondra para Leo?",
+          "rama": "El resultado de un forcejeo",
+          "tipo": "historia",
+          "titular": "Alondra",
+          "personajes": [
+            "Alondra",
+            "Leo",
+            "Alejandra"
+          ],
+          "peso": "alto",
+          "solida": false,
+          "anclas": [
+            "52 · El primero y el segundo tirón en la rotonda",
+            "53 · El paso de Alondra ante el hombre armado"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [
+            "9A",
+            "9B"
+          ],
+          "estado": "viva"
+        },
+        {
+          "id": "C1b",
+          "pregunta": "C1",
+          "enunciado": "¿Qué valor acaba teniendo Alondra para Leo?",
+          "rama": "Un valor que cambia de dueño",
+          "tipo": "historia",
+          "titular": "Leo",
+          "personajes": [
+            "Leo",
+            "Alondra",
+            "Ismael"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "Nada es lo que parece · «Alondra es un rehén sin valor»",
+            "53 · La voz que los frena y la salida de Alondra"
+          ],
+          "origen": "retomada",
+          "continua": "9B",
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "C2a",
+          "pregunta": "C2",
+          "enunciado": "¿Qué cambia entre las dos veces que Ismael apunta a Leo?",
+          "rama": "El límite ante el desarmado",
+          "tipo": "personaje",
+          "titular": "Ismael",
+          "personajes": [
+            "Ismael",
+            "Leo"
+          ],
+          "peso": "alto",
+          "solida": true,
+          "anclas": [
+            "53 · El gatillo a medias, el descenso y «Estás desarmado»",
+            "46 · La cuenta de Fernanda de regreso del campo de tiro",
+            "33 · El ciervo y el blanco de papel"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "C2b",
+          "pregunta": "C2",
+          "enunciado": "¿Qué cambia entre las dos veces que Ismael apunta a Leo?",
+          "rama": "La afrenta alcanza al hijo",
+          "tipo": "personaje",
+          "titular": "Ismael",
+          "personajes": [
+            "Ismael",
+            "Marco",
+            "Leo"
+          ],
+          "peso": "alto",
+          "solida": true,
+          "anclas": [
+            "53 · De «niñera» a la súplica de Marco",
+            "36 · La pregunta sin respuesta al recibir el arma"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [
+            "4B"
+          ],
+          "estado": "viva"
+        },
+        {
+          "id": "C2c",
+          "pregunta": "C2",
+          "enunciado": "¿Qué cambia entre las dos veces que Ismael apunta a Leo?",
+          "rama": "Una pregunta que pierde su objeto",
+          "tipo": "personaje",
+          "titular": "Ismael",
+          "personajes": [
+            "Ismael",
+            "Leo"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "OTRORA · La acusación frente a la camioneta de Leo",
+            "53 · La insistencia en el motivo y el brazo recto"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "C3a",
+          "pregunta": "C3",
+          "enunciado": "¿Hasta dónde llega lo que Leo dice haber hecho con Marco?",
+          "rama": "La confesión más cercana",
+          "tipo": "historia",
+          "titular": "Leo",
+          "personajes": [
+            "Leo",
+            "Marco",
+            "Ismael"
+          ],
+          "peso": "alto",
+          "solida": false,
+          "anclas": [
+            "43 · Leo hojea la carpeta y afirma que están todas",
+            "44 · Alejandro encuentra las tres casas ausentes",
+            "OTRORA · Los dos cuerpos en el sótano",
+            "53 · La muerte contada en primera persona"
+          ],
+          "origen": "retomada",
+          "continua": "9C",
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "C3b",
+          "pregunta": "C3",
+          "enunciado": "¿Hasta dónde llega lo que Leo dice haber hecho con Marco?",
+          "rama": "La muerte como propiedad",
+          "tipo": "historia",
+          "titular": "Leo",
+          "personajes": [
+            "Leo",
+            "Marco",
+            "Alejandra"
+          ],
+          "peso": "bajo",
+          "solida": false,
+          "anclas": [
+            "46 · La explicación del amarre y la promesa a Alejandra",
+            "53 · Leo se atribuye la muerte ante Ismael"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [
+            "9C"
+          ],
+          "estado": "viva"
+        },
+        {
+          "id": "C4a",
+          "pregunta": "C4",
+          "enunciado": "¿Por qué Leo necesita que Ismael se reconozca en él?",
+          "rama": "El subordinado que se cree reemplazable",
+          "tipo": "personaje",
+          "titular": "Leo",
+          "personajes": [
+            "Leo",
+            "Ismael",
+            "Marco"
+          ],
+          "peso": "alto",
+          "solida": true,
+          "anclas": [
+            "53 · La pregunta por la edad y el mote «cachorrito»",
+            "36 · Marco, su padre y las posibilidades de lo nuevo",
+            "52 · Leo ante la afirmación de que la MEDA no tiene jefe"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "C4b",
+          "pregunta": "C4",
+          "enunciado": "¿Por qué Leo necesita que Ismael se reconozca en él?",
+          "rama": "Arrastrarlo hasta el mismo acto",
+          "tipo": "personaje",
+          "titular": "Leo",
+          "personajes": [
+            "Leo",
+            "Ismael"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "53 · El desafío, la sonrisa y el medio paso atrás",
+            "38 · El niño en la escalera y el vecino detrás del seto"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "C5a",
+          "pregunta": "C5",
+          "enunciado": "¿En qué se convierte para Oscar el favor que Ismael le pide?",
+          "rama": "Dos encargos incompatibles",
+          "tipo": "historia",
+          "titular": "Óscar",
+          "personajes": [
+            "Óscar",
+            "Ismael",
+            "Leo"
+          ],
+          "peso": "alto",
+          "solida": true,
+          "anclas": [
+            "Nada es lo que parece · Los tres meses de Oscar y el encargo de hacer llegar la ubicación",
+            "53 · Oscar frena y los otros oficiales lo rebasan",
+            "Prólogo · Primera salida de campo y lectura de derechos"
+          ],
+          "origen": "retomada",
+          "continua": "10B",
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "C5b",
+          "pregunta": "C5",
+          "enunciado": "¿En qué se convierte para Oscar el favor que Ismael le pide?",
+          "rama": "Una certeza que el uniforme amplifica",
+          "tipo": "historia",
+          "titular": "Óscar",
+          "personajes": [
+            "Óscar",
+            "Ismael"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "Prólogo · «supuesto jefe», «verdadero líder» y la celda",
+            "Nada es lo que parece · De la mordaza al puñetazo",
+            "53 · La primera imagen de Ismael al entrar Oscar"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [
+            "10B"
+          ],
+          "estado": "viva"
+        },
+        {
+          "id": "C6a",
+          "pregunta": "C6",
+          "enunciado": "¿Qué le permite a Alondra salir después de negarse a irse?",
+          "rama": "Irse para seguir ayudando",
+          "tipo": "personaje",
+          "titular": "Alondra",
+          "personajes": [
+            "Alondra",
+            "Ismael"
+          ],
+          "peso": "alto",
+          "solida": true,
+          "anclas": [
+            "52 · Alondra toma el teléfono de Liliana",
+            "53 · La orden reformulada, la duda en el umbral y el mensaje junto al cerco"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [
+            "1A"
+          ],
+          "estado": "viva"
+        },
+        {
+          "id": "C6b",
+          "pregunta": "C6",
+          "enunciado": "¿Qué le permite a Alondra salir después de negarse a irse?",
+          "rama": "La atención se va a la cara",
+          "tipo": "personaje",
+          "titular": "Alondra",
+          "personajes": [
+            "Alondra",
+            "Ismael"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "47 · La mejilla que Alondra se cubre en la entrada",
+            "53 · El beso, el golpe y la mirada desde el umbral"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "C7a",
+          "pregunta": "C7",
+          "enunciado": "¿Qué cede cada uno cuando el grupo decide irse mientras Ismael sigue adentro?",
+          "rama": "Seguir disponible para el otro",
+          "tipo": "personaje",
+          "titular": "Alejandro",
+          "personajes": [
+            "Alejandro",
+            "Ismael"
+          ],
+          "peso": "alto",
+          "solida": true,
+          "anclas": [
+            "52 · La llamada a La Abuja tras el choque",
+            "53 · La mano ofrecida a Liliana y la promesa desde afuera"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [
+            "5B"
+          ],
+          "estado": "viva"
+        },
+        {
+          "id": "C7b",
+          "pregunta": "C7",
+          "enunciado": "¿Qué cede cada uno cuando el grupo decide irse mientras Ismael sigue adentro?",
+          "rama": "La palabra de otra persona",
+          "tipo": "personaje",
+          "titular": "Alejandra",
+          "personajes": [
+            "Alejandra",
+            "Alejandro"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "49 · Alejandro ante Alejandra en el cuarto",
+            "50 · Alejandra le pide a Alejandro que tome posición",
+            "53 · La condición previa, la orden de irse y el asiento del copiloto"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "C7c",
+          "pregunta": "C7",
+          "enunciado": "¿Qué cede cada uno cuando el grupo decide irse mientras Ismael sigue adentro?",
+          "rama": "La mano pasa a quien la necesita",
+          "tipo": "personaje",
+          "titular": "Liliana",
+          "personajes": [
+            "Liliana",
+            "Alondra",
+            "Alejandro"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "52 · «Se trata de mi hermano»",
+            "Nada es lo que parece · La negativa de Liliana a regresar a casa",
+            "53 · El apretón y la ayuda para bajar el borde y subir al Tsuru"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [],
+          "estado": "viva"
+        }
+      ],
+      "por_tipo_y_personaje": [
+        {
+          "tipo": "historia",
+          "personaje": "Alejandra",
+          "previas": 2,
+          "nacidas": 2,
+          "cerradas": 0,
+          "vivas": 4
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Alondra",
+          "previas": 2,
+          "nacidas": 1,
+          "cerradas": 1,
+          "vivas": 2
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Faustina",
+          "previas": 1,
+          "nacidas": 0,
+          "cerradas": 0,
+          "vivas": 1
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Ismael",
+          "previas": 4,
+          "nacidas": 1,
+          "cerradas": 1,
+          "vivas": 4
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Leo",
+          "previas": 4,
+          "nacidas": 2,
+          "cerradas": 0,
+          "vivas": 6
+        },
+        {
+          "tipo": "historia",
+          "personaje": "MEDA",
+          "previas": 1,
+          "nacidas": 0,
+          "cerradas": 0,
+          "vivas": 1
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Marco",
+          "previas": 1,
+          "nacidas": 1,
+          "cerradas": 0,
+          "vivas": 2
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Massaul",
+          "previas": 1,
+          "nacidas": 0,
+          "cerradas": 0,
+          "vivas": 1
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Rogelio",
+          "previas": 1,
+          "nacidas": 0,
+          "cerradas": 0,
+          "vivas": 1
+        },
+        {
+          "tipo": "historia",
+          "personaje": "TOTAL",
+          "previas": 9,
+          "nacidas": 3,
+          "cerradas": 1,
+          "vivas": 11
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Teressa",
+          "previas": 2,
+          "nacidas": 0,
+          "cerradas": 0,
+          "vivas": 2
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Tostado",
+          "previas": 1,
+          "nacidas": 0,
+          "cerradas": 0,
+          "vivas": 1
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Óscar",
+          "previas": 2,
+          "nacidas": 1,
+          "cerradas": 1,
+          "vivas": 2
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Alejandra",
+          "previas": 3,
+          "nacidas": 1,
+          "cerradas": 0,
+          "vivas": 4
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Alejandro",
+          "previas": 2,
+          "nacidas": 3,
+          "cerradas": 0,
+          "vivas": 5
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Alondra",
+          "previas": 2,
+          "nacidas": 3,
+          "cerradas": 0,
+          "vivas": 5
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Ismael",
+          "previas": 7,
+          "nacidas": 8,
+          "cerradas": 0,
+          "vivas": 15
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Leo",
+          "previas": 0,
+          "nacidas": 5,
+          "cerradas": 0,
+          "vivas": 5
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Liliana",
+          "previas": 0,
+          "nacidas": 1,
+          "cerradas": 0,
+          "vivas": 1
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Marco",
+          "previas": 0,
+          "nacidas": 2,
+          "cerradas": 0,
+          "vivas": 2
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "TOTAL",
+          "previas": 14,
+          "nacidas": 10,
+          "cerradas": 0,
+          "vivas": 24
+        }
+      ],
+      "ids_vivos": [
+        "10A",
+        "10B",
+        "1A",
+        "1B",
+        "2A",
+        "2B",
+        "3A",
+        "3B",
+        "3C",
+        "4A",
+        "4B",
+        "5A",
+        "5B",
+        "6A",
+        "6B",
+        "7A",
+        "7B",
+        "8A",
+        "8B",
+        "9A",
+        "9B",
+        "9C",
+        "C1a",
+        "C2a",
+        "C2b",
+        "C2c",
+        "C3b",
+        "C4a",
+        "C4b",
+        "C5b",
+        "C6a",
+        "C6b",
+        "C7a",
+        "C7b",
+        "C7c"
+      ]
+    },
+    "informado": {
+      "resumen": {
+        "preguntas": 7,
+        "analizadas": 14,
+        "historia": 6,
+        "personaje": 8,
+        "solidas": 6,
+        "previas": 23,
+        "retomadas": 2,
+        "nacidas": 12,
+        "cerradas": 1,
+        "vivas": 34
+      },
+      "ramas_analizadas": [
+        {
+          "id": "I1a",
+          "pregunta": "I1",
+          "enunciado": "¿Qué permite identificar la nave y qué sigue fuera de vista?",
+          "rama": "Una imagen que falta",
+          "tipo": "historia",
+          "titular": "Ismael",
+          "personajes": [
+            "Ismael",
+            "Teressa"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "53 · Cámaras apagadas que Ismael no ve",
+            "1 · Cámaras fuera de servicio en la secundaria",
+            "51 · Teressa gira el monitor con cuatro vistas"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "I1b",
+          "pregunta": "I1",
+          "enunciado": "¿Qué permite identificar la nave y qué sigue fuera de vista?",
+          "rama": "Una dirección con dueño incierto",
+          "tipo": "historia",
+          "titular": "Leo",
+          "personajes": [
+            "Leo",
+            "Abuja"
+          ],
+          "peso": "bajo",
+          "solida": false,
+          "anclas": [
+            "53 · Llegada al cerco por el lado de San Zenaro",
+            "Nada es lo que parece · Óscar pide la ubicación exacta",
+            "52 · Leo manda frenar al llegar a Brevena"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [
+            "8A"
+          ],
+          "estado": "viva"
+        },
+        {
+          "id": "I2a",
+          "pregunta": "I2",
+          "enunciado": "¿Qué consigue Leo al ofrecer un «cómo» y entregar un ruego?",
+          "rama": "La parte que puede asumir",
+          "tipo": "historia",
+          "titular": "Leo",
+          "personajes": [
+            "Leo",
+            "Marco",
+            "Ismael"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "53 · «¿No quieres saber cómo lo maté?»",
+            "44, Otrora · Ismael acusa a Leo",
+            "Cuarto creciente · Marco llega herido",
+            "46 · Alejandra transmite lo contado por Leo"
+          ],
+          "origen": "retomada",
+          "continua": "9C",
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "I2b",
+          "pregunta": "I2",
+          "enunciado": "¿Qué consigue Leo al ofrecer un «cómo» y entregar un ruego?",
+          "rama": "El ruego tiene un público",
+          "tipo": "historia",
+          "titular": "Leo",
+          "personajes": [
+            "Leo",
+            "Marco",
+            "Ismael"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "53 · Dedos al puente de la nariz y alarde del ruego",
+            "27, Rojo · Súplica de Celos y gesto de Leo"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [
+            "9C"
+          ],
+          "estado": "viva"
+        },
+        {
+          "id": "I3a",
+          "pregunta": "I3",
+          "enunciado": "¿Por qué Leo necesita que Ismael sea otro de los muchachos de Marco?",
+          "rama": "El nombre de los descartables",
+          "tipo": "personaje",
+          "titular": "Leo",
+          "personajes": [
+            "Leo",
+            "Ismael",
+            "Marco"
+          ],
+          "peso": "alto",
+          "solida": true,
+          "anclas": [
+            "53 · Leo aplica «carne de cañón» a Ismael",
+            "16 · Emmanuel calcula el precio de los muchachos",
+            "43 · Leo puede reemplazar a Alejandra por Ismael en el encargo a Saúl"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "I3b",
+          "pregunta": "I3",
+          "enunciado": "¿Por qué Leo necesita que Ismael sea otro de los muchachos de Marco?",
+          "rama": "La edad que le convenía",
+          "tipo": "personaje",
+          "titular": "Leo",
+          "personajes": [
+            "Leo",
+            "Ismael",
+            "Marco"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "53 · Pregunta por la edad y respuesta oblicua",
+            "36 · Marco compara lo nuevo con los viejos"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "I4a",
+          "pregunta": "I4",
+          "enunciado": "¿Qué decisión cambia entre las dos veces que Ismael apunta?",
+          "rama": "El pronóstico que cambia de oído",
+          "tipo": "personaje",
+          "titular": "Ismael",
+          "personajes": [
+            "Ismael",
+            "Leo",
+            "Marco"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "53 · Murmullo «Él se equivocó…» después de la vacilación y la risa",
+            "28 · Marco formula su pronóstico dentro de la camioneta"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "I4b",
+          "pregunta": "I4",
+          "enunciado": "¿Qué decisión cambia entre las dos veces que Ismael apunta?",
+          "rama": "El día sin respuesta",
+          "tipo": "personaje",
+          "titular": "Ismael",
+          "personajes": [
+            "Ismael",
+            "Marco",
+            "Leo"
+          ],
+          "peso": "alto",
+          "solida": true,
+          "anclas": [
+            "53 · Pistola de la Abuja y segunda alzada tras el ruego",
+            "36 · Regalo de Marco y pregunta por el día en que la use"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [
+            "4B"
+          ],
+          "estado": "viva"
+        },
+        {
+          "id": "I5a",
+          "pregunta": "I5",
+          "enunciado": "¿Qué falta entre ver a Ismael armado y llamarlo «verdadero líder»?",
+          "rama": "El nombre que entra al acta",
+          "tipo": "historia",
+          "titular": "Óscar",
+          "personajes": [
+            "Óscar",
+            "Leo",
+            "Ismael"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "53 · Óscar reconoce a Ismael y la policía ordena a los dos bajar",
+            "Nada es lo que parece · Alias y apellido que Ismael no puede dar",
+            "Prólogo · Supuesto jefe, verdadero líder y nombre completo de Ismael"
+          ],
+          "origen": "retomada",
+          "continua": "10B",
+          "afines": [],
+          "estado": "viva"
+        },
+        {
+          "id": "I5b",
+          "pregunta": "I5",
+          "enunciado": "¿Qué falta entre ver a Ismael armado y llamarlo «verdadero líder»?",
+          "rama": "La mirada del amigo",
+          "tipo": "historia",
+          "titular": "Óscar",
+          "personajes": [
+            "Óscar",
+            "Ismael"
+          ],
+          "peso": "alto",
+          "solida": true,
+          "anclas": [
+            "53 · Óscar se frena y los otros agentes lo rebasan",
+            "Nada es lo que parece · Cómplice y versión larga pendiente",
+            "Prólogo · El protocolo, Héctor y «Es mi amigo»"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [
+            "10B"
+          ],
+          "estado": "viva"
+        },
+        {
+          "id": "I6a",
+          "pregunta": "I6",
+          "enunciado": "¿Por qué Alondra sale después de haber dicho «Claro que no»?",
+          "rama": "Irse pasa a ser un encargo",
+          "tipo": "personaje",
+          "titular": "Alondra",
+          "personajes": [
+            "Alondra",
+            "Ismael"
+          ],
+          "peso": "alto",
+          "solida": true,
+          "anclas": [
+            "53 · Negativa, encargo y mensaje en la cerca",
+            "49 · Alondra paralizada ante una orden y recuerdo de su madre"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [
+            "1A"
+          ],
+          "estado": "viva"
+        },
+        {
+          "id": "I6b",
+          "pregunta": "I6",
+          "enunciado": "¿Por qué Alondra sale después de haber dicho «Claro que no»?",
+          "rama": "La ternura también apremia",
+          "tipo": "personaje",
+          "titular": "Alondra",
+          "personajes": [
+            "Alondra",
+            "Ismael"
+          ],
+          "peso": "medio",
+          "solida": false,
+          "anclas": [
+            "53 · El beso, el golpe y la pregunta que no llega a hacer",
+            "51 · Alondra marca la distancia desde el primer beso",
+            "La última semana · Alondra tacha el inicio sobre Ismael"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [
+            "1A",
+            "2B"
+          ],
+          "estado": "viva"
+        },
+        {
+          "id": "I7a",
+          "pregunta": "I7",
+          "enunciado": "¿A quién está cuidando Alejandro cuando se lleva a los que quedan?",
+          "rama": "Mandar sobre los que siguen ahí",
+          "tipo": "personaje",
+          "titular": "Alejandro",
+          "personajes": [
+            "Alejandro",
+            "Ismael",
+            "Alejandra"
+          ],
+          "peso": "alto",
+          "solida": true,
+          "anclas": [
+            "53 · Alejandro queda afuera y pide confianza a Liliana",
+            "44, Otrora · Interrumpe el 911 y se encarga",
+            "52 · Alejandro recuerda el juramento contra Leo"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [
+            "5B"
+          ],
+          "estado": "viva"
+        },
+        {
+          "id": "I7b",
+          "pregunta": "I7",
+          "enunciado": "¿A quién está cuidando Alejandro cuando se lleva a los que quedan?",
+          "rama": "La mano que luego se suelta",
+          "tipo": "personaje",
+          "titular": "Liliana",
+          "personajes": [
+            "Liliana",
+            "Alejandro",
+            "Alondra"
+          ],
+          "peso": "alto",
+          "solida": true,
+          "anclas": [
+            "53 · Liliana toma una mano y la suelta para sostener a Alondra",
+            "45 · Liliana ensaya un parentesco con Alejandro",
+            "Nada es lo que parece · Liliana decide esperar a Alo"
+          ],
+          "origen": "nacida",
+          "continua": null,
+          "afines": [],
+          "estado": "viva"
+        }
+      ],
+      "por_tipo_y_personaje": [
+        {
+          "tipo": "historia",
+          "personaje": "Abuja",
+          "previas": 0,
+          "nacidas": 1,
+          "cerradas": 0,
+          "vivas": 1
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Alejandra",
+          "previas": 2,
+          "nacidas": 0,
+          "cerradas": 0,
+          "vivas": 2
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Alondra",
+          "previas": 2,
+          "nacidas": 0,
+          "cerradas": 1,
+          "vivas": 1
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Faustina",
+          "previas": 1,
+          "nacidas": 0,
+          "cerradas": 0,
+          "vivas": 1
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Ismael",
+          "previas": 4,
+          "nacidas": 3,
+          "cerradas": 1,
+          "vivas": 6
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Leo",
+          "previas": 4,
+          "nacidas": 2,
+          "cerradas": 0,
+          "vivas": 6
+        },
+        {
+          "tipo": "historia",
+          "personaje": "MEDA",
+          "previas": 1,
+          "nacidas": 0,
+          "cerradas": 0,
+          "vivas": 1
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Marco",
+          "previas": 1,
+          "nacidas": 1,
+          "cerradas": 0,
+          "vivas": 2
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Massaul",
+          "previas": 1,
+          "nacidas": 0,
+          "cerradas": 0,
+          "vivas": 1
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Rogelio",
+          "previas": 1,
+          "nacidas": 0,
+          "cerradas": 0,
+          "vivas": 1
+        },
+        {
+          "tipo": "historia",
+          "personaje": "TOTAL",
+          "previas": 9,
+          "nacidas": 4,
+          "cerradas": 1,
+          "vivas": 12
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Teressa",
+          "previas": 2,
+          "nacidas": 1,
+          "cerradas": 0,
+          "vivas": 3
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Tostado",
+          "previas": 1,
+          "nacidas": 0,
+          "cerradas": 0,
+          "vivas": 1
+        },
+        {
+          "tipo": "historia",
+          "personaje": "Óscar",
+          "previas": 2,
+          "nacidas": 1,
+          "cerradas": 1,
+          "vivas": 2
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Alejandra",
+          "previas": 3,
+          "nacidas": 1,
+          "cerradas": 0,
+          "vivas": 4
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Alejandro",
+          "previas": 2,
+          "nacidas": 2,
+          "cerradas": 0,
+          "vivas": 4
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Alondra",
+          "previas": 2,
+          "nacidas": 3,
+          "cerradas": 0,
+          "vivas": 5
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Ismael",
+          "previas": 7,
+          "nacidas": 7,
+          "cerradas": 0,
+          "vivas": 14
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Leo",
+          "previas": 0,
+          "nacidas": 4,
+          "cerradas": 0,
+          "vivas": 4
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Liliana",
+          "previas": 0,
+          "nacidas": 1,
+          "cerradas": 0,
+          "vivas": 1
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "Marco",
+          "previas": 0,
+          "nacidas": 4,
+          "cerradas": 0,
+          "vivas": 4
+        },
+        {
+          "tipo": "personaje",
+          "personaje": "TOTAL",
+          "previas": 14,
+          "nacidas": 8,
+          "cerradas": 0,
+          "vivas": 22
+        }
+      ],
+      "ids_vivos": [
+        "10A",
+        "10B",
+        "1A",
+        "1B",
+        "2A",
+        "2B",
+        "3A",
+        "3B",
+        "3C",
+        "4A",
+        "4B",
+        "5A",
+        "5B",
+        "6A",
+        "6B",
+        "7A",
+        "7B",
+        "8A",
+        "8B",
+        "9A",
+        "9B",
+        "9C",
+        "I1a",
+        "I1b",
+        "I2b",
+        "I3a",
+        "I3b",
+        "I4a",
+        "I4b",
+        "I5b",
+        "I6a",
+        "I6b",
+        "I7a",
+        "I7b"
+      ]
+    }
+  }
+}
