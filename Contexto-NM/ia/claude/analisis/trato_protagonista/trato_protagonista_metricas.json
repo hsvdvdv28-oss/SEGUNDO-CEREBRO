@@ -1,0 +1,2777 @@
+{
+ "unidad": "Transversal · El trato de Skai a su protagonista (Ismael), prólogo a «Desenlace»",
+ "fecha": "2026-12-01",
+ "autor": "Claude-NM Opus 5.5",
+ "manuscrito": "Google Doc NTVTM En proceso, exportado en texto por Skai el 1 dic 2026 (769 795 bytes)",
+ "lector_ciego_atento": {
+  "preguntas": [
+   {
+    "id": "P1",
+    "pregunta": "¿Qué le murmura Esteban a Ismael en el abrazo del cap 30 y por qué se le niega al lector?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 2,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "lecturas": [
+     {
+      "id": "P1A",
+      "titulo": "Una revelación que supera el reproche",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 30",
+        "parte": 2,
+        "cita": "Abrió los ojos de par en par cuando murmuró tras él"
+       },
+       {
+        "unidad": "Nada",
+        "parte": 3,
+        "cita": "Ninguno tenía una mirada que ofrecerle"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P1B",
+      "titulo": "Una consigna de silencio o de huida",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 13",
+        "parte": 1,
+        "cita": "enfréntalo como hombre"
+       },
+       {
+        "unidad": "cap 17",
+        "parte": 2,
+        "cita": "No paso por Massaul"
+       },
+       {
+        "unidad": "cap 30",
+        "parte": 2,
+        "cita": "Se va a casa"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P1C",
+      "titulo": "Un dato sobre Lili y Margaret",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 24",
+        "parte": 2,
+        "cita": "tu mamá y la policía llegaron preguntando un martes"
+       },
+       {
+        "unidad": "cap 40",
+        "parte": 4,
+        "cita": "Margaret perdió la custodia casi una semana después"
+       }
+      ],
+      "estado": "viva"
+     }
+    ]
+   },
+   {
+    "id": "P2",
+    "pregunta": "¿Cómo carga Skai a Ismael con la muerte de los Larios, si él no la ejecuta?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "parte_nacimiento": 3,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "lecturas": [
+     {
+      "id": "P2A",
+      "titulo": "Culpa por inferencia: el acto no lo toca, el nombre sí",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "cap 38",
+        "parte": 3,
+        "cita": "Sin cabos sueltos"
+       },
+       {
+        "unidad": "cap 41",
+        "parte": 4,
+        "cita": "Creo que está vomitando"
+       },
+       {
+        "unidad": "Atavico",
+        "parte": 5,
+        "cita": "No tenía problema con ello"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P2B",
+      "titulo": "La normalidad es para el público del patio",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "Atavico",
+        "parte": 5,
+        "cita": "Bajo ese extraño escrutinio llegó al costado del casillero de Víctor"
+       },
+       {
+        "unidad": "cap 41",
+        "parte": 4,
+        "cita": "¿Qué fue lo que hizo?"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P2C",
+      "titulo": "Víctor, el testigo que Skai deja vivo y velado",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 38",
+        "parte": 3,
+        "cita": "Víctor permanecía sentado justo a lado de Marco"
+       },
+       {
+        "unidad": "Atavico",
+        "parte": 5,
+        "cita": "Siempre en nuestros corazones, Vic."
+       }
+      ],
+      "estado": "viva"
+     }
+    ]
+   },
+   {
+    "id": "P3",
+    "pregunta": "¿Qué es la sonrisa de Ismael: defensa, cortesía de huésped o gesto que se le escapa?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "parte_nacimiento": 1,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "lecturas": [
+     {
+      "id": "P3A",
+      "titulo": "La sonrisa como cortesía de huésped",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "cap 8",
+        "parte": 1,
+        "cita": "forzó una sonrisa"
+       },
+       {
+        "unidad": "cap 22",
+        "parte": 2,
+        "cita": "fingiendo una gran sonrisa"
+       },
+       {
+        "unidad": "Atavico",
+        "parte": 5,
+        "cita": "Supuso que debía reírse"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P3B",
+      "titulo": "La sonrisa genuina es la que se le escapa",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "Prólogo",
+        "parte": 1,
+        "cita": "Le sonríe nervioso, casi sincero"
+       },
+       {
+        "unidad": "cap 20",
+        "parte": 2,
+        "cita": "una sonrisa inmensa se le dibujara de oreja a oreja"
+       },
+       {
+        "unidad": "cap 37",
+        "parte": 3,
+        "cita": "Una sonrisa comenzó a traicionarlo"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P3C",
+      "titulo": "Los otros leen paz; sólo Alejandra lee evasión",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 35",
+        "parte": 3,
+        "cita": "Solo deja de tratar de quedar bien con todos"
+       },
+       {
+        "unidad": "cap 48",
+        "parte": 5,
+        "cita": "Ismael levantó los hombros con una media sonrisa"
+       }
+      ],
+      "estado": "viva"
+     }
+    ]
+   },
+   {
+    "id": "P4",
+    "pregunta": "¿Cuándo dice Ismael la verdad y cuándo la dosifica?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "parte_nacimiento": 1,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "lecturas": [
+     {
+      "id": "P4A",
+      "titulo": "Miente por terceros, no por sí mismo",
+      "peso": "alto",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 32",
+        "parte": 3,
+        "cita": "La verdad es que era una perra"
+       },
+       {
+        "unidad": "cap 40",
+        "parte": 4,
+        "cita": "tipo obsesionado con una amiga"
+       },
+       {
+        "unidad": "Nada es lo que parece",
+        "parte": 5,
+        "cita": "no trabajo para ninguna organización"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P4B",
+      "titulo": "Confiesa donde lo acogen y miente donde lo interrogan",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 17",
+        "parte": 2,
+        "cita": "he estado mintiendole desde que llegué"
+       },
+       {
+        "unidad": "cap 44",
+        "parte": 4,
+        "cita": "Absolutamente todo"
+       },
+       {
+        "unidad": "Nada es lo que parece",
+        "parte": 5,
+        "cita": "Eso te vuelve cómplice"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P4C",
+      "titulo": "Acepta promesas que sabe dudosas",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 4",
+        "parte": 1,
+        "cita": "en algún punto lo tendré sin que me de cuenta"
+       },
+       {
+        "unidad": "cap 15",
+        "parte": 2,
+        "cita": "Sintió algo turbio en esa frase"
+       },
+       {
+        "unidad": "cap 45",
+        "parte": 4,
+        "cita": "Ahora sabía que lo más probable es que fuera mentira"
+       }
+      ],
+      "estado": "viva"
+     }
+    ]
+   },
+   {
+    "id": "P5",
+    "pregunta": "¿Por qué el cuerpo de Ismael recibe y no devuelve?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "parte_nacimiento": 1,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "lecturas": [
+     {
+      "id": "P5A",
+      "titulo": "Teme la mano heredada de Héctor",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "cap 13",
+        "parte": 1,
+        "cita": "Nunca seré como tú"
+       },
+       {
+        "unidad": "Todos los besos",
+        "parte": 2,
+        "cita": "con más firmeza de la que hubiera querido"
+       },
+       {
+        "unidad": "Nada es lo que parece",
+        "parte": 5,
+        "cita": "No quiero ser como tú"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P5B",
+      "titulo": "Aguanta como forma de pago",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 28",
+        "parte": 2,
+        "cita": "¿Eso va a detenerte?"
+       },
+       {
+        "unidad": "cap 37",
+        "parte": 3,
+        "cita": "He recibido palizas peores"
+       },
+       {
+        "unidad": "cap 48",
+        "parte": 5,
+        "cita": "Sin mueca alguna"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P5C",
+      "titulo": "«Estoy bien» como parte médico",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 8",
+        "parte": 1,
+        "cita": "Se quitarán. Estoy bien"
+       },
+       {
+        "unidad": "cap 37",
+        "parte": 3,
+        "cita": "De verdad, estoy bien"
+       },
+       {
+        "unidad": "Nada es lo que parece",
+        "parte": 5,
+        "cita": "Estoy bien"
+       }
+      ],
+      "estado": "viva"
+     }
+    ]
+   },
+   {
+    "id": "P6",
+    "pregunta": "¿Ismael quiere a quien lo necesita o a quien lo quiere?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "parte_nacimiento": 2,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "lecturas": [
+     {
+      "id": "P6A",
+      "titulo": "El afecto se organiza por la necesidad ajena",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "cap 17",
+        "parte": 2,
+        "cita": "Hay alguien que me necesita"
+       },
+       {
+        "unidad": "cap 25",
+        "parte": 2,
+        "cita": "complejo de salvador"
+       },
+       {
+        "unidad": "cap 47",
+        "parte": 5,
+        "cita": "mi hermana más me necesita"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P6B",
+      "titulo": "Retiene el deseo propio",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "Todos los besos",
+        "parte": 2,
+        "cita": "Debió salir tras ella. Debió. No lo hizo."
+       },
+       {
+        "unidad": "cap 48",
+        "parte": 5,
+        "cita": "¿Me dices ahorita?"
+       },
+       {
+        "unidad": "cap 51",
+        "parte": 5,
+        "cita": "no había vuelto a suceder"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P6C",
+      "titulo": "El deseo que nadie le atribuye a él: Alejandra",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 41",
+        "parte": 4,
+        "cita": "exactamente la misma persona"
+       },
+       {
+        "unidad": "cap 42",
+        "parte": 4,
+        "cita": "Pero no estoy pensando en eso ahorita"
+       },
+       {
+        "unidad": "cap 47",
+        "parte": 5,
+        "cita": "Los dedos de Alejandra palmearon sobre su camiseta"
+       }
+      ],
+      "estado": "viva"
+     }
+    ]
+   },
+   {
+    "id": "P7",
+    "pregunta": "Dice «me quedaré contigo» y obra para dejar a Alejandra fuera: ¿cómo se concilian?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "parte_nacimiento": 3,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "lecturas": [
+     {
+      "id": "P7A",
+      "titulo": "Protege excluyendo",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "cap 39",
+        "parte": 3,
+        "cita": "Saldré yo porque no tengo tarea"
+       },
+       {
+        "unidad": "cap 49",
+        "parte": 5,
+        "cita": "Será mejor dejarla tranquila"
+       },
+       {
+        "unidad": "cap 51",
+        "parte": 5,
+        "cita": "Solo deja fuera de todo esto"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P7B",
+      "titulo": "Actúa solo para no repartir el riesgo",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 42",
+        "parte": 4,
+        "cita": "Casas y nada"
+       },
+       {
+        "unidad": "Nada es lo que parece",
+        "parte": 5,
+        "cita": "Quédate con las chicas"
+       },
+       {
+        "unidad": "Nada es lo que parece",
+        "parte": 5,
+        "cita": "quiero hacerlo a solas"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P7C",
+      "titulo": "Cumple una promesa hecha a Marco",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "Cuarto creciente",
+        "parte": 3,
+        "cita": "Necesito que te quedes aquí a cuidarla"
+       },
+       {
+        "unidad": "cap 50",
+        "parte": 5,
+        "cita": "le dije a Marco que me quedaría a tu lado"
+       }
+      ],
+      "estado": "viva"
+     }
+    ]
+   },
+   {
+    "id": "P8",
+    "pregunta": "¿Marco crió a Ismael o lo capturó?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 2,
+    "estado_final": "parcial",
+    "parte_cierre": 4,
+    "lecturas": [
+     {
+      "id": "P8A",
+      "titulo": "Captura: lo evalúa antes de ofrecerle casa",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "cap 28",
+        "parte": 2,
+        "cita": "Ese chico te mataría sin dudarlo"
+       },
+       {
+        "unidad": "cap 33",
+        "parte": 3,
+        "cita": "Si das en el blanco, entonces te recibo en mi hogar"
+       },
+       {
+        "unidad": "cap 45",
+        "parte": 4,
+        "cita": "Ahora sabía que lo más probable es que fuera mentira"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P8B",
+      "titulo": "Crianza real, con cálculo",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 33",
+        "parte": 3,
+        "cita": "Siempre te cambia la familia"
+       },
+       {
+        "unidad": "cap 45",
+        "parte": 4,
+        "cita": "No lo fue. No todo."
+       },
+       {
+        "unidad": "cap 52",
+        "parte": 5,
+        "cita": "comienzo a ver de lo que tanto hablaba Marco"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P8C",
+      "titulo": "Lo prepara como heredero",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 36",
+        "parte": 3,
+        "cita": "Prométeme que, si llega ese día"
+       },
+       {
+        "unidad": "cap 43",
+        "parte": 4,
+        "cita": "La idea era que fuera Alejandra"
+       }
+      ],
+      "estado": "viva"
+     }
+    ]
+   },
+   {
+    "id": "P9",
+    "pregunta": "¿Es Ismael «el verdadero líder» del prólogo?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 1,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "lecturas": [
+     {
+      "id": "P9A",
+      "titulo": "Líder por vacío y por reserva",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 43",
+        "parte": 4,
+        "cita": "Soy Ismael Montelara"
+       },
+       {
+        "unidad": "cap 51",
+        "parte": 5,
+        "cita": "Massaul es tuyo"
+       },
+       {
+        "unidad": "cap 52",
+        "parte": 5,
+        "cita": "Déjeme encargarme"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P9B",
+      "titulo": "Fachada que otros sostienen",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 43",
+        "parte": 4,
+        "cita": "La idea era que fuera Alejandra"
+       },
+       {
+        "unidad": "cap 52",
+        "parte": 5,
+        "cita": "Supongo que no queda de otra más que pedírselo a Alejandra"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P9C",
+      "titulo": "El «verdadero líder» es la inferencia de Óscar",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "Prólogo",
+        "parte": 1,
+        "cita": "el verdadero líder está frente a él"
+       },
+       {
+        "unidad": "Otrora/Hado",
+        "parte": 4,
+        "cita": "Cerró la carpeta de golpe"
+       },
+       {
+        "unidad": "Nada es lo que parece",
+        "parte": 5,
+        "cita": "Eso te vuelve cómplice"
+       }
+      ],
+      "estado": "viva"
+     }
+    ]
+   },
+   {
+    "id": "P10",
+    "pregunta": "¿A quién mata Ismael en 2021 y cuál es «el día» de la Glock?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 2,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "lecturas": [
+     {
+      "id": "P10A",
+      "titulo": "Es Leo",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 28",
+        "parte": 2,
+        "cita": "Ese chico te mataría sin dudarlo"
+       },
+       {
+        "unidad": "cap 53",
+        "parte": 5,
+        "cita": "Esta vez sin duda"
+       },
+       {
+        "unidad": "cap 17",
+        "parte": 2,
+        "cita": "¿por qué lo mataste?"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P10B",
+      "titulo": "Muerte en defensa o venganza de los suyos, sea quien sea",
+      "peso": "medio",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 28",
+        "parte": 2,
+        "cita": "apenas intuyera que la siguiente es ella"
+       },
+       {
+        "unidad": "cap 53",
+        "parte": 5,
+        "cita": "Los voy a matar a todos, uno por uno"
+       }
+      ],
+      "estado": "viva"
+     },
+     {
+      "id": "P10C",
+      "titulo": "Un muerto de la nueva jefatura",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 51",
+        "parte": 5,
+        "cita": "Massaul es tuyo"
+       },
+       {
+        "unidad": "cap 52",
+        "parte": 5,
+        "cita": "Déjeme encargarme"
+       },
+       {
+        "unidad": "cap 17",
+        "parte": 2,
+        "cita": "¿por qué lo mataste?"
+       }
+      ],
+      "estado": "viva"
+     }
+    ]
+   }
+  ],
+  "cerradas_por_el_libro": [
+   {
+    "id": "C1",
+    "pregunta": "¿Quién es la chica del auto que Ismael protege en el cap 37?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 3,
+    "estado_final": "cerrada",
+    "parte_cierre": 4,
+    "lecturas": [
+     {
+      "id": "C1A",
+      "titulo": "Lili",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "cap 37",
+        "parte": 3,
+        "cita": "NO CREERÁS CON QUIEN ME REENC"
+       },
+       {
+        "unidad": "cap 40",
+        "parte": 4,
+        "cita": "Hermanito"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 4
+     },
+     {
+      "id": "C1B",
+      "titulo": "Sara",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 37",
+        "parte": 3,
+        "cita": "Sara se fue"
+       },
+       {
+        "unidad": "cap 37",
+        "parte": 3,
+        "cita": "NO CREERÁS CON QUIEN ME REENC"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 4
+     }
+    ]
+   },
+   {
+    "id": "C2",
+    "pregunta": "¿Es Westties la Alondra de Kalics?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 1,
+    "estado_final": "cerrada",
+    "parte_cierre": 4,
+    "lecturas": [
+     {
+      "id": "C2A",
+      "titulo": "Sí, es Alondra",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "Estrellas",
+        "parte": 1,
+        "cita": "Siempre sonrió, aunque el dia no lo merezca"
+       },
+       {
+        "unidad": "cap 46",
+        "parte": 4,
+        "cita": "Me llamo Alondra"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 4
+     },
+     {
+      "id": "C2B",
+      "titulo": "Westties es otra persona",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 37",
+        "parte": 3,
+        "cita": "¿Que no vive en Kalics?"
+       },
+       {
+        "unidad": "cap 46",
+        "parte": 4,
+        "cita": "¿Westt?"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 4
+     }
+    ]
+   },
+   {
+    "id": "C3",
+    "pregunta": "¿De quién es la frase «Nada es lo que parece» del prólogo?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 1,
+    "estado_final": "cerrada",
+    "parte_cierre": 5,
+    "lecturas": [
+     {
+      "id": "C3A",
+      "titulo": "De Ismael, dicha a Óscar",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "Prólogo",
+        "parte": 1,
+        "cita": "Nada es lo que parece."
+       },
+       {
+        "unidad": "Nada es lo que parece",
+        "parte": 5,
+        "cita": "No es lo que parece! Nada de esto"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 5
+     },
+     {
+      "id": "C3B",
+      "titulo": "De Óscar, como advertencia",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "Prólogo",
+        "parte": 1,
+        "cita": "Recordando lo que le había dicho poco antes del arresto"
+       },
+       {
+        "unidad": "cap 4",
+        "parte": 1,
+        "cita": "no sé si finges"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 5
+     }
+    ]
+   },
+   {
+    "id": "C4",
+    "pregunta": "¿Quién es El Señor de la bodega?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 1,
+    "estado_final": "cerrada",
+    "parte_cierre": 2,
+    "lecturas": [
+     {
+      "id": "C4A",
+      "titulo": "Marco Montelara",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "Rojo, verde y amarillo",
+        "parte": 1,
+        "cita": "El Señor"
+       },
+       {
+        "unidad": "Prioridad",
+        "parte": 2,
+        "cita": "Encuentra a la chica"
+       },
+       {
+        "unidad": "cap 28",
+        "parte": 2,
+        "cita": "Marco Montelara"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 2
+     },
+     {
+      "id": "C4B",
+      "titulo": "Otro jefe, ajeno a Ismael",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "Rojo, verde y amarillo",
+        "parte": 1,
+        "cita": "El Señor"
+       },
+       {
+        "unidad": "Prioridad",
+        "parte": 2,
+        "cita": "Encuentra a la chica"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 2
+     }
+    ]
+   },
+   {
+    "id": "C5",
+    "pregunta": "¿Es el Alejandro de «Costo de entrada» el Alejandro de Marco?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 1,
+    "estado_final": "cerrada",
+    "parte_cierre": 4,
+    "lecturas": [
+     {
+      "id": "C5A",
+      "titulo": "Sí, es el niño del choque",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "Costo de entrada",
+        "parte": 1,
+        "cita": "rebelde sin causa"
+       },
+       {
+        "unidad": "cap 44",
+        "parte": 4,
+        "cita": "Alejandro Montelara"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 4
+     },
+     {
+      "id": "C5B",
+      "titulo": "Es otro niño homónimo",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "Costo de entrada",
+        "parte": 1,
+        "cita": "rebelde sin causa"
+       },
+       {
+        "unidad": "cap 44",
+        "parte": 4,
+        "cita": "Me llamó Alejandro"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 4
+     }
+    ]
+   },
+   {
+    "id": "C6",
+    "pregunta": "¿Quién es El, el hermano mayor?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 1,
+    "estado_final": "cerrada",
+    "parte_cierre": 4,
+    "lecturas": [
+     {
+      "id": "C6A",
+      "titulo": "Es Enel, que vuelve",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "cap 4",
+        "parte": 1,
+        "cita": "Escucha, hermanito"
+       },
+       {
+        "unidad": "cap 40",
+        "parte": 4,
+        "cita": "le pellizcó el brazo"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 4
+     },
+     {
+      "id": "C6B",
+      "titulo": "No vuelve",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 4",
+        "parte": 1,
+        "cita": "castigado… por malo"
+       },
+       {
+        "unidad": "cap 40",
+        "parte": 4,
+        "cita": "Debo estar soñando"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 4
+     }
+    ]
+   },
+   {
+    "id": "C7",
+    "pregunta": "¿Quién mató a Marco?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 3,
+    "estado_final": "cerrada",
+    "parte_cierre": 5,
+    "lecturas": [
+     {
+      "id": "C7A",
+      "titulo": "Leo",
+      "peso": "alto",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 53",
+        "parte": 5,
+        "cita": "¿No quieres saber cómo lo maté?"
+       },
+       {
+        "unidad": "cap 53",
+        "parte": 5,
+        "cita": "como un patético"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 5
+     },
+     {
+      "id": "C7B",
+      "titulo": "La facción de San Zenaro",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 46",
+        "parte": 4,
+        "cita": "la facción de San Zenaro"
+       },
+       {
+        "unidad": "cap 53",
+        "parte": 5,
+        "cita": "Él se equivocó"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 5
+     },
+     {
+      "id": "C7C",
+      "titulo": "Ismael",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 43",
+        "parte": 4,
+        "cita": "Asesino"
+       },
+       {
+        "unidad": "Otrora/Hado",
+        "parte": 4,
+        "cita": "Ya estarás feliz"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 4
+     }
+    ]
+   },
+   {
+    "id": "C8",
+    "pregunta": "¿Para qué usa lentes Ismael?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "parte_nacimiento": 1,
+    "estado_final": "cerrada",
+    "parte_cierre": 4,
+    "lecturas": [
+     {
+      "id": "C8A",
+      "titulo": "Son un accesorio sin graduación",
+      "peso": "alto",
+      "solida": true,
+      "anclajes": [
+       {
+        "unidad": "cap 45",
+        "parte": 4,
+        "cita": "Si ni los necesitabas"
+       },
+       {
+        "unidad": "cap 2",
+        "parte": 1,
+        "cita": "anteojos"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 4
+     },
+     {
+      "id": "C8B",
+      "titulo": "Padece miopía",
+      "peso": "bajo",
+      "solida": false,
+      "anclajes": [
+       {
+        "unidad": "cap 2",
+        "parte": 1,
+        "cita": "anteojos"
+       },
+       {
+        "unidad": "cap 45",
+        "parte": 4,
+        "cita": "Nunca entendí por qué los usabas"
+       }
+      ],
+      "estado": "cerrada",
+      "parte_cierre": 4
+     }
+    ]
+   }
+  ],
+  "ramas_por_parte": {
+   "1": {
+    "historia": {
+     "nacidas": 13,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 13
+    },
+    "personaje": {
+     "nacidas": 11,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 11
+    }
+   },
+   "2": {
+    "historia": {
+     "nacidas": 9,
+     "cerradas": 2,
+     "vivas_al_cierre_de_la_parte": 20
+    },
+    "personaje": {
+     "nacidas": 3,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 14
+    }
+   },
+   "3": {
+    "historia": {
+     "nacidas": 5,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 25
+    },
+    "personaje": {
+     "nacidas": 6,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 20
+    }
+   },
+   "4": {
+    "historia": {
+     "nacidas": 0,
+     "cerradas": 9,
+     "vivas_al_cierre_de_la_parte": 16
+    },
+    "personaje": {
+     "nacidas": 0,
+     "cerradas": 2,
+     "vivas_al_cierre_de_la_parte": 18
+    }
+   },
+   "5": {
+    "historia": {
+     "nacidas": 0,
+     "cerradas": 4,
+     "vivas_al_cierre_de_la_parte": 12
+    },
+    "personaje": {
+     "nacidas": 0,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 18
+    }
+   }
+  },
+  "ramas_por_personaje": {
+   "Ismael": {
+    "historia": {
+     "nacidas": 27,
+     "cerradas": 15,
+     "vivas": 12
+    },
+    "personaje": {
+     "nacidas": 20,
+     "cerradas": 2,
+     "vivas": 18
+    }
+   }
+  },
+  "establecimiento": "La casa de huéspedes: la casa como sucesión de refugios ajenos (Váldria, Fernanda, la bodega de Emmanuel, la casa de Marco, las casas de seguridad, Valcera), ordenada en umbral, sala, cocina, cuarto de huéspedes, despacho y sótano.",
+  "revision": "Revisión de la conversación principal: cinco lecturas dejan de ser sólidas (contradicción o anclaje insuficiente); se corrigen la nota de cumpleaños y dos referencias de unidad.",
+  "modelo": "Claude Sonnet 5.5"
+ },
+ "lector_informado": {
+  "preguntas": [
+   {
+    "id": "p1",
+    "pregunta": "¿Para qué envía Leo a Ismael a la alcaldía y por qué nadie vuelve por él?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 4,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "ruta_nueva": true,
+    "lecturas": [
+     {
+      "id": "p1a",
+      "titulo": "Quemarlo ante Saúl",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "43",
+        "parte": 4,
+        "cita": "Pero francamente da lo mismo quién."
+       },
+       {
+        "unidad": "52",
+        "parte": 5,
+        "cita": "El supuesto Montelara"
+       }
+      ]
+     },
+     {
+      "id": "p1b",
+      "titulo": "Alejandra a solas con Leo",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "43",
+        "parte": 4,
+        "cita": "Pasé a la casa grande. No había nadie."
+       },
+       {
+        "unidad": "43",
+        "parte": 4,
+        "cita": "antes de marcarle a Leo"
+       }
+      ]
+     },
+     {
+      "id": "p1c",
+      "titulo": "Improvisación de quien teme",
+      "peso": "bajo",
+      "solida": false,
+      "usa_reservado": true,
+      "anclajes": [
+       {
+        "unidad": "41",
+        "parte": 4,
+        "cita": "de insubordinación, con el alcalde"
+       },
+       {
+        "unidad": "43",
+        "parte": 4,
+        "cita": "Las cosas se están poniendo algo calientes"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p2",
+    "pregunta": "¿Quién mató a Marco y cuándo decide Ismael que fue Leo?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 3,
+    "estado_final": "cerrada",
+    "parte_cierre": 5,
+    "ruta_nueva": false,
+    "lecturas": [
+     {
+      "id": "p2a",
+      "titulo": "Leo",
+      "peso": "alto",
+      "solida": true,
+      "usa_reservado": true,
+      "anclajes": [
+       {
+        "unidad": "OTRORA",
+        "parte": 4,
+        "cita": "Lo mataste…"
+       },
+       {
+        "unidad": "53",
+        "parte": 5,
+        "cita": "Yo solucione eso"
+       }
+      ]
+     },
+     {
+      "id": "p2b",
+      "titulo": "La facción de San Zenaro",
+      "peso": "bajo",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "46",
+        "parte": 4,
+        "cita": "Creen que lo emboscaron gente de la facción de San Zenaro."
+       },
+       {
+        "unidad": "Cuarto creciente",
+        "parte": 3,
+        "cita": "Es hombre muerto."
+       }
+      ]
+     },
+     {
+      "id": "p2c",
+      "titulo": "Otro dentro de la MEDA",
+      "peso": "bajo",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "46",
+        "parte": 4,
+        "cita": "Por como estaba amarrado"
+       },
+       {
+        "unidad": "52",
+        "parte": 5,
+        "cita": "la mano derecha es la que se queda al mando"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p3",
+    "pregunta": "¿De dónde saca Alejandra la palabra «Asesino»?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 3,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "ruta_nueva": true,
+    "lecturas": [
+     {
+      "id": "p3a",
+      "titulo": "Leo se la pone en la boca",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": true,
+      "anclajes": [
+       {
+        "unidad": "43",
+        "parte": 4,
+        "cita": "antes de marcarle a Leo"
+       },
+       {
+        "unidad": "46",
+        "parte": 4,
+        "cita": "Leo me prometió traerme al asesino de mi padre."
+       }
+      ]
+     },
+     {
+      "id": "p3b",
+      "titulo": "Duelo desplazado hacia quien ocupa el lugar",
+      "peso": "alto",
+      "solida": true,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "32",
+        "parte": 3,
+        "cita": "No eres nadie, ¿entiendes?"
+       },
+       {
+        "unidad": "43",
+        "parte": 4,
+        "cita": "Lo tenías todo"
+       }
+      ]
+     },
+     {
+      "id": "p3c",
+      "titulo": "La acusación como prueba de que se queda",
+      "peso": "bajo",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "43",
+        "parte": 4,
+        "cita": "¿Por qué te esfuerzas tanto?"
+       },
+       {
+        "unidad": "OTRORA",
+        "parte": 4,
+        "cita": "Pero por favor, no me dejes"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p4",
+    "pregunta": "¿Qué cuenta Ismael como promesa?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "parte_nacimiento": 1,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "ruta_nueva": true,
+    "lecturas": [
+     {
+      "id": "p4a",
+      "titulo": "Cumple moviéndose, no quedándose",
+      "peso": "alto",
+      "solida": true,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "24",
+        "parte": 2,
+        "cita": "MOVERSE, eso si es querer"
+       },
+       {
+        "unidad": "41",
+        "parte": 4,
+        "cita": "Lo había prometido."
+       },
+       {
+        "unidad": "52",
+        "parte": 5,
+        "cita": "Llegaré. Así tenga que correr hasta allá."
+       }
+      ]
+     },
+     {
+      "id": "p4b",
+      "titulo": "No promete lo que no podría hacer sin dejar de ser él",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": true,
+      "anclajes": [
+       {
+        "unidad": "36",
+        "parte": 3,
+        "cita": "Solo prometemelo"
+       },
+       {
+        "unidad": "53",
+        "parte": 5,
+        "cita": "terminó bajandola"
+       }
+      ]
+     },
+     {
+      "id": "p4c",
+      "titulo": "Dice lo que supone que debe decir",
+      "peso": "alto",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "3",
+        "parte": 1,
+        "cita": "Intentaré checar"
+       },
+       {
+        "unidad": "50",
+        "parte": 5,
+        "cita": "suponiendo que era lo que debía responder"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p5",
+    "pregunta": "¿Qué mira Ismael y qué se deja nombrar?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "parte_nacimiento": 3,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "ruta_nueva": false,
+    "lecturas": [
+     {
+      "id": "p5a",
+      "titulo": "Mira sin vincular",
+      "peso": "alto",
+      "solida": true,
+      "usa_reservado": true,
+      "anclajes": [
+       {
+        "unidad": "37",
+        "parte": 3,
+        "cita": "una relación desde hace mucho"
+       },
+       {
+        "unidad": "46",
+        "parte": 4,
+        "cita": "Ismael miraba lo que debajo sería el valle de sus pechos."
+       },
+       {
+        "unidad": "51",
+        "parte": 5,
+        "cita": "inevitablemente reparó un instante en los labios de la mujer"
+       }
+      ]
+     },
+     {
+      "id": "p5b",
+      "titulo": "El nombre es para quien pregunta",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "42",
+        "parte": 4,
+        "cita": "Es una amiga. Amiga de otra ciudad."
+       },
+       {
+        "unidad": "48",
+        "parte": 5,
+        "cita": "Es… mi novia."
+       },
+       {
+        "unidad": "52",
+        "parte": 5,
+        "cita": "Mi… novia."
+       }
+      ]
+     },
+     {
+      "id": "p5c",
+      "titulo": "El vínculo que se vuelve real es el que no nombra",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "35",
+        "parte": 3,
+        "cita": "Una cortesía, que comenzó a volverse real"
+       },
+       {
+        "unidad": "50",
+        "parte": 5,
+        "cita": "me quedaré contigo, sea lo que sea que decidas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p6",
+    "pregunta": "¿Sabía Marco que no volvería?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 3,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "ruta_nueva": true,
+    "lecturas": [
+     {
+      "id": "p6a",
+      "titulo": "Lo sabía y dejó la casa en manos de Ismael",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "Cuarto creciente",
+        "parte": 3,
+        "cita": "¿La cuidarás?"
+       },
+       {
+        "unidad": "50",
+        "parte": 5,
+        "cita": "ahora entiendo por qué necesitaba escucharlo de mi boca"
+       }
+      ]
+     },
+     {
+      "id": "p6b",
+      "titulo": "Rutina de herido; el pase lo que pase llega después",
+      "peso": "alto",
+      "solida": true,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "39",
+        "parte": 3,
+        "cita": "No es la primera vez que sé que está herido"
+       },
+       {
+        "unidad": "50",
+        "parte": 5,
+        "cita": "pase lo que pase"
+       }
+      ]
+     },
+     {
+      "id": "p6c",
+      "titulo": "Lo mantiene afuera para sacarlo del camino",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "Cuarto creciente",
+        "parte": 3,
+        "cita": "Necesito que te quedes aquí a cuidarla"
+       },
+       {
+        "unidad": "OTRORA",
+        "parte": 4,
+        "cita": "Todo ese rato había esperado afuera."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p7",
+    "pregunta": "¿Por qué calla Ismael el nombre de Óscar diecisiete días?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "parte_nacimiento": 1,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "ruta_nueva": true,
+    "lecturas": [
+     {
+      "id": "p7a",
+      "titulo": "Guarda la carta",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "HADO",
+        "parte": 4,
+        "cita": "Cerró la carpeta de golpe."
+       },
+       {
+        "unidad": "52",
+        "parte": 5,
+        "cita": "Oscar Ivan Gomez Prieto"
+       }
+      ]
+     },
+     {
+      "id": "p7b",
+      "titulo": "Evita a Óscar por la llamada de hace tres años",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": true,
+      "anclajes": [
+       {
+        "unidad": "Prólogo",
+        "parte": 1,
+        "cita": "En realidad queriendo dirigirse a su amigo"
+       },
+       {
+        "unidad": "Nada es lo que parece",
+        "parte": 5,
+        "cita": "Tres años sin saber de ti después de esa llamada"
+       }
+      ]
+     },
+     {
+      "id": "p7c",
+      "titulo": "Lo guarda para protegerlo",
+      "peso": "bajo",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "HADO",
+        "parte": 4,
+        "cita": "Cerró la carpeta de golpe."
+       },
+       {
+        "unidad": "52",
+        "parte": 5,
+        "cita": "Solo… nada de violencia."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p8",
+    "pregunta": "¿Cuánto quiere el poder quien lo ofrece y lo acepta sin quererlo?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "parte_nacimiento": 2,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "ruta_nueva": true,
+    "lecturas": [
+     {
+      "id": "p8a",
+      "titulo": "El poder como escudo de Alejandra",
+      "peso": "alto",
+      "solida": true,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "Cuarto creciente",
+        "parte": 3,
+        "cita": "¿La cuidarás?"
+       },
+       {
+        "unidad": "51",
+        "parte": 5,
+        "cita": "Solo deja fuera de todo esto a la hija Marco, y Massaul es tuyo."
+       },
+       {
+        "unidad": "52",
+        "parte": 5,
+        "cita": "Supongo que no queda de otra más que pedírselo a Alejandra."
+       }
+      ]
+     },
+     {
+      "id": "p8b",
+      "titulo": "La tormenta bajo el orden",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": true,
+      "anclajes": [
+       {
+        "unidad": "18",
+        "parte": 2,
+        "cita": "No hay dicha para ti, Ismael."
+       },
+       {
+        "unidad": "51",
+        "parte": 5,
+        "cita": "Bajo la apariencia de orden de Ismael hay una tormenta."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p9",
+    "pregunta": "¿Dónde queda la Glock blanca de Marco?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 3,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "ruta_nueva": true,
+    "lecturas": [
+     {
+      "id": "p9a",
+      "titulo": "Queda en el cajón del armario",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": true,
+      "anclajes": [
+       {
+        "unidad": "36",
+        "parte": 3,
+        "cita": "sobre la caja vieja y polvorienta que alguna vez le regalo Sara"
+       },
+       {
+        "unidad": "47",
+        "parte": 5,
+        "cita": "mañana haré más espacio"
+       }
+      ]
+     },
+     {
+      "id": "p9b",
+      "titulo": "La regla se sostiene por tecnicismo: arma ajena",
+      "peso": "alto",
+      "solida": true,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "36",
+        "parte": 3,
+        "cita": "No quiero tener un arma propia"
+       },
+       {
+        "unidad": "53",
+        "parte": 5,
+        "cita": "Creyó que se le iba a negar."
+       }
+      ]
+     },
+     {
+      "id": "p9c",
+      "titulo": "La blanca espera otra mano",
+      "peso": "bajo",
+      "solida": false,
+      "usa_reservado": true,
+      "anclajes": [
+       {
+        "unidad": "36",
+        "parte": 3,
+        "cita": "Llegará un día en que tendrás que darle uso."
+       },
+       {
+        "unidad": "48",
+        "parte": 5,
+        "cita": "al armario entrecerrado"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p10",
+    "pregunta": "¿Es Alejandro el hermano que Ismael se niega a tener o el que decide ser?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "parte_nacimiento": 4,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "ruta_nueva": true,
+    "lecturas": [
+     {
+      "id": "p10a",
+      "titulo": "Ejerce de hermano mayor lo que no se concede ser",
+      "peso": "alto",
+      "solida": true,
+      "usa_reservado": true,
+      "anclajes": [
+       {
+        "unidad": "OTRORA",
+        "parte": 4,
+        "cita": "Quizá, siendo dos años mayor, debió pedirle que regresara."
+       },
+       {
+        "unidad": "47",
+        "parte": 5,
+        "cita": "Pero dame los cigarrillos"
+       }
+      ]
+     },
+     {
+      "id": "p10b",
+      "titulo": "Rechaza la fraternidad para no perder otra",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "44",
+        "parte": 4,
+        "cita": "No somos hermanos"
+       },
+       {
+        "unidad": "45",
+        "parte": 4,
+        "cita": "Ismael se tragó la corrección."
+       }
+      ]
+     },
+     {
+      "id": "p10c",
+      "titulo": "Administra lo que Alejandra puede saber",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "46",
+        "parte": 4,
+        "cita": "Habrá tiempo para presentaciones luego"
+       },
+       {
+        "unidad": "HADO",
+        "parte": 4,
+        "cita": "Menos frente a Alejandra"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p11",
+    "pregunta": "¿Qué sabe Rogelio de la casa y por qué deja a Ismael en el mirador?",
+    "tipo": "historia",
+    "personaje": "Ismael",
+    "parte_nacimiento": 5,
+    "estado_final": "viva",
+    "parte_cierre": null,
+    "ruta_nueva": true,
+    "lecturas": [
+     {
+      "id": "p11a",
+      "titulo": "Lo deja a la vista de la casa como aviso",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "52",
+        "parte": 5,
+        "cita": "mirador improvisado en lo alto de la colina de Nueva Luria"
+       },
+       {
+        "unidad": "52",
+        "parte": 5,
+        "cita": "Y saludame a Alecita."
+       }
+      ]
+     },
+     {
+      "id": "p11b",
+      "titulo": "El audífono dicta: quien habla no es quien sabe",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": true,
+      "anclajes": [
+       {
+        "unidad": "52",
+        "parte": 5,
+        "cita": "Algo color rojo le parpadeó en la oreja."
+       },
+       {
+        "unidad": "52",
+        "parte": 5,
+        "cita": "se sobresaltó, tan imperceptiblemente"
+       }
+      ]
+     },
+     {
+      "id": "p11c",
+      "titulo": "Una prueba: ver a dónde corre",
+      "peso": "bajo",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "52",
+        "parte": 5,
+        "cita": "Tal vez algún día puedas pasar a darte una vuelta"
+       },
+       {
+        "unidad": "52",
+        "parte": 5,
+        "cita": "Llegaré. Así tenga que correr hasta allá."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p12",
+    "pregunta": "¿Por qué acusa Ismael a Leo de noche y lo absuelve de día?",
+    "tipo": "personaje",
+    "personaje": "Ismael",
+    "parte_nacimiento": 4,
+    "estado_final": "parcial",
+    "parte_cierre": 5,
+    "ruta_nueva": true,
+    "lecturas": [
+     {
+      "id": "p12a",
+      "titulo": "Absuelve para no desatar una guerra que no puede ganar",
+      "peso": "alto",
+      "solida": true,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "46",
+        "parte": 4,
+        "cita": "dejemos a Leo encargarse"
+       },
+       {
+        "unidad": "Nada es lo que parece",
+        "parte": 5,
+        "cita": "Massaul ya ha tenido bastante"
+       }
+      ]
+     },
+     {
+      "id": "p12b",
+      "titulo": "Duda genuina, resuelta solo por la confesión",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": false,
+      "anclajes": [
+       {
+        "unidad": "OTRORA",
+        "parte": 4,
+        "cita": "donde una cosa dejaba de ser posible y empezaba a ser probable"
+       },
+       {
+        "unidad": "53",
+        "parte": 5,
+        "cita": "¿No quieres saber cómo lo maté?"
+       }
+      ]
+     },
+     {
+      "id": "p12c",
+      "titulo": "Se frena porque sabe lo que haría",
+      "peso": "medio",
+      "solida": false,
+      "usa_reservado": true,
+      "anclajes": [
+       {
+        "unidad": "OTRORA",
+        "parte": 4,
+        "cita": "El que te va a meter un balazo en la maldita cabeza"
+       },
+       {
+        "unidad": "53",
+        "parte": 5,
+        "cita": "Esta vez sin duda"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "ramas_por_parte": {
+   "1": {
+    "historia": {
+     "nacidas": 0,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 0
+    },
+    "personaje": {
+     "nacidas": 2,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 2
+    }
+   },
+   "2": {
+    "historia": {
+     "nacidas": 0,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 0
+    },
+    "personaje": {
+     "nacidas": 2,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 4
+    }
+   },
+   "3": {
+    "historia": {
+     "nacidas": 8,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 8
+    },
+    "personaje": {
+     "nacidas": 4,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 8
+    }
+   },
+   "4": {
+    "historia": {
+     "nacidas": 7,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 15
+    },
+    "personaje": {
+     "nacidas": 9,
+     "cerradas": 0,
+     "vivas_al_cierre_de_la_parte": 17
+    }
+   },
+   "5": {
+    "historia": {
+     "nacidas": 3,
+     "cerradas": 3,
+     "vivas_al_cierre_de_la_parte": 15
+    },
+    "personaje": {
+     "nacidas": 0,
+     "cerradas": 1,
+     "vivas_al_cierre_de_la_parte": 16
+    }
+   }
+  },
+  "ramas_por_personaje": {
+   "Ismael": {
+    "historia": {
+     "nacidas": 18,
+     "cerradas": 3,
+     "vivas": 15
+    },
+    "personaje": {
+     "nacidas": 17,
+     "cerradas": 1,
+     "vivas": 16
+    }
+   }
+  },
+  "establecimiento": "La casa grande de Nueva Luria: brecha y arco, antesala y escalera, sala y comedor, despacho, cuarto con armario, cochera, colina y mirador",
+  "revision": "Revisión de la conversación principal: tres lecturas dejan de ser sólidas (anclaje débil, redundancia con otra lectura o no responden la pregunta); se corrigen cuatro citas y la descripción del fragmento de 2021.",
+  "modelo": "Claude Sonnet 5.5"
+ },
+ "lector_de_corrido": {
+  "modelo": "Claude Haiku 5.5",
+  "vinetas": 23,
+  "preguntas": 8
+ },
+ "detectabilidad": {
+  "ambos": [
+   "salida de la comisaría por el poder de Héctor (prólogo)",
+   "Marco lo viste y le pone apellido (31-33)",
+   "Esteban lo culpa por Fernanda (30)",
+   "mentira para entrar a la bodega de Emmanuel (20)",
+   "los Larios lo alcanzan ante el casillero de Víctor (Atávico)",
+   "carpeta de casas de seguridad (41) y su recorrido",
+   "«hijo de Marco» en la alcaldía (43)",
+   "urna con otro apellido (46)",
+   "Glock con promesa (36) y disparo que no llega (53)",
+   "«Massaul es tuyo» a cambio de dejar fuera a Alejandra (51)"
+  ],
+  "solo_atento": [
+   "Westties es Alondra desde 37",
+   "la chica del auto de 37 es Lili",
+   "el Señor es Marco desde 28",
+   "el Alejandro de «Costo de entrada» es el niño del choque",
+   "susurro de Esteban no transmitido (30)",
+   "vómito por los Larios (41) contra «no tenía problema con ello» (Atávico)",
+   "marcas del cuello bajo la bufanda (8, 14)",
+   "avellana contra su alergia (28)",
+   "la edad no se mueve entre 2017 y 2020",
+   "Teressa conoció a Marco; Marco hablaba de Ismael con Rogelio",
+   "«solo nos queda hoy y mañana» con Lili (52)"
+  ],
+  "solo_rapido": [
+   "Esteban y Carla lo dejan dormido en Massaul con una dirección (13)",
+   "padre que lo rechaza como «una boca menos»",
+   "Emmanuel habla de él como mercancía",
+   "oculta la masacre a Lili y a El (40)",
+   "[error de lectura] él dispara en los Larios y vacía el cargador",
+   "[error de lectura] Lili le teje la bufanda",
+   "el «para todos» al proponer irse (50)",
+   "organiza y sostiene el entierro de Marco"
+  ],
+  "conteos": {
+   "ambos": 10,
+   "solo_atento": 11,
+   "solo_rapido": 8
+  }
+ },
+ "presencia_ismael_por_unidad": {
+  "nota": "menciones de «Ismael» o «Isma» por unidad; aproximación a la presencia nombrada, no al punto de vista",
+  "unidades": [
+   {
+    "parte": "1",
+    "unidad": "PRÓLOGO",
+    "palabras": 409,
+    "menciones_ismael": 3,
+    "por_mil": 7.3
+   },
+   {
+    "parte": "1",
+    "unidad": "1 Solo un segundo",
+    "palabras": 459,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "1",
+    "unidad": "2 No soy idiota",
+    "palabras": 832,
+    "menciones_ismael": 5,
+    "por_mil": 6.0
+   },
+   {
+    "parte": "1",
+    "unidad": "3 Un gran salto para la mujer",
+    "palabras": 799,
+    "menciones_ismael": 3,
+    "por_mil": 3.8
+   },
+   {
+    "parte": "1",
+    "unidad": "4 ¿Cuál es tu problema?",
+    "palabras": 1493,
+    "menciones_ismael": 7,
+    "por_mil": 4.7
+   },
+   {
+    "parte": "1",
+    "unidad": "5 ¿La espada o la pared?",
+    "palabras": 977,
+    "menciones_ismael": 3,
+    "por_mil": 3.1
+   },
+   {
+    "parte": "1",
+    "unidad": "6 EXHAUSTO",
+    "palabras": 1355,
+    "menciones_ismael": 6,
+    "por_mil": 4.4
+   },
+   {
+    "parte": "1",
+    "unidad": "7 PELIGRO",
+    "palabras": 785,
+    "menciones_ismael": 1,
+    "por_mil": 1.3
+   },
+   {
+    "parte": "1",
+    "unidad": "8 Almas inocentes",
+    "palabras": 785,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "1",
+    "unidad": "Estrellas",
+    "palabras": 569,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "1",
+    "unidad": "9 Imagiland",
+    "palabras": 1045,
+    "menciones_ismael": 5,
+    "por_mil": 4.8
+   },
+   {
+    "parte": "1",
+    "unidad": "10 Tequila",
+    "palabras": 1486,
+    "menciones_ismael": 5,
+    "por_mil": 3.4
+   },
+   {
+    "parte": "1",
+    "unidad": "Rojo, verde y amarillo.",
+    "palabras": 375,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "1",
+    "unidad": "11 Juntos no, solo",
+    "palabras": 705,
+    "menciones_ismael": 3,
+    "por_mil": 4.3
+   },
+   {
+    "parte": "1",
+    "unidad": "12 …205",
+    "palabras": 1326,
+    "menciones_ismael": 1,
+    "por_mil": 0.8
+   },
+   {
+    "parte": "1",
+    "unidad": "COSTO DE ENTRADA",
+    "palabras": 754,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "1",
+    "unidad": "13 Massaul",
+    "palabras": 969,
+    "menciones_ismael": 3,
+    "por_mil": 3.1
+   },
+   {
+    "parte": "2",
+    "unidad": "14 Zona caliente",
+    "palabras": 1842,
+    "menciones_ismael": 7,
+    "por_mil": 3.8
+   },
+   {
+    "parte": "2",
+    "unidad": "15 Me disculpo",
+    "palabras": 1526,
+    "menciones_ismael": 3,
+    "por_mil": 2.0
+   },
+   {
+    "parte": "2",
+    "unidad": "16 Celos, Envidia y Michelle",
+    "palabras": 1250,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "2",
+    "unidad": "17 La verdad",
+    "palabras": 1932,
+    "menciones_ismael": 5,
+    "por_mil": 2.6
+   },
+   {
+    "parte": "2",
+    "unidad": "18 Tarot “MARIGOLD”",
+    "palabras": 2902,
+    "menciones_ismael": 3,
+    "por_mil": 1.0
+   },
+   {
+    "parte": "2",
+    "unidad": "Cimiento",
+    "palabras": 605,
+    "menciones_ismael": 1,
+    "por_mil": 1.7
+   },
+   {
+    "parte": "2",
+    "unidad": "19 ORO",
+    "palabras": 3248,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "2",
+    "unidad": "20 ¿Girasol?",
+    "palabras": 1544,
+    "menciones_ismael": 1,
+    "por_mil": 0.6
+   },
+   {
+    "parte": "2",
+    "unidad": "21 Hazel",
+    "palabras": 1109,
+    "menciones_ismael": 1,
+    "por_mil": 0.9
+   },
+   {
+    "parte": "2",
+    "unidad": "22 Lunes",
+    "palabras": 1986,
+    "menciones_ismael": 10,
+    "por_mil": 5.0
+   },
+   {
+    "parte": "2",
+    "unidad": "23 Irresistible & Sinsentido",
+    "palabras": 1577,
+    "menciones_ismael": 5,
+    "por_mil": 3.2
+   },
+   {
+    "parte": "2",
+    "unidad": "24 QUINCE PESOS",
+    "palabras": 3016,
+    "menciones_ismael": 5,
+    "por_mil": 1.7
+   },
+   {
+    "parte": "2",
+    "unidad": "Celos y Envidia",
+    "palabras": 797,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "2",
+    "unidad": "25 Verde A pesar de todo",
+    "palabras": 1960,
+    "menciones_ismael": 1,
+    "por_mil": 0.5
+   },
+   {
+    "parte": "2",
+    "unidad": "Alianzas",
+    "palabras": 1476,
+    "menciones_ismael": 1,
+    "por_mil": 0.7
+   },
+   {
+    "parte": "2",
+    "unidad": "26 Amarillo El amarillo es ella",
+    "palabras": 1485,
+    "menciones_ismael": 1,
+    "por_mil": 0.7
+   },
+   {
+    "parte": "2",
+    "unidad": "Prioridad",
+    "palabras": 737,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "2",
+    "unidad": "27 Rojo Siempre hay algo más fuerte",
+    "palabras": 1758,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "2",
+    "unidad": "Fragmentos",
+    "palabras": 1138,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "2",
+    "unidad": "28 La Avellana",
+    "palabras": 1474,
+    "menciones_ismael": 4,
+    "por_mil": 2.7
+   },
+   {
+    "parte": "2",
+    "unidad": "Todos los besos que me diste",
+    "palabras": 687,
+    "menciones_ismael": 3,
+    "por_mil": 4.4
+   },
+   {
+    "parte": "2",
+    "unidad": "29 El final",
+    "palabras": 1243,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "2",
+    "unidad": "30 Abajo",
+    "palabras": 764,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "3",
+    "unidad": "NADA",
+    "palabras": 344,
+    "menciones_ismael": 0,
+    "por_mil": 0.0
+   },
+   {
+    "parte": "3",
+    "unidad": "31 Arriba",
+    "palabras": 1334,
+    "menciones_ismael": 4,
+    "por_mil": 3.0
+   },
+   {
+    "parte": "3",
+    "unidad": "32 Alejandra",
+    "palabras": 3452,
+    "menciones_ismael": 8,
+    "por_mil": 2.3
+   },
+   {
+    "parte": "3",
+    "unidad": "33 Sí o no",
+    "palabras": 1729,
+    "menciones_ismael": 8,
+    "por_mil": 4.6
+   },
+   {
+    "parte": "3",
+    "unidad": "34 Etiquetas",
+    "palabras": 1271,
+    "menciones_ismael": 4,
+    "por_mil": 3.1
+   },
+   {
+    "parte": "3",
+    "unidad": "35 La Cromática",
+    "palabras": 1816,
+    "menciones_ismael": 3,
+    "por_mil": 1.7
+   },
+   {
+    "parte": "3",
+    "unidad": "36 Diecisiete",
+    "palabras": 1685,
+    "menciones_ismael": 7,
+    "por_mil": 4.2
+   },
+   {
+    "parte": "3",
+    "unidad": "37 “Día ordinario”",
+    "palabras": 3048,
+    "menciones_ismael": 5,
+    "por_mil": 1.6
+   },
+   {
+    "parte": "3",
+    "unidad": "38 —El caso de la familia Larios",
+    "palabras": 873,
+    "menciones_ismael": 1,
+    "por_mil": 1.1
+   },
+   {
+    "parte": "3",
+    "unidad": "Cuarto creciente",
+    "palabras": 1181,
+    "menciones_ismael": 3,
+    "por_mil": 2.5
+   },
+   {
+    "parte": "3",
+    "unidad": "39 Flama",
+    "palabras": 1299,
+    "menciones_ismael": 3,
+    "por_mil": 2.3
+   },
+   {
+    "parte": "4",
+    "unidad": "40 1ᵉʳᵃ Visita Cálido verde",
+    "palabras": 1532,
+    "menciones_ismael": 7,
+    "por_mil": 4.6
+   },
+   {
+    "parte": "4",
+    "unidad": "Sensorial azul",
+    "palabras": 1761,
+    "menciones_ismael": 11,
+    "por_mil": 6.2
+   },
+   {
+    "parte": "4",
+    "unidad": "41 2ᵈᵃ Visita Un naranja más fuerte",
+    "palabras": 1984,
+    "menciones_ismael": 10,
+    "por_mil": 5.0
+   },
+   {
+    "parte": "4",
+    "unidad": "42 Volvemos y recomenzamos",
+    "palabras": 2577,
+    "menciones_ismael": 18,
+    "por_mil": 7.0
+   },
+   {
+    "parte": "4",
+    "unidad": "43 Alto",
+    "palabras": 1765,
+    "menciones_ismael": 9,
+    "por_mil": 5.1
+   },
+   {
+    "parte": "4",
+    "unidad": "44 3ᵉʳᵃ Visita Verde intrépido",
+    "palabras": 1985,
+    "menciones_ismael": 9,
+    "por_mil": 4.5
+   },
+   {
+    "parte": "4",
+    "unidad": "OTRORA",
+    "palabras": 1615,
+    "menciones_ismael": 11,
+    "por_mil": 6.8
+   },
+   {
+    "parte": "4",
+    "unidad": "45 Peregrinos",
+    "palabras": 1571,
+    "menciones_ismael": 16,
+    "por_mil": 10.2
+   },
+   {
+    "parte": "4",
+    "unidad": "HADO",
+    "palabras": 2232,
+    "menciones_ismael": 5,
+    "por_mil": 2.2
+   },
+   {
+    "parte": "4",
+    "unidad": "46 Duelistas",
+    "palabras": 2175,
+    "menciones_ismael": 21,
+    "por_mil": 9.7
+   },
+   {
+    "parte": "5",
+    "unidad": "La última semana",
+    "palabras": 343,
+    "menciones_ismael": 2,
+    "por_mil": 5.8
+   },
+   {
+    "parte": "5",
+    "unidad": "47 4ᵗᵃ Visita Morado idiosincrásico",
+    "palabras": 3250,
+    "menciones_ismael": 26,
+    "por_mil": 8.0
+   },
+   {
+    "parte": "5",
+    "unidad": "48 Rainbow Weeks",
+    "palabras": 4174,
+    "menciones_ismael": 34,
+    "por_mil": 8.1
+   },
+   {
+    "parte": "5",
+    "unidad": "ATAVICO",
+    "palabras": 1739,
+    "menciones_ismael": 14,
+    "por_mil": 8.1
+   },
+   {
+    "parte": "5",
+    "unidad": "49 Club X9K",
+    "palabras": 1502,
+    "menciones_ismael": 16,
+    "por_mil": 10.7
+   },
+   {
+    "parte": "5",
+    "unidad": "50 METANOIA",
+    "palabras": 1182,
+    "menciones_ismael": 8,
+    "por_mil": 6.8
+   },
+   {
+    "parte": "5",
+    "unidad": "Adiós",
+    "palabras": 426,
+    "menciones_ismael": 5,
+    "por_mil": 11.7
+   },
+   {
+    "parte": "5",
+    "unidad": "51 La dama dorada",
+    "palabras": 3396,
+    "menciones_ismael": 25,
+    "por_mil": 7.4
+   },
+   {
+    "parte": "5",
+    "unidad": "52 Montelara",
+    "palabras": 4667,
+    "menciones_ismael": 28,
+    "por_mil": 6.0
+   },
+   {
+    "parte": "5",
+    "unidad": "Nada es lo que parece",
+    "palabras": 2106,
+    "menciones_ismael": 13,
+    "por_mil": 6.2
+   },
+   {
+    "parte": "5",
+    "unidad": "53 ISMAEL 5ᵗᵃ Visita Al rojo; vivo",
+    "palabras": 2488,
+    "menciones_ismael": 21,
+    "por_mil": 8.4
+   }
+  ]
+ }
+}

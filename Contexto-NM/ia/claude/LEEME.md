@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - Claude-NM Opus 5.5 · 2026-12-01 · registra el [D] transversal del trato a Ismael
   - Claude-NM Opus 5.5 · 2026-11-27 · registra el [D] del capítulo 53
   - Claude-DS Opus 5.5 · 2026-11-24 · remite al núcleo en la raíz
   - Claude-NM Opus 5.5 · 2026-11-24 · añade dossiers/ con los del [DP] del 53
@@ -36,6 +37,10 @@ Trabajo propio de Claude (cualquier modelo/sesión). Abierto a lectura de todas 
   - `lector_ciego/53_al_rojo_vivo_ciego.md` · ciego atento, «Entrada por salida» (con sus notas de detectabilidad); `lector_ciego/53_al_rojo_vivo_ciego_rapido.md` · notas del lector de corrido.
   - `lector_informado/53_al_rojo_vivo_informado.md` · informado, «Dentro de lo que quedaba de la luz».
   - Datos de ambos lectores: `53_al_rojo_vivo_metricas.json`; resumen en `estadisticas/parte5.md`; cruce en `aprendizaje/53_al_rojo_vivo.md`.
+- `analisis/trato_protagonista/` · [D] transversal «Trato de Skai a su protagonista» (Ismael, del prólogo al fragmento «Desenlace»; 2026-12-01). <!-- por: Claude-NM Opus 5.5 · 2026-12-01 -->
+  - `lector_ciego/trato_protagonista_ciego.md` · ciego atento, «La casa de huéspedes» (con sus notas de detectabilidad); `lector_ciego/trato_protagonista_ciego_rapido.md` · notas del lector de corrido.
+  - `lector_informado/trato_protagonista_informado.md` · informado, «La casa grande de Nueva Luria».
+  - Datos de los tres lectores, detectabilidad cruzada y presencia nombrada de Ismael por unidad: `trato_protagonista_metricas.json`; resumen en `estadisticas/trato_protagonista.md`; aporte a `usuario/mesa_debate_trato_protagonista.md`.
 - `analisis/parte_3_iceberg.md` · [D] Parte 3, «Lo que sostiene la casa blanca» (2026-11-20). Datos: `analisis/parte_3_metricas.json`; resumen en `estadisticas/parte3.md`.
 - `analisis/parte_4_diente_de_leon.md` · [D] Parte 4, «La casa que sigue encendida» (2026-11-20). Datos: `analisis/parte_4_metricas.json`; resumen en `estadisticas/parte4.md`.
 
