@@ -1,0 +1,37 @@
+# autor: ChatGPT-NM GPT-6 (moderación y anotación) · creado: 2026-12-28
+MESA [DP] · DESENLACE · REGISTRO DE FASE 1 · NEUTRAL
++ indicación de Skai   ! cotejo   → propuesta de mesa   − recorte propuesto   ? pendiente   = decisión de Skai
+
+[28 de diciembre · Apertura]
++ Skai sitúa el interludio inmediatamente después del 53, «ISMAEL · 5ᵗᵃ Visita · Al rojo; vivo». Dos bloques. El arranque completo y la referencia de cuatro páginas están en borrador.md. Prima la indicación nueva.
++ Noche. Huida en el Tsuru, llamada, orilla antes de las bodegas, foco de la Abuja disparando, humo y retirada, reunión con los hombres de San Ordel y dificultad de la fiscalía de Amado Requema.
++ Mañana. Los chicos a la salida del departamento de Oscar. Deducción sobre Westties. Petición de Alejandra, reserva de Oscar, encargo de Alejandro, negativa por el secuestro, intervención de Alondra, aceptación. En la fiscalía se paraliza. Bobby lo devuelve al presente. Favor de la víspera, ascenso y padre, anciana como primera opción. El jefe consiente en que Oscar lea derechos por primera vez. Encuentro mínimo, recordatorio del abogado y llamada.
+
+[Cotejo del manuscrito]
+! Drive, «NTVTM En proceso». Después del arranque sin luces figuran el título «Desenlace» y las letras «Ap». No se infiere qué palabra se iba a escribir ni se modifica el documento.
+! El 14 el arresto lo ve Oscar. Ni los tres que esperaban junto al cerco ni Alondra presencian el derribo. Westties salió antes de que Ismael bajara el arma la primera vez. El 15 Oscar sí puede confirmar de primera mano cómo lo vio. No conoce el diálogo entre Leo e Ismael.
+! «HADO». La laguna de Sairán está frente al almacén. En la oficina que utiliza la Abuja hay un parte de Amado Requema con ingresos y liberaciones. De doce originarios de Massaul quedan detenidos diez. Los cuatro de Dankiro y los dos de Nárdava quedan libres. Disponible como fondo de la dificultad, sin atribuir el documento a un informante específico ni asegurar que la fiscalía esté comprada.
+! El parte del 22 de agosto lo firma Feliciano Rigofelix Benavides, fiscal de Investigación Territorial en Amado Requema. El listado ubica a Oscar desde el 15 de junio. No incluye el domicilio en lo que se ve. No consta el nombre civil de Bobby.
+! «Nada es lo que parece». Oscar distingue a Liliana a distancia por indicación de Ismael. Conoce la existencia de la novia, no su cara. Sus cosas pasan de manos de Alejandro a las de Ismael antes de recuperarlas. Ismael le da el dato, no le informa que piensa adelantarse al operativo. Oscar rechaza el interés en un ascenso y dice que su padre quiso ese trabajo para él.
+! Prólogo. JR solo debía observar y tomar notas. Leo es el supuesto jefe. Para Oscar el verdadero es Ismael. La lectura admite un intercambio en voz baja entre la pregunta de notificación y «A mi padre». La visita de Héctor con su abogado y la fianza ya están narradas. «La última semana» muestra al grupo de vuelta el 16.
+! El cotejo de los patrones de Claude y la mesa anterior permite reservar el blanco para cambio de foco o minutos. La separación mayor cae al pasar la noche. Se mantiene el nombre real de Leo fuera del interludio.
+
+[Mesa neutral · tres desarrolladores GPT-6.2 Sol]
+→ Estructura y ritmo. Alejandra toma el teléfono. El helicóptero a la altura del agua da el cambio de lado sin repetir la maniobra. Señalar los dos vacíos de información, detención y domicilio. Hacer que la espera dependa de una acción.
+→ Personajes. Distinguir el recado que Oscar acepta del recurso que reserva para el amigo. La chica que se preguntaba quién lo golpeó le pide un favor a quien le pegó. No hace falta que lo averigüe. Tres relaciones con el padre, tres motivos distintos.
+→ Motivos y tono. Cada salida deja el siguiente paso en manos de otra persona. La palabra del título sobra en el diálogo. Un detalle físico para reconocer a Alondra, un objeto si sirve durante la espera. El alivio de la conversación entre colegas se puede sostener sin burlas del narrador.
+→ Cruce. Estructura y personajes coinciden en que Oscar responde por dar el recado. El resultado sigue fuera de su alcance. Se conserva la intervención de Alondra aunque él ya traiga en mente la salida privada.
+
+[Crítica y moderación]
+− La ayuda de Liliana al subir ya ocurrió. Se abre en marcha. No se coloca al grupo en las bodegas ni se vuelve a trazar el itinerario por Nueva Luria del PDF. El punto de referencia es el agua. El Tsuru alcanza a la gente del puerto después de la retirada.
+→ La ventana de tiempo para el aviso de la captura va del cerco a la orilla. Se propone que alguien de San Ordel ya esté recibiendo el dato al llegar. Alternativa si se prefiere no crear ese aviso, la Abuja anticipa el destino por la procedencia del operativo y Oscar lo confirma por la mañana.
+→ El domicilio puede salir de una identificación entre las pertenencias de Oscar. Es una inferencia nueva. El reconocimiento puede demorarse hasta que Alejandro le pide el favor, sin prolongar la explicación del secuestro.
+− Nunca llega a hacerse la llamada imitando a una anciana. Oscar la barajó y acabó recurriendo a Bobby. Se descarta que Bobby deba revelarle a Oscar que él mismo le pasó el dato. La conversación cobra sentido cuando Bobby cuenta cómo le fue con su padre.
+− Se propone quitar la descarga, la identidad censurada, el alcohol sin apoyo actual, la ironía del narrador y la sucesión de viajes al garrafón, pelotazo, tos y vergüenza. El vaso puede sostener un único gesto. La parálisis ocurre a la entrada de la fiscalía, antes de ver al detenido.
+→ Frente a las opciones de terminar antes de la réplica ya conocida o saltar hasta la fianza, se propone llegar a la decisión de Ismael y cortar ahí. El recado tiene que llegar a destino. El lector del prólogo ya conoce el resultado.
+
+[Consultas a Skai · en espera]
+? El prólogo presenta a Oscar convencido de que Ismael es el verdadero jefe de la MEDA. ¿Se completa la deducción al ver al grupo y oír a Alejandro, alguien se lo confirma o queda fuera de escena?
+? ¿El abogado motiva que Ismael pida llamar a Héctor, como en el prólogo, o se cambia el destinatario al abogado?
+→ Propuesta de trabajo para revisión. El recado prueba que Alondra llegó hasta Oscar. La réplica sobre la visita a su casa le contesta a Ismael sin recapitular el rescate. Se mantiene por ahora la llamada a Héctor.
+? Fase 1 abierta. La propuesta de dossier neutral espera correcciones o aprobación de Skai. No hay dossier poético ni versiones ajustadas todavía.

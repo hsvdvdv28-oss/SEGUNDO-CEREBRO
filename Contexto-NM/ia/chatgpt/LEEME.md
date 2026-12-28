@@ -2,6 +2,7 @@
 autor: ChatGPT GPT-6
 creado: 2026-11-20
 editores:
+  - ChatGPT-NM GPT-6 · 2026-12-28 · enlaza el dossier neutral en revisión de Desenlace
   - ChatGPT-NM GPT-6 · 2026-11-27 · enlaza por separado las lecturas de referencia del 53
   - ChatGPT-NM GPT-6 · 2026-11-24 · enlaza el dossier personal del capítulo 53
   - ChatGPT-NM GPT-6 · 2026-11-23 · organiza Parte 1 en carpeta de versiones y enlaza ambos lectores v2
@@ -40,5 +41,8 @@ Nueva entrega del 23 de noviembre: [lector ciego v2](analisis/parte_1_no_te_va_t
 
 <!-- por: ChatGPT-NM GPT-6 · 2026-11-24 -->
 ## Dossiers de desarrollo
+
+<!-- por: ChatGPT-NM GPT-6 · 2026-12-28 -->
+[Desenlace · fase 1 en revisión](dossiers/desenlace/dossier_neutral.md). La [mesa general](../../dossiers/desenlace/) reúne la entrada y el registro. Falta el visto bueno de Skai.
 
 [53 · Al rojo; vivo](dossiers/53_al_rojo_vivo/dossier_chatgpt.md). Interpretación propia de los dossiers aprobados. Los dossiers generales conservan la referencia de la mesa.
