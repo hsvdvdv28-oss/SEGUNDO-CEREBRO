@@ -2,9 +2,10 @@
 autor: ChatGPT-NM GPT-6 (mesa [DP] con Skai)
 creado: 2026-12-28
 editores:
+  - ChatGPT-NM GPT-6 · 2026-12-28 · cierra la revisión de la mañana y del trato con Bobby
   - ChatGPT-NM GPT-6 · 2026-12-28 · integra las precisiones de Skai sobre Garma, la orilla, la camioneta y la certeza de Oscar
 estado: vigente
-pendiente: "Base de trabajo para la fase poética. Las soluciones de puesta en escena siguen abiertas a corrección."
+pendiente: ""
 ---
 
 # Desenlace
@@ -42,12 +43,16 @@ Liliana se acerca a Alejandro, el mismo que le pidió que confiara en él junto 
 
 ## Segundo bloque · El favor
 
-**A la salida del departamento.** Dinkus. La mañana empieza con Oscar saliendo de su departamento en Amado Requema. Con él se sale a la calle. Alguien lo llama de cerca, a su espalda. El sobresalto precede a cualquier identificación. Al volverse descubre a Alejandro, Alejandra y Alondra. A unos metros, una camioneta estacionada con el motor encendido. Reconocer a Alejandro y ver el vehículo le da una razón inmediata para buscar a los demás que pudieran acompañarlos.
+**A la salida del departamento.** Dinkus. Oscar sale de su departamento en Amado Requema. Se llega a la banqueta con él. Los chicos ya están a su espalda cuando lo saludan.
+
+> —Ey.
+
+Oscar se vuelve de golpe y por poco tira los tres cafés que sostiene Alejandro. Ve a Alejandra y a Alondra. Los tres se ven desvelados. Al desviar la mirada encuentra una camioneta estacionada, con el motor encendido, a unos metros de ellos.
 
 > —¿Quién más viene ahí?  
 > —La hermana de Ismael. Se quedó dormida.
 
-La respuesta es una posibilidad de puesta en escena. Liliana se queda fuera de la conversación. No se anticipa la espera de los chicos ni se ve cómo bajan. Si el intercambio se siente explicativo, basta dejar a Liliana fuera de cuadro. La camioneta sustituye al Tsuru durante el salto de la noche a la mañana.
+Liliana se queda en la camioneta. El lector se entera de la espera al mismo tiempo que Oscar. El vehículo sustituye al Tsuru durante el salto de la noche a la mañana.
 
 **Westties.** La víspera Oscar vio de lejos a Liliana y a Alejandra. Vuelve a haber dos muchachas delante de él, solo que la hermana está en la camioneta. La que no le suena se sostiene de la otra para descansar el talón. Las franjas blancas que dejaron las cuerdas en las muñecas, en contraste con la piel quemada, pueden bastar para que él se atreva a preguntar «¿Tú eres la novia de Ismael?». Alondra se lo confirma.
 
@@ -65,12 +70,11 @@ La objeción sirve dos veces. Aquí lo obliga a buscar qué podría hacer. Más 
 
 El favor cambia de manos. Ayer Oscar accedió por una desconocida en peligro. Ahora la tiene enfrente. Puede preguntarle cómo se llama antes de aceptar. Alondra todavía ignora que acaba de pedirle ayuda al que le dejó a Ismael el golpe que vio al besarlo. La ironía ya está completa aunque ninguno la comente.
 
-**JR.** Un blanco basta para llegar a la fiscalía. Oscar se queda parado en la entrada. Del saludo de Bobby puede sobrevivir lo que hace falta para moverlo.
+**JR.** Oscar se queda ensimismado en la puerta de la fiscalía. Bobby lo devuelve al presente, lo jala unos pasos a un lado de la entrada y baja la voz. Le recuerda cómo lo encontró ayer detrás del edificio. Desde aquí se alternan el recuerdo del trato y la conversación de hoy.
 
-> —¿Vas a pasar, JR?  
-> —Buenos días para ti también, Bobby.
+Ayer Oscar ensayaba una denuncia anónima fingiendo la voz de una anciana. Bobby lo sorprendió antes de que marcara. Le lleva dos años y es hijo del fiscal. Oscar le ofreció la ubicación que le había pasado Ismael para encontrar al supuesto líder de la MEDA. Bobby podía atribuirse el dato y quedar bien con su padre, con miras a un ascenso. A cambio, Oscar necesitaba que acudieran cuanto antes a sacar a una muchacha y que le permitieran acompañarlos aunque solo pudiera observar. Las preguntas acerca de quién le dio el dato y cómo sabía a quién iban a encontrar se quedaron para después.
 
-El hijo del jefe le lleva dos años. La alegría que le molesta a Oscar es genuina. A Bobby le interesa contarle qué dijo su papá de él después del operativo. Así se recupera el paso que faltaba entre la ubicación que dio Ismael y la llegada de los agentes. Oscar había pensado en llamar de forma anónima fingiendo la voz de una anciana. Terminó dándole el dato a Bobby, que vio la oportunidad de lucirse con su padre y subir en la fiscalía. El chiste está en que la anciana llegó a parecerle una opción. No se escenifica la llamada descartada.
+Hoy Bobby ya cumplió su parte. Detuvieron a Leo, alias Sol, y su padre le reconoce el mérito. Oscar responde a regañadientes que le dieron la ubicación y que la muchacha salió bien. Bobby insiste en averiguar por qué llega tan tenso. Cuando se pone más odioso y le pregunta por el otro muchacho que detuvieron, Oscar corta la conversación y entra directamente. El nombre de Ismael y la relación entre ambos quedan fuera de las respuestas. Oscar tiene prisa por hablar con el fiscal.
 
 **La oportunidad.** Mientras espera al jefe, Oscar se sirve agua junto a recepción para oír cuándo llega. En cuanto lo oye, deja de servirse. Ahí termina la espera del borrador. La primera misión de campo le da una manera de pedir lo siguiente.
 
@@ -106,22 +110,22 @@ El cambio de volumen permite oír a cuál de las dos preguntas está respondiend
 
 **Alejandro** impidió que volvieran por Ismael y es quien se atreve a prometer que lo sacarán. **Liliana** aceptó irse y todavía le exige una salida. **Alejandra** quería cruzar la cerca. Aquí pone a trabajar a quien ya les abrió el paso una vez. **Alondra** fue enviada por ayuda y llega a pedirla para el que la mandó. **La Abuja** puede quitarles de encima un helicóptero y se encuentra con un límite al oír el nombre de una fiscalía.
 
-**Oscar** no quería entrar a ese trabajo y ahora pide una responsabilidad por primera vez. Puede seguir resentido con Alejandro y cumplirle el encargo. **Bobby** le hizo un favor a un compañero y espera cobrar el mérito ante su padre. **Ismael** consiguió sacar a Alondra enviándola lejos de él. Para conseguir su propia salida tiene que pedir que alguien se acerque.
+**Oscar** no quería entrar a ese trabajo y ahora pide una responsabilidad por primera vez. Puede seguir resentido con Alejandro y cumplirle el encargo. **Bobby** ya recibió el reconocimiento de su padre y ahora quiere que Oscar cumpla con las respuestas que le quedó a deber. **Ismael** consiguió sacar a Alondra enviándola lejos de él. Para conseguir su propia salida tiene que pedir que alguien se acerque.
 
 ## Ambigüedades y oficio
 
 Quedan abiertos el alcance de la influencia de Héctor, la facilidad con que circula información de la fiscalía hacia el oeste y qué va a poder hacer Leo después de amenazarlos. El operativo le sigue atribuyendo a Leo la jefatura con el alias de Sol. Su nombre real queda para el epílogo.
 
-Se conserva el pique entre los apodos y una espera que permita oír al jefe. Salen la identidad censurada, la descarga de la puerta, la resaca, el pelotazo, las sucesivas visitas al garrafón y los comentarios del narrador sobre la dignidad de JR. Las réplicas propuestas fijan qué obtiene cada personaje. La redacción queda abierta.
+El apodo de JR se conserva. El chiste de la anciana nace del encuentro de la víspera. Salen la identidad censurada, la descarga de la puerta, la resaca, el pelotazo, las sucesivas visitas al garrafón y los comentarios del narrador sobre la dignidad de JR. Las réplicas propuestas fijan qué obtiene cada personaje. La redacción queda abierta.
 
 ## Discrepancias cerradas por Skai
 
 **La certeza de Oscar.** Ver a los demás movilizados por Ismael puede reforzarla, sobre todo encontrar ahí a Alejandro. El mismo que contribuyó a llevárselo por la fuerza está esperando fuera de su casa para pedirle un favor. Se elimina el intercambio sobre quién dio la orden. Sin confesión, deducción verbalizada ni explicación del narrador. La certeza que ya figura en el prólogo se sostiene.
 
-**La mañana.** Liliana propone el acercamiento desde la noche. Al salir Oscar solo lo abordan Alejandro, Alejandra y Alondra. Se descarta el inicio desde la camioneta y la mirada de Oscar a Liliana a mitad de la frase. Se conserva la posibilidad de que esté dormida.
+**La mañana.** Liliana propone el acercamiento desde la noche. Al salir Oscar solo lo abordan Alejandro, Alejandra y Alondra. Se descarta el inicio desde la camioneta y la mirada de Oscar a Liliana a mitad de la frase. Alejandra o Alondra confirman que Liliana se quedó dormida en la camioneta.
 
 **Garma y la orilla.** Las patrullas se acercan desde el sureste. El desvío es una posibilidad. La Abuja dispara en primer término con sus hombres detrás, las camionetas atravesadas y el grito indicado por Skai. El frenazo reciente se deduce de la disposición de los vehículos.
 
 ## Decisiones de trabajo
 
-La llamada mantiene al destinatario del prólogo. Oscar le recuerda el abogado a Ismael e Ismael pide avisar a Héctor. La identidad del informante de la orilla y el origen del domicilio no están fijados en el manuscrito. Las propuestas de arriba son opcionales. Tampoco hace falta explicar quién llevó la camioneta durante la noche. Al amanecer está detenida y Alejandro ya se bajó.
+La llamada mantiene al destinatario del prólogo. Oscar le recuerda el abogado a Ismael e Ismael pide avisar a Héctor. La pregunta final de Bobby por el otro detenido es una elección de desarrollo que Skai dejó abierta. La identidad del informante de la orilla y el origen del domicilio no están fijados en el manuscrito. Las propuestas de arriba son opcionales. Tampoco hace falta explicar quién llevó la camioneta durante la noche. Al amanecer está detenida y Alejandro ya se bajó.

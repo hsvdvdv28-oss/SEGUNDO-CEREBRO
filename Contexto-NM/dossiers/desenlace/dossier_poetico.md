@@ -1,9 +1,10 @@
 ---
 autor: ChatGPT-NM GPT-6 (mesa [DP] con Skai)
 creado: 2026-12-28
-editores: []
-estado: en revisión
-pendiente: "Revisión de Skai, en especial el paso de Alondra y Alejandra, el chiflido y la entrega del recado por su nombre."
+editores:
+  - ChatGPT-NM GPT-6 · 2026-12-28 · incorpora el saludo, los cafés y el recuerdo del favor en la puerta de la fiscalía
+estado: vigente
+pendiente: ""
 ---
 
 # Desenlace
@@ -39,14 +40,16 @@ Detrás de él, los hombres de San Ordel y las camionetas atravesadas a orillas 
 
 ## Mañana del 15 · El favor
 
-**El sobresalto.** Dinkus. Oscar sale de su departamento en Amado Requema. Se le sigue hasta la calle sin delatar a los que esperan. Un chiflido a su espalda, demasiado cerca. Se vuelve de golpe. Alejandro. Alcanza a ver a las dos muchachas y, unos metros más allá, la camioneta estacionada con el motor encendido.
+**El sobresalto.** Dinkus. Oscar sale de su departamento en Amado Requema. El lector lo acompaña hasta la calle y oye el saludo cuando él lo oye.
 
-En «Nada es lo que parece», Alejandro chifló y los hombres sacaron a Oscar atado de una unidad. Ahora es Oscar quien se vuelve a buscar qué más puede salir de la camioneta. El lector conoce la relación entre el chiflido y aquella puerta. Oscar tiene de sobra con reconocer a Alejandro. No hace falta atribuirle el recuerdo exacto de un sonido que quizá no distinguió desde dentro.
+> —Ey.
+
+Oscar se vuelve de golpe. Lo primero que casi se lleva por delante son los tres cafés que Alejandro sostiene. Con él están Alejandra y Alondra, tan desveladas como él. A unos metros está la camioneta encendida, estacionada junto a la banqueta.
 
 > —¿Quién más viene ahí?  
-> —Lili. Se quedó dormida.
+> —La hermana de Ismael. Se quedó dormida.
 
-Puede contestar Alejandra. Si la mirada ya resuelve la aprensión de Oscar, se puede omitir el intercambio. En ambos casos Liliana queda fuera de la conversación. Cuando más tarde Oscar le reproche a Alejandro lo del secuestro, ya se habrá visto el efecto que le hizo encontrarlo en su casa.
+Antes de saber por qué lo buscan, Oscar ya se asomó a ver a quién más trajo Alejandro. Más tarde, cuando le eche en cara el secuestro, se habrá visto qué efecto le hizo encontrarlo otra vez junto a una camioneta. La presencia del propio Alejandro entre los que se desvelaron por sacar a Ismael carga con parte de la certeza que Oscar se reserva.
 
 **La novia.** Oscar sabe el nombre de la hermana y ayer se la señalaron de lejos. Conoce a Alejandra de vista. La otra chica tiene los brazos quemados por el sol salvo por las vueltas blancas en las muñecas. Puede verlas cuando ella se agarra de Alejandra. Le pregunta si es la novia de Ismael. Dejar que se entere de que la encontraron antes de que le pidan nada.
 
@@ -66,14 +69,18 @@ Alejandro encuentra por dónde meter su encargo. Si Oscar va a hablar con él, q
 
 Alondra lleva la réplica. Que el movimiento de Alejandra quede en la acotación, sin una pausa para que se miren o se agradezcan nada. Oscar puede preguntarle el nombre a Alondra. Esta vez, al aceptar, sabe para quién lo hace.
 
-**En la entrada de la fiscalía.** Un blanco. El que acaba de decir que sí se queda parado sin poder entrar. Bobby lo devuelve al presente.
+**En la entrada de la fiscalía.** Oscar, que acaba de decir que sí, se queda inmóvil en la puerta. Bobby lo saca de su ensimismamiento, lo jala unos pasos a un lado y le habla en voz baja. El recuerdo arranca de una burla privada, reconocible para los dos. Ayer lo encontró detrás de la fiscalía ensayando una denuncia anónima con voz de viejita.
 
-> —¿Vas a pasar, JR?  
-> —Buenos días para ti también, Bobby.
+En el recuerdo es Oscar quien tiene que detener a Bobby antes de que se vaya. El hijo del fiscal le lleva dos años y quiere subir de puesto. Oscar le ofrece el crédito por la ubicación que le dio Ismael. Si los agentes encuentran ahí al supuesto líder de la MEDA, Bobby queda bien con su padre. A Oscar le urge que saquen a la muchacha y que lo dejen ir, aunque sea de observador. Bobby pregunta cómo lo sabe. Oscar lo deja para luego.
 
-Bobby le lleva dos años y es hijo del jefe. Tiene ganas de contarle lo que dijo su padre al enterarse de quién había conseguido la ubicación del supuesto líder de la MEDA. Lo que le interesa de esa felicitación es hasta dónde puede llevarlo dentro de la fiscalía. Oscar le había pasado la ubicación que obtuvo de Ismael. Antes de pensar en Bobby había considerado hacer una llamada anónima fingiendo voz de viejita. Ver al hijo tan contento con el resultado es un buen momento para que Oscar se acuerde de su primera opción.
+> —Luego te digo.  
+> —Ya es luego, JR.
 
-**La primera vez.** Oscar espera junto al garrafón para alcanzar a oír al jefe cuando llegue. Deja a medias el vaso. Ayer lo dejaron ir a observar. Hoy pide que le permitan leerle los derechos a uno de los detenidos por primera vez. Si el jefe pregunta a cuál, Oscar elige al muchacho que estaba con Leo. El jefe acepta. Nada obliga a explicar en ese momento qué sabe Oscar de uno y otro.
+La pregunta de ayer termina de hacerse hoy. El hijo consiguió que su padre lo tomara en cuenta. También cumplió lo que Oscar le pidió. Ahora quiere saber de dónde salió el dato y por qué, después de la detención de Sol y de saber a salvo a la muchacha, Oscar sigue así, parado en la puerta. Oscar le concede a regañadientes parte de las respuestas. Bobby se acerca más y le pregunta si conoce al otro detenido. Oscar regresa a la puerta y entra. Se corta antes de que confirme el vínculo o revele quién le dio la ubicación.
+
+El café puede recorrer parte de ese trayecto en una de las versiones. Alejandro se lo ofrece a Oscar después del reproche por el secuestro. Oscar lo acepta y acaba dejándoselo a Bobby en la mano para poder pasar.
+
+**La primera vez.** Oscar espera al fiscal en recepción. En una variante se sirve agua y deja el vaso a medias en cuanto lo oye. Ayer lo dejaron ir a observar. Hoy pide que le permitan leerle los derechos a uno de los detenidos por primera vez. Si el jefe pregunta a cuál, Oscar elige al muchacho que estaba con Leo. El jefe acepta. Nada obliga a explicar en ese momento qué sabe Oscar de uno y otro.
 
 **Lo que se oyó en la celda.** Recoger la lectura ya en marcha. La pregunta formal por la persona a quien deben avisar del arresto abre el breve espacio que el prólogo dejó en voz baja.
 
@@ -104,11 +111,13 @@ Corte. El resto de los datos, los tres años, la llegada de Héctor y la salida 
 - **Liliana** aceptó irse y encuentra a quién acudir. La mañana puede prescindir de su intervención gracias a lo que hizo la noche anterior.
 - **Alejandro** evitó que Alejandra regresara por Ismael. Ahora tiene que confiar la promesa de sacarlo al muchacho al que hizo llevar por la fuerza.
 - **Alejandra** pide entrar en un asunto que Oscar se reserva para su amigo, acepta quedarse fuera de esa conversación y acompaña a Alondra a intervenir. **Alondra** le pide ayuda al hombre que le dejó a Ismael el golpe que la preocupó al besarlo. Sigue sin saberlo.
-- **La Abuja** hace retirarse al helicóptero y vacila ante el nombre de una fiscalía. **Bobby** hizo un favor que espera que le convenga. **Oscar** no quería ese trabajo que fue idea de su padre y ahora pide que lo dejen ejercer una responsabilidad nueva. **Ismael** por fin puede elegir a quién avisar y escoge al padre del que huyó.
+- **La Abuja** hace retirarse al helicóptero y vacila ante el nombre de una fiscalía. **Bobby** consiguió lo que esperaba del favor y todavía quiere que le rindan cuentas. **Oscar** no quería ese trabajo que fue idea de su padre y ahora pide que lo dejen ejercer una responsabilidad nueva. **Ismael** por fin puede elegir a quién avisar y escoge al padre del que huyó.
 - La certeza de Oscar queda implícita. El peso de Alejandro en la movilización se ve al reconocerlo y al oír lo que está dispuesto a prometer. Se conservan las incógnitas sobre la circulación de información entre la fiscalía y el puerto, el alcance de Héctor y la amenaza de Leo. El nombre real de Leo queda reservado.
 
-## Decisiones de la mesa para revisión
+## Cierre de la mesa
 
-El chiflido, la pregunta por la camioneta, el paso compartido y el uso del nombre de Alondra en la celda son propuestas de esta fase. Se prefiere la pregunta por la camioneta a mostrar antes a los chicos bajando. Se puede suprimir si basta la reacción de Oscar. El listado de agentes de «HADO» no da la dirección de Oscar en el pasaje visible. Si se requiere justificar el domicilio, una posibilidad es que Alejandro viera su identificación al tener en las manos las cosas que le devolvieron.
+<!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> Skai sustituyó el chiflido por «Ey», precisó los tres cafés y dejó la pregunta por la camioneta con su respuesta. Oscar se vuelve y Alejandro sostiene los vasos. El paso de Alondra y Alejandra y el uso del nombre en el recado se conservan como recursos de la primera versión. La segunda explora el recorrido del café. El detalle de quién dio la dirección del departamento queda fuera de ambas.
 
-Se dejan fuera la explicación de la lectura de Faustina en boca de los personajes, el anuncio del destino de las patrullas, el regreso a las bodegas en plena persecución y la segunda representación de la salida bajo fianza. El deseo de Bobby de quedar bien con su padre cae entre el rechazo de Oscar a un trabajo que eligió el suyo y la decisión de Ismael de volver a buscar a Héctor. La semejanza queda al alcance del lector.
+Skai pidió que el encuentro con Bobby tuviera una consecuencia y que el trato pudiera verse en el recuerdo. Dejó a criterio del desarrollo mencionar al otro detenido. En ambas versiones, esa pregunta interrumpe la conversación. La insistencia del hijo del fiscal por obtener el reconocimiento de su padre queda entre el rechazo de Oscar al trabajo que eligió el suyo y la decisión de Ismael de volver a buscar a Héctor.
+
+Se dejan fuera la explicación de la lectura de Faustina en boca de los personajes, la confirmación del destino de las patrullas, el regreso a las bodegas durante la persecución y la segunda representación de la salida bajo fianza. El prólogo conserva la respuesta «A mi padre».

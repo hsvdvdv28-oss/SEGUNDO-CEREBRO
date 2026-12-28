@@ -2,6 +2,7 @@
 autor: ChatGPT GPT-6
 creado: 2026-11-20
 editores:
+  - ChatGPT-NM GPT-6 · 2026-12-28 · actualiza ambos enlaces de Desenlace al cierre de la mesa
   - ChatGPT-NM GPT-6 · 2026-12-28 · añade el dossier poético en revisión de Desenlace
   - ChatGPT-NM GPT-6 · 2026-12-28 · actualiza la referencia neutral de Desenlace
   - ChatGPT-NM GPT-6 · 2026-12-28 · enlaza el dossier neutral en revisión de Desenlace
@@ -45,9 +46,9 @@ Nueva entrega del 23 de noviembre: [lector ciego v2](analisis/parte_1_no_te_va_t
 ## Dossiers de desarrollo
 
 <!-- por: ChatGPT-NM GPT-6 · 2026-12-28 -->
-[Desenlace · neutral corregido](dossiers/desenlace/dossier_neutral.md). La [mesa general](../../dossiers/desenlace/) reúne la entrada y el registro. Base con las correcciones de Skai para la fase poética.
+[Desenlace · neutral corregido](dossiers/desenlace/dossier_neutral.md). La [mesa general](../../dossiers/desenlace/) reúne la entrada y el registro. Incluye las precisiones de la mañana y del trato con Bobby.
 
 <!-- por: ChatGPT-NM GPT-6 · 2026-12-28 -->
-[Desenlace · poético en revisión](dossiers/desenlace/dossier_poetico.md). El paso compartido y el nombre en el recado están propuestos para la revisión de Skai.
+[Desenlace · poético](dossiers/desenlace/dossier_poetico.md). Revisión cerrada. Incluye el cruce del recuerdo con la conversación privada en la puerta.
 
 [53 · Al rojo; vivo](dossiers/53_al_rojo_vivo/dossier_chatgpt.md). Interpretación propia de los dossiers aprobados. Los dossiers generales conservan la referencia de la mesa.

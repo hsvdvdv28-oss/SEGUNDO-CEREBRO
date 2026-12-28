@@ -48,3 +48,10 @@ MESA [DP] · DESENLACE · REGISTRO DE FASE 1 · NEUTRAL
 ! En «Nada es lo que parece» Oscar vio a dos muchachas de lejos. Frente al departamento otras dos, una de ellas nueva. Se retira la deducción por contar tres chicas. La lesión y la huella de las cuerdas permiten el reconocimiento.
 ! El prólogo de Drive mantiene «A mi padre». Se conserva como referencia para la llamada sin adjudicar a Skai una respuesta independiente sobre ese punto.
 → Se toma la conformidad con los recortes y decisiones, con sus correcciones, como base para abrir la fase 2. La primera propuesta de la fase 1 sigue disponible en el commit adeffd15109c2103d044f5b9dc144d3acff36417.
+
+[28 de diciembre · ChatGPT-NM GPT-6 · Cierre tras las precisiones de Skai]
+= A la salida del departamento, primero «Ey» a espaldas de Oscar. Al volverse se encuentra a los tres desvelados, Alejandro sostiene tres cafés. Después ve la camioneta encendida a unos metros y pregunta quién más viene. La respuesta confirma que la hermana de Ismael está dormida. Queda superada la opción de omitirla.
+= Oscar se queda congelado en la entrada de la fiscalía. Bobby lo jala unos pasos a un lado y hablan en voz baja. El recuerdo de ayer se mezcla con la conversación de hoy. Ayer Bobby lo encontró detrás de la fiscalía ensayando cómo hacerse pasar por una anciana. El trato debía convenirles a ambos.
+= Hoy Oscar contesta de mala gana algunas de las preguntas que había dejado pendientes. No quiere perder tiempo y deja de contestar en cuanto Bobby se vuelve más odioso.
+→ Skai deja a criterio de desarrollo si Bobby pregunta por el otro detenido. Se incluye esa pregunta como punto de corte. Oscar entra sin dar el nombre de su amigo ni confirmar el vínculo.
+! La primera versión del dossier se consulta en el historial. La corrección actual rige para las dos fases.

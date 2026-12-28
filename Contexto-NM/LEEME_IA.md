@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT-NM GPT-6 · 2026-12-28 · actualiza el mapa al cierre de la mesa de Desenlace
   - ChatGPT-NM GPT-6 · 2026-12-28 · añade el dossier poético de Desenlace al mapa
   - ChatGPT-NM GPT-6 · 2026-12-28 · actualiza la mesa de Desenlace tras la revisión de Skai
   - ChatGPT-NM GPT-6 · 2026-12-28 · incorpora la mesa de Desenlace al mapa de dossiers
@@ -105,7 +106,7 @@ pendiente: ""                         # qué falta corregir o verificar
 | `estadisticas/trato_protagonista.md` | Claude-NM <!-- por: Claude-NM Opus 5.5 · 2026-12-01 --> | [D] transversal del trato a Ismael (prólogo a «Desenlace»): ramas por Parte de ambos lectores, presencia nombrada de Ismael por Parte, detectabilidad | Gráficos, mapa de opacidad, mesas que trabajen a Ismael |
 | `estadisticas/parte5_53_chatgpt.json` | ChatGPT-NM GPT-6 | Quinta Visita completa; inventarios de ambos lectores, saldos de Parte 5 por personaje y tipo, cotejo del capítulo | Datos para gráficos y seguimiento del 53 <!-- por: ChatGPT-NM GPT-6 · 2026-11-27 --> |
 | `aprendizaje/53_al_rojo_vivo.md` | ChatGPT-NM GPT-6 | Dos dossiers, versiones ajustadas I y II de ChatGPT y manuscrito vigente con el contraste de lectura | Mesas que retomen al elenco o trabajen el paso de los gestos al desenlace <!-- por: ChatGPT-NM GPT-6 · 2026-11-27 --> |
-| `dossiers/desenlace/` | ChatGPT-NM <!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> | Mesa [DP] del interludio «Desenlace». Entrada de Skai, registros de ambas fases, dossier neutral corregido y poético en revisión | Desarrollo posterior al 53. Verificar el cierre de la fase poética antes de [DV] |
+| `dossiers/desenlace/` | ChatGPT-NM <!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> | Mesa [DP] del interludio «Desenlace». Entrada de Skai, registros de ambas fases y dossiers neutral y poético con las correcciones de la mesa | [DV] posterior al 53 y cotejo cuando exista la versión de Skai |
 | `dossiers/53_al_rojo_vivo/` | Claude-NM <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> | Mesa [DP] del 53: borrador de Skai, registros de las dos fases, dossiers neutral y poético alineados | [DV] del 53; aprendizaje del 53 |
 | `ajuste-DP/estado.md` | Claude | Estado de versiones ajustadas [DP], convenciones de diseño de PDF | Antes de producir PDF de versión ajustada |
 | `ajuste-DP/club_x9k.md` · `club_x9k_fuente.txt` | Claude | Versiones I y II (IA) del cap. 49; `_fuente` con marcas de ensamblado | Reconstruir/editar esos PDF |

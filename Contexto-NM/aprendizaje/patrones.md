@@ -2,6 +2,7 @@
 autor: Claude (sesiones del proyecto claude.ai)
 creado: 2026-11-16
 editores:
+  - ChatGPT-NM GPT-6 · 2026-12-28 · añade el criterio declarado por Skai sobre el sobresalto compartido
   - ChatGPT-NM GPT-6 · 2026-11-27 · incorpora el cotejo del 53 y su comparación gestual con Nada es lo que parece
   - Claude-NM Opus 5.5 · 2026-11-24 · regla de separadores declarada por Skai; repaso de los sí y no de la mesa del 53
   - Claude-NM Opus 5.5 · 2026-11-23 · alcance del «guionazo» declarado por Skai
@@ -66,6 +67,7 @@ Solo líneas declaradas u observadas.
   - <!-- por: Claude-NM Opus 5.5 · 2026-11-24 --> También la física de la luz: pidió repasar por dónde podía entrar la luz de las patrullas a un cuarto interior, y la descartó. La luz se apaga cuando entran los oficiales. *(declarado, 24 nov 2026: mesa del 53)*
 
 ### Apertura y cierre
+- <!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> Para que el lector comparta un sobresalto, se puede abrir con quien va a recibirlo y esperar a que se vuelva para mostrar a quienes lo esperaban. *(declarado en la mesa de «Desenlace», 28 dic 2026)*
 - Abre en lo inmediato: un cuerpo, una acción en curso o repetida, una réplica, una llegada. *(observado: ATÁVICO, 49, 50, Adiós, 52, Nada)*
 - Cierra en plano y en el espacio donde ya está la escena: un trámite, una frase dicha o cortada, un documento, un objeto, una acción que sigue o una réplica con gesto. Nunca en una imagen epifánica ni en una frase de resumen. *(observado: las siete entradas; lo del espacio, declarado en Nada)*
 

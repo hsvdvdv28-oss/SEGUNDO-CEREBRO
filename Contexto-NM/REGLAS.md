@@ -2,6 +2,7 @@
 autor: Skai (redactado por Claude Opus 5.5)
 creado: 2026-11-18
 editores:
+  - ChatGPT-NM GPT-6 · 2026-12-28 · recoge el criterio de Skai sobre el encuentro secundario en Desenlace
   - Claude-NM Opus 5.5 · 2026-11-24 · [DV]: repaso del manuscrito para continuidad antes de las rondas
   - Claude-DS Opus 5.5 · 2026-11-24 · el núcleo pasa a la raíz; el alcance remite a la tabla de claves
   - Gemini · 2026-11-24 · corrige formato Markdown en sección de dossiers
@@ -216,6 +217,7 @@ En `[D]`, organiza por separado el archivo y las versiones de cada lector, dentr
 - Las etiquetas viven solo en los archivos del repo y en la conversación; **nunca** dentro de los entregables para Skai (PDF, dossiers, versiones ajustadas, análisis entregados).
 
 ## Escritura y técnica de Skai
+- <!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> En la mesa de «Desenlace», para dar una función a una intervención secundaria que le parecía de relleno, Skai pidió entrelazar una conversación privada con el recuerdo del favor que la motivó. Las preguntas pendientes de la víspera vuelven cuando uno de los dos ya cumplió su parte. Recurso de esta mesa.
 - Algunos detalles deben quedar para la interpretación del lector atento: difíciles de notar y nunca explícitos.
 - Como recurso de título, usa el nombre del establecimiento donde ocurre el capítulo, como en «Club X9K».
 - Acepta sacrificar un poco el realismo (por ejemplo, la hora del atardecer) cuando una escena necesita cierta luz o imagen.
