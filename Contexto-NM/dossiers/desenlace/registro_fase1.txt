@@ -35,3 +35,16 @@ MESA [DP] · DESENLACE · REGISTRO DE FASE 1 · NEUTRAL
 ? ¿El abogado motiva que Ismael pida llamar a Héctor, como en el prólogo, o se cambia el destinatario al abogado?
 → Propuesta de trabajo para revisión. El recado prueba que Alondra llegó hasta Oscar. La réplica sobre la visita a su casa le contesta a Ismael sin recapitular el rescate. Se mantiene por ahora la llamada a Héctor.
 ? Fase 1 abierta. La propuesta de dossier neutral espera correcciones o aprobación de Skai. No hay dossier poético ni versiones ajustadas todavía.
+
+[28 de diciembre · Revisión de Skai y paso de la base neutral a la mesa poética]
+= Skai da por buenos de momento los recortes y las decisiones e introduce precisiones. La fase neutral ya estaba abierta. Se conservan como propuestas las variantes de detalle.
+= La certeza de Oscar respecto del liderazgo se mantiene implícita. La movilización de los chicos, en especial la presencia de Alejandro, puede reforzarla.
+− Fuera el diálogo sobre quién dio la orden y toda confirmación expresa. Tampoco se le atribuye una deducción en la voz narrativa.
++ Sirenas de patrullas que se acercan por el sureste de Garma. El caos podría retenerlas u obligarlas a desviarse. No se muestra su destino.
++ En la orilla, plano casi cinematográfico. La Abuja dispara con los hombres detrás y las camionetas atravesadas como tras frenar de golpe. Grito de Skai «Orenles! Hijos de la chingada!». En el dossier se regularizan los signos y la tilde.
+= Liliana toma la iniciativa de acercarse a Alejandro. Lectura de continuidad de la mesa, le propone buscar al amigo de su hermano. Al día siguiente no participa en el abordaje. Es probable que siga dormida en la camioneta.
+= Abrir con Oscar saliendo del departamento. Los chicos lo asustan por la espalda y al volverse ve la camioneta estacionada con el motor encendido a unos metros.
+→ Se prefiere que la pregunta de Oscar por quién más viene revele la presencia de Liliana después del susto. Si sobra, se deja sin mencionar. Se retira la mirada a Liliana que motivaba su reserva.
+! En «Nada es lo que parece» Oscar vio a dos muchachas de lejos. Frente al departamento otras dos, una de ellas nueva. Se retira la deducción por contar tres chicas. La lesión y la huella de las cuerdas permiten el reconocimiento.
+! El prólogo de Drive mantiene «A mi padre». Se conserva como referencia para la llamada sin adjudicar a Skai una respuesta independiente sobre ese punto.
+→ Se toma la conformidad con los recortes y decisiones, con sus correcciones, como base para abrir la fase 2. La primera propuesta de la fase 1 sigue disponible en el commit adeffd15109c2103d044f5b9dc144d3acff36417.

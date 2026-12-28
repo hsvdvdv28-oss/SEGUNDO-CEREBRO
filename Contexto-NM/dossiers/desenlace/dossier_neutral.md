@@ -1,14 +1,15 @@
 ---
 autor: ChatGPT-NM GPT-6 (mesa [DP] con Skai)
 creado: 2026-12-28
-editores: []
-estado: en revisión
-pendiente: "Primera propuesta neutral. Falta la revisión de Skai."
+editores:
+  - ChatGPT-NM GPT-6 · 2026-12-28 · integra las precisiones de Skai sobre Garma, la orilla, la camioneta y la certeza de Oscar
+estado: vigente
+pendiente: "Base de trabajo para la fase poética. Las soluciones de puesta en escena siguen abiertas a corrección."
 ---
 
 # Desenlace
 
-*Interludio posterior al capítulo 53, «ISMAEL · 5ᵗᵃ Visita · Al rojo; vivo». Dossier neutral en revisión. Noche del 14 y mañana del 15 de septiembre de 2020.*
+*Interludio posterior al capítulo 53, «ISMAEL · 5ᵗᵃ Visita · Al rojo; vivo». Dossier neutral con las correcciones de Skai. Noche del 14 y mañana del 15 de septiembre de 2020.*
 
 ## Función
 
@@ -20,6 +21,8 @@ El prólogo ya contó quién sacó a Ismael. Quedó fuera la parte en que su nov
 
 **En marcha.** El Tsuru blanco viene sin luces. La primera dificultad cabe entre los asientos delanteros. Alejandro intenta marcar mientras toma las curvas y Alejandra le quita el celular. Atrás, el pie que Alondra intenta mantener en alto le da a Liliana algo que hacer mientras pregunta por su hermano. Nadie en ese auto vio la detención.
 
+**Las patrullas.** Se oyen más cerca, por el sureste de Garma. A Alejandro le preocupa que les salgan al paso. También cuenta con que los enfrentamientos de aquel lado las retrasen o las obliguen a desviarse. Desde el Tsuru no se comprueba qué hicieron. Cuando llega a distinguirse el helicóptero por un costado, ya cuesta separar las sirenas del ruido de las aspas.
+
 **La llamada.** La Abuja ya anda fuera del almacén. A la primera mención del helicóptero les corta el regreso a las bodegas. Que se acerquen a la orilla de Sairán. Basta el desvío que Alejandro tiene que tomar. Del trayecto anterior se conservan las curvas y la dificultad de marcar. Se prescinde del rodeo por Nueva Luria que traía el PDF.
 
 **El alcance.** Hasta ahora han oído el helicóptero detrás. A la altura del agua ya lo tienen al lado. Se puede terminar la llamada con un malentendido que dura lo que tarda en cambiar la mirada.
@@ -27,23 +30,34 @@ El prólogo ya contó quién sacó a Ismael. Quedó fuera la parte en que su nov
 > —¿Ya nos ve?  
 > —A ustedes todavía no.
 
-Un blanco. La Abuja tiene a la vista el helicóptero. Dispara. Empieza a salir humo y el aparato se retira. Solo entonces termina de llegar el Tsuru hasta donde están los hombres de San Ordel. La respuesta se completa al verlo disparar. Se sigue el mismo instante desde la orilla.
+Un blanco. La Abuja ya está disparando.
+
+> —¡Órenles! ¡Hijos de la chingada!
+
+A su espalda están los hombres de San Ordel. Las camionetas quedaron atravesadas a la orilla de la laguna, como si cada cual hubiera frenado donde le dio tiempo. El lector descubre al mismo tiempo desde dónde les tiran y por qué la Abuja podía ver el helicóptero desde antes de divisar su propio Tsuru. El aparato empieza a humear y se retira. El auto termina de recorrer la distancia que le falta hasta los hombres. Las camionetas se ven como quedaron. Se omite su llegada.
 
 **El que falta.** Entre los hombres de San Ordel ya viene circulando el aviso de a quiénes se llevaron y adónde. Es la vía propuesta para que la noticia llegue desde fuera del Tsuru. Al bajar, Liliana quiere saber si a su hermano lo pueden sacar. La dificultad para la Abuja tiene nombre, Amado Requema. En «HADO» ya se vio qué tan distinta suerte corrían ahí los detenidos según de dónde vinieran. A la Abuja le basta reconocer la fiscalía.
 
-Que sea Liliana la que encuentre a quién recurrir. En el puerto fue ella quien quiso quedarse a esperar que volviera Alo. De ahí conoce al muchacho que golpeó a Ismael. Puede cerrar la noche preguntando «¿Y el amigo de mi hermano?».
+Liliana se acerca a Alejandro, el mismo que le pidió que confiara en él junto a la cerca. Es ella quien propone buscar al amigo de su hermano. En el puerto lo vio golpear a Ismael. Puede cerrar la noche con «¿Y si vamos con su amigo?». El nombre de Oscar y el plan para la mañana pueden esperar.
 
 ## Segundo bloque · El favor
 
-**A la salida del departamento.** Dinkus para la mañana. Oscar sale en Amado Requema y se encuentra a los cuatro esperándolo. La víspera le tuvieron que señalar a Liliana entre dos muchachas. Ahora hay una tercera. Cuando ella se apoya para descansar el talón, él alcanza a verle en la muñeca la franja que el sol dejó en blanco. Oscar puede preguntarle directamente si es la novia de Ismael. Ella misma le confirma que salió.
+**A la salida del departamento.** Dinkus. La mañana empieza con Oscar saliendo de su departamento en Amado Requema. Con él se sale a la calle. Alguien lo llama de cerca, a su espalda. El sobresalto precede a cualquier identificación. Al volverse descubre a Alejandro, Alejandra y Alondra. A unos metros, una camioneta estacionada con el motor encendido. Reconocer a Alejandro y ver el vehículo le da una razón inmediata para buscar a los demás que pudieran acompañarlos.
+
+> —¿Quién más viene ahí?  
+> —La hermana de Ismael. Se quedó dormida.
+
+La respuesta es una posibilidad de puesta en escena. Liliana se queda fuera de la conversación. No se anticipa la espera de los chicos ni se ve cómo bajan. Si el intercambio se siente explicativo, basta dejar a Liliana fuera de cuadro. La camioneta sustituye al Tsuru durante el salto de la noche a la mañana.
+
+**Westties.** La víspera Oscar vio de lejos a Liliana y a Alejandra. Vuelve a haber dos muchachas delante de él, solo que la hermana está en la camioneta. La que no le suena se sostiene de la otra para descansar el talón. Las franjas blancas que dejaron las cuerdas en las muñecas, en contraste con la piel quemada, pueden bastar para que él se atreva a preguntar «¿Tú eres la novia de Ismael?». Alondra se lo confirma.
 
 **Lo que casi dice.** Alejandra toma la palabra. Oscar ya se lo explicó a Ismael, lleva tres meses ahí y no tiene mando. Ella tiene un argumento bastante mejor que insistir.
 
 > —Ayer tampoco podías.
 
-La objeción sirve dos veces. Aquí lo obliga a buscar qué podría hacer. Más tarde, Bobby aclara cómo pudo hacerlo ayer. «Lo único que podría ayudarle…». La propuesta es que vea a Liliana y se calle. Si le preguntan qué, tiene que decírselo a él. Oscar sabe lo que pasó en esa familia. La presencia de la hermana le da un motivo inmediato para medirse.
+La objeción sirve dos veces. Aquí lo obliga a buscar qué podría hacer. Más tarde, Bobby aclara cómo pudo hacerlo ayer. «Lo único que podría ayudarle…». Oscar se oye a punto de decir delante de tres desconocidos algo que le concierne a su amigo. Se lo traga. Ante la insistencia, «Eso se lo tendría que decir a él». Sabe lo que implica volver a buscar a Héctor. Su reserva se sostiene aunque la hermana duerma en la camioneta.
 
-**El recado.** Alejandro le pide que, si va a verlo, le diga que lo van a sacar. Al oírlo pedirle el favor, Oscar lo reconoce. En el puerto fue de manos de Alejandro de donde volvieron sus cosas. Si se quiere aclarar cómo dieron con el departamento, una identificación entre esas pertenencias permite que el dato le vuelva en contra al propio Alejandro. La dirección en la identificación sería una incorporación de la mesa.
+**El recado.** Alejandro le pide que, si va a verlo, le diga que lo van a sacar. Oscar, que lo reconoció al volverse, ahora le echa en cara el secuestro. En el puerto fue de manos de Alejandro de donde volvieron sus cosas. Si se quiere aclarar cómo dieron con el departamento, una identificación entre esas pertenencias permite que el dato le vuelva en contra al propio Alejandro. La dirección en la identificación sería una incorporación de la mesa.
 
 > —Dile que lo vamos a sacar.  
 > —¿Y por qué te voy a hacer el favor a ti? Tú eres uno de los que me secuestraron.  
@@ -85,7 +99,7 @@ El cambio de volumen permite oír a cuál de las dos preguntas está respondiend
 - El volante sigue con Alejandro. El Tsuru es de la Abuja. El helicóptero alcanza al auto antes de las bodegas. Los hombres de San Ordel pueden estar en la orilla sin llevar la persecución al puerto.
 - Alondra vio a Ismael apuntar y se fue. Oscar llegó al segundo encare. Ninguno vio las dos veces. La confesión de Leo, el momento en que Ismael bajó el arma y la amenaza final tienen testigos distintos.
 - El parte del 22 de agosto de «HADO» lleva la firma de Feliciano Rigofelix Benavides, fiscal de Investigación Territorial en Amado Requema. Sirve de referencia si se nombra al jefe. El documento no da nombre de pila a Bobby ni acredita su parentesco. El parentesco lo establece Skai en esta mesa.
-- La última llamada entre los amigos tres años atrás se cortó cuando Oscar acababa de decirle que su madre se había llevado a Liliana. Ahora tiene a Liliana delante y acaba ayudando al hermano a decidir a quién llamar. El lector puede hacer la conexión sin un recuerdo intercalado.
+- La última llamada entre los amigos tres años atrás se cortó cuando Oscar acababa de decirle que su madre se había llevado a Liliana. Ahora la iniciativa de buscarlo viene de Liliana y él acaba ayudando al hermano a decidir a quién llamar. El lector puede hacer la conexión sin un recuerdo intercalado.
 - El prólogo ya muestra la llegada de Héctor, el abogado, la fianza y el cigarrillo de JR. «La última semana» ya dejó ver a Ismael en casa el 16. El interludio concluye en la celda.
 
 ## Contradicciones en escena
@@ -100,10 +114,14 @@ Quedan abiertos el alcance de la influencia de Héctor, la facilidad con que cir
 
 Se conserva el pique entre los apodos y una espera que permita oír al jefe. Salen la identidad censurada, la descarga de la puerta, la resaca, el pelotazo, las sucesivas visitas al garrafón y los comentarios del narrador sobre la dignidad de JR. Las réplicas propuestas fijan qué obtiene cada personaje. La redacción queda abierta.
 
-## Discrepancias y decisiones
+## Discrepancias cerradas por Skai
 
-**La certeza de Oscar.** El prólogo lo da por convencido de que el verdadero líder es Ismael. Haberlo visto armado acredita mucho menos. Se propone que la conversación de la mañana termine de convencerlo. Oscar ya sabe quién quería verlo. Lo que puede preguntar ahora es quién puso a los hombres a disposición de Ismael. «Ya sé quién quería hablar conmigo. Te pregunté quién dio la orden». Que Alejandro, desconcertado, le devuelva «Pues te estoy diciendo». Para Oscar, que da por sentada la existencia de un superior, importa que Alejandro no distinga entre las dos preguntas. Esa conclusión es de Oscar. Ismael, por su parte, había pedido expresamente que no hubiera violencia. Queda por decidir si se trabaja esa deducción, se le da una confirmación o se reserva el origen de la certeza.
+**La certeza de Oscar.** Ver a los demás movilizados por Ismael puede reforzarla, sobre todo encontrar ahí a Alejandro. El mismo que contribuyó a llevárselo por la fuerza está esperando fuera de su casa para pedirle un favor. Se elimina el intercambio sobre quién dio la orden. Sin confesión, deducción verbalizada ni explicación del narrador. La certeza que ya figura en el prólogo se sostiene.
 
-**La llamada.** A falta de una indicación distinta, el abogado es la razón para llamar a Héctor. Si se busca contactar al abogado directamente, habría que conciliar el cambio con la petición del prólogo. La versión de trabajo no modifica el manuscrito.
+**La mañana.** Liliana propone el acercamiento desde la noche. Al salir Oscar solo lo abordan Alejandro, Alejandra y Alondra. Se descarta el inicio desde la camioneta y la mirada de Oscar a Liliana a mitad de la frase. Se conserva la posibilidad de que esté dormida.
 
-**Pendientes de aprobación.** El aviso en la orilla, la identificación como fuente del domicilio, la mirada a Liliana, el contenido de las réplicas y la manera de pedir la lectura son soluciones propuestas. No se da por cerrado ningún acuerdo de la mesa.
+**Garma y la orilla.** Las patrullas se acercan desde el sureste. El desvío es una posibilidad. La Abuja dispara en primer término con sus hombres detrás, las camionetas atravesadas y el grito indicado por Skai. El frenazo reciente se deduce de la disposición de los vehículos.
+
+## Decisiones de trabajo
+
+La llamada mantiene al destinatario del prólogo. Oscar le recuerda el abogado a Ismael e Ismael pide avisar a Héctor. La identidad del informante de la orilla y el origen del domicilio no están fijados en el manuscrito. Las propuestas de arriba son opcionales. Tampoco hace falta explicar quién llevó la camioneta durante la noche. Al amanecer está detenida y Alejandro ya se bajó.
