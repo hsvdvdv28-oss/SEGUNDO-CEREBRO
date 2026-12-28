@@ -2,6 +2,7 @@
 autor: ChatGPT-NM GPT-6 (mesa [DP] con Skai)
 creado: 2026-12-28
 editores:
+  - ChatGPT-NM GPT-6 · 2026-12-28 · incorpora el comunicado del alcalde y la salida con el café
   - ChatGPT-NM GPT-6 · 2026-12-28 · cierra la revisión de la mañana y del trato con Bobby
   - ChatGPT-NM GPT-6 · 2026-12-28 · integra las precisiones de Skai sobre Garma, la orilla, la camioneta y la certeza de Oscar
 estado: vigente
@@ -72,9 +73,11 @@ El favor cambia de manos. Ayer Oscar accedió por una desconocida en peligro. Ah
 
 **JR.** Oscar se queda ensimismado en la puerta de la fiscalía. Bobby lo devuelve al presente, lo jala unos pasos a un lado de la entrada y baja la voz. Le recuerda cómo lo encontró ayer detrás del edificio. Desde aquí se alternan el recuerdo del trato y la conversación de hoy.
 
+<!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> **Ajuste de Skai tras las dos versiones.** Al verse descubierto detrás de la fiscalía, Oscar, nervioso, le pregunta a Bobby si recuerda el comunicado del alcalde. La alusión explica el interés de la fiscalía por capturar al jefe de la MEDA. En el 50, «METANOIA», el noticiero aún espera que Saúl Villanes Palomino responda a los enfrentamientos. En «Nada es lo que parece», Oscar dice que casi todas las unidades andan tras las facciones. El comunicado se incorpora por indicación de Skai. Su contenido literal queda abierto.
+
 Ayer Oscar ensayaba una denuncia anónima fingiendo la voz de una anciana. Bobby lo sorprendió antes de que marcara. Le lleva dos años y es hijo del fiscal. Oscar le ofreció la ubicación que le había pasado Ismael para encontrar al supuesto líder de la MEDA. Bobby podía atribuirse el dato y quedar bien con su padre, con miras a un ascenso. A cambio, Oscar necesitaba que acudieran cuanto antes a sacar a una muchacha y que le permitieran acompañarlos aunque solo pudiera observar. Las preguntas acerca de quién le dio el dato y cómo sabía a quién iban a encontrar se quedaron para después.
 
-Hoy Bobby ya cumplió su parte. Detuvieron a Leo, alias Sol, y su padre le reconoce el mérito. Oscar responde a regañadientes que le dieron la ubicación y que la muchacha salió bien. Bobby insiste en averiguar por qué llega tan tenso. Cuando se pone más odioso y le pregunta por el otro muchacho que detuvieron, Oscar corta la conversación y entra directamente. El nombre de Ismael y la relación entre ambos quedan fuera de las respuestas. Oscar tiene prisa por hablar con el fiscal.
+Hoy Bobby ya cumplió su parte. Detuvieron a Leo, alias Sol, y su padre le reconoce el mérito. Oscar responde a regañadientes que le dieron la ubicación y que la muchacha salió bien. Bobby insiste en averiguar por qué llega tan tenso. Cuando se pone más odioso y le pregunta por el otro muchacho que detuvieron, Oscar le pasa el café de Alejandro y se adelanta para entrar. Tras un segundo de desconcierto, Bobby le grita «¡Ya es luego, Junior!» y se apresura a entrar detrás de él. En la narración se escribe JR y en el diálogo de Bobby se lee Junior. El nombre de Ismael y la relación entre ambos quedan fuera de las respuestas. Oscar tiene prisa por hablar con el fiscal.
 
 **La oportunidad.** Mientras espera al jefe, Oscar se sirve agua junto a recepción para oír cuándo llega. En cuanto lo oye, deja de servirse. Ahí termina la espera del borrador. La primera misión de campo le da una manera de pedir lo siguiente.
 

@@ -2,6 +2,7 @@
 autor: ChatGPT-NM GPT-6 (mesa [DP] con Skai)
 creado: 2026-12-28
 editores:
+  - ChatGPT-NM GPT-6 · 2026-12-28 · integra las indicaciones de Skai para combinar el recuerdo y el café
   - ChatGPT-NM GPT-6 · 2026-12-28 · incorpora el saludo, los cafés y el recuerdo del favor en la puerta de la fiscalía
 estado: vigente
 pendiente: ""
@@ -71,14 +72,19 @@ Alondra lleva la réplica. Que el movimiento de Alejandra quede en la acotación
 
 **En la entrada de la fiscalía.** Oscar, que acaba de decir que sí, se queda inmóvil en la puerta. Bobby lo saca de su ensimismamiento, lo jala unos pasos a un lado y le habla en voz baja. El recuerdo arranca de una burla privada, reconocible para los dos. Ayer lo encontró detrás de la fiscalía ensayando una denuncia anónima con voz de viejita.
 
+<!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> **Ajuste de Skai tras las dos versiones.** Al verse descubierto detrás de la fiscalía, Oscar, nervioso, le pregunta a Bobby si recuerda el comunicado del alcalde. La alusión explica el interés de la fiscalía por capturar al jefe de la MEDA. En el 50, «METANOIA», el noticiero aún espera que Saúl Villanes Palomino responda a los enfrentamientos. En «Nada es lo que parece», Oscar dice que casi todas las unidades andan tras las facciones. El comunicado se incorpora por indicación de Skai. Su contenido literal queda abierto.
+
 En el recuerdo es Oscar quien tiene que detener a Bobby antes de que se vaya. El hijo del fiscal le lleva dos años y quiere subir de puesto. Oscar le ofrece el crédito por la ubicación que le dio Ismael. Si los agentes encuentran ahí al supuesto líder de la MEDA, Bobby queda bien con su padre. A Oscar le urge que saquen a la muchacha y que lo dejen ir, aunque sea de observador. Bobby pregunta cómo lo sabe. Oscar lo deja para luego.
 
-> —Luego te digo.  
-> —Ya es luego, JR.
+Para el cruce de tiempos, se propone que Bobby tema que su padre le pregunte de dónde sacó la ubicación. A la mañana siguiente, es el propio Bobby quien cuenta si su padre le preguntó o no. Entre ellos sigue pendiente el «Luego te digo» que Oscar le dejó ayer.
 
-La pregunta de ayer termina de hacerse hoy. El hijo consiguió que su padre lo tomara en cuenta. También cumplió lo que Oscar le pidió. Ahora quiere saber de dónde salió el dato y por qué, después de la detención de Sol y de saber a salvo a la muchacha, Oscar sigue así, parado en la puerta. Oscar le concede a regañadientes parte de las respuestas. Bobby se acerca más y le pregunta si conoce al otro detenido. Oscar regresa a la puerta y entra. Se corta antes de que confirme el vínculo o revele quién le dio la ubicación.
+Bobby obtuvo el reconocimiento de su padre. También cumplió con Oscar. Le pregunta por qué viene tan tenso si detuvieron a Sol y la muchacha salió bien. Oscar le concede de mala gana parte de las respuestas. Bobby pregunta si su amigo será el otro detenido. Oscar vuelve a aplazar la respuesta sin confirmar el vínculo.
 
-El café puede recorrer parte de ese trayecto en una de las versiones. Alejandro se lo ofrece a Oscar después del reproche por el secuestro. Oscar lo acepta y acaba dejándoselo a Bobby en la mano para poder pasar.
+En la combinación solicitada por Skai, Oscar le pasa a Bobby el café que aceptó de Alejandro y se adelanta a entrar. Bobby se queda un segundo desconcertado con el vaso en la mano. Solo entonces levanta la voz.
+
+> —¡Ya es luego, Junior!
+
+Bobby se apresura a entrar tras él. La conversación delicada queda entre ellos. El narrador escribe JR, como en el prólogo. Bobby pronuncia Junior y así se escribe en sus diálogos.
 
 **La primera vez.** Oscar espera al fiscal en recepción. En una variante se sirve agua y deja el vaso a medias en cuanto lo oye. Ayer lo dejaron ir a observar. Hoy pide que le permitan leerle los derechos a uno de los detenidos por primera vez. Si el jefe pregunta a cuál, Oscar elige al muchacho que estaba con Leo. El jefe acepta. Nada obliga a explicar en ese momento qué sabe Oscar de uno y otro.
 
