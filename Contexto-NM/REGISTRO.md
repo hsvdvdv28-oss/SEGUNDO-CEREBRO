@@ -2,6 +2,7 @@
 autor: Claude Opus 5.5
 creado: 2026-11-18
 editores:
+  - ChatGPT-NM GPT-6 · 2026-12-28 · anota la revisión del tramo de la fiscalía en Desenlace
   - ChatGPT-NM GPT-6 · 2026-12-28 · registra el ajuste de Oscar y Bobby en Desenlace
   - ChatGPT-NM GPT-6 · 2026-12-28 · registra el cierre de la mesa de Desenlace
   - ChatGPT-NM GPT-6 · 2026-12-28 · registra la fase poética de Desenlace
@@ -42,6 +43,7 @@ Formato de una línea por cambio:
 ---
 | Fecha | Agente | Archivo(s) | Qué cambió y por qué |
 | --- | --- | --- | --- |
+| 2026-12-28 | ChatGPT-NM GPT-6 | dossiers/desenlace/ (dos dossiers y registros de fases 1 y 2), ia/chatgpt/dossiers/desenlace/ (ambos dossiers) | <!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> Fijado el encuentro de Bobby y Oscar en las dos versiones. El café queda en la mano con que Bobby intenta frenarlo. El fiscal se burla de Junior. Regreso abreviado al prólogo. Ismael se queda callado al preguntarle a quién avisar y Oscar le murmura «¿Qué hay del abogado de tu padre?». El recado precede a la respuesta pública. PDF actualizados fuera del repositorio. Manuscrito de Drive y biblia intactos. |
 | 2026-12-28 | ChatGPT-NM GPT-6 | dossiers/desenlace/ (dossier_neutral.md, dossier_poetico.md, registro_fase2.txt), ia/chatgpt/dossiers/desenlace/ (ambos dossiers) | <!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> Ajuste puntual de Skai. Se incorpora la alusión al comunicado del alcalde y se unen el café y el grito de Bobby al entrar. Junior en el diálogo y JR en la narración. Las versiones entregadas y el manuscrito quedan intactos. |
 | 2026-12-28 | ChatGPT-NM GPT-6 | dossiers/desenlace/ (ambos registros y dossiers), ia/chatgpt/dossiers/desenlace/ (ambos dossiers), LEEME_IA.md, ia/chatgpt/LEEME.md, REGLAS.md, aprendizaje/patrones.md | <!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> Cierre [DP] tras las correcciones de Skai. Se integra el saludo a espaldas de Oscar, los tres cafés, la respuesta por Liliana y la conversación privada con Bobby entre ayer y hoy. Se conserva como elección de desarrollo la pregunta por el otro detenido. Se anotan los criterios de oficio sobre dar función al encuentro y compartir el sobresalto. Dos versiones ajustadas fuera del repositorio. Sin cambios en Drive ni en la biblia. |
 | 2026-12-28 | ChatGPT-NM GPT-6 | dossiers/desenlace/ (registro_fase2.txt, dossier_poetico.md), ia/chatgpt/dossiers/desenlace/dossier_poetico.md, LEEME_IA.md, ia/chatgpt/LEEME.md | <!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> Apertura de la fase 2 con tres desarrolladores nuevos GPT-6.2 Sol. Se coteja el movimiento de Alondra y Alejandra en 47, 51 y 53, el chiflido de «Nada es lo que parece» y el hueco del prólogo. Dossier poético a revisión de Skai. |

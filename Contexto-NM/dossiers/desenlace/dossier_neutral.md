@@ -2,6 +2,7 @@
 autor: ChatGPT-NM GPT-6 (mesa [DP] con Skai)
 creado: 2026-12-28
 editores:
+  - ChatGPT-NM GPT-6 · 2026-12-28 · precisa el gesto del café, el trato del fiscal y el regreso al prólogo
   - ChatGPT-NM GPT-6 · 2026-12-28 · incorpora el comunicado del alcalde y la salida con el café
   - ChatGPT-NM GPT-6 · 2026-12-28 · cierra la revisión de la mañana y del trato con Bobby
   - ChatGPT-NM GPT-6 · 2026-12-28 · integra las precisiones de Skai sobre Garma, la orilla, la camioneta y la certeza de Oscar
@@ -77,29 +78,23 @@ El favor cambia de manos. Ayer Oscar accedió por una desconocida en peligro. Ah
 
 Ayer Oscar ensayaba una denuncia anónima fingiendo la voz de una anciana. Bobby lo sorprendió antes de que marcara. Le lleva dos años y es hijo del fiscal. Oscar le ofreció la ubicación que le había pasado Ismael para encontrar al supuesto líder de la MEDA. Bobby podía atribuirse el dato y quedar bien con su padre, con miras a un ascenso. A cambio, Oscar necesitaba que acudieran cuanto antes a sacar a una muchacha y que le permitieran acompañarlos aunque solo pudiera observar. Las preguntas acerca de quién le dio el dato y cómo sabía a quién iban a encontrar se quedaron para después.
 
-Hoy Bobby ya cumplió su parte. Detuvieron a Leo, alias Sol, y su padre le reconoce el mérito. Oscar responde a regañadientes que le dieron la ubicación y que la muchacha salió bien. Bobby insiste en averiguar por qué llega tan tenso. Cuando se pone más odioso y le pregunta por el otro muchacho que detuvieron, Oscar le pasa el café de Alejandro y se adelanta para entrar. Tras un segundo de desconcierto, Bobby le grita «¡Ya es luego, Junior!» y se apresura a entrar detrás de él. En la narración se escribe JR y en el diálogo de Bobby se lee Junior. El nombre de Ismael y la relación entre ambos quedan fuera de las respuestas. Oscar tiene prisa por hablar con el fiscal.
+Hoy Bobby ya cumplió su parte. Detuvieron a Leo, alias Sol, y su padre le reconoce el mérito. Oscar responde a regañadientes que le dieron la ubicación y que la muchacha salió bien. Bobby insiste en averiguar por qué llega tan tenso. Cuando se pone más odioso y le pregunta por el otro muchacho que detuvieron, Oscar vuelve a aplazar la respuesta. Bobby estira una mano para detenerlo. Al pasar, Oscar le encaja el café de Alejandro en esa misma mano y abre la puerta. Sucede con la prisa, sin que le pida que se lo sostenga. Tras un segundo de desconcierto, Bobby le grita «¡Ya es luego, Junior!» y se apresura a entrar detrás de él. En la narración se escribe JR. En la fiscalía, incluido el jefe, lo llaman Junior. El nombre de Ismael y la relación entre ambos quedan fuera de las respuestas. Oscar tiene prisa por hablar con el fiscal.
 
-**La oportunidad.** Mientras espera al jefe, Oscar se sirve agua junto a recepción para oír cuándo llega. En cuanto lo oye, deja de servirse. Ahí termina la espera del borrador. La primera misión de campo le da una manera de pedir lo siguiente.
+**La oportunidad.** Oscar espera al fiscal en recepción. El jefe lo trata con la misma confianza pesada que su hijo y le dice Junior como todos los demás. El parecido se reconoce por lo que dicen. En la versión de registro habitual, ambos le devuelven la misma burla cuando intenta disimular el apuro. Tras la primera salida como observador, Oscar pide hacer su primera lectura de derechos. Elige al muchacho que detuvieron con Sol. El fiscal le da permiso entre bromas y lo manda por la hoja.
 
-> —Ayer me tocó ver. ¿Me deja leerle los derechos a uno de los que trajeron?
+**En la última celda.** La hoja de arresto, el recorrido hasta la última celda, el nombre completo de Ismael, los golpes en los barrotes y la lectura de derechos recuperan en resumen el arranque del prólogo. Ismael asiente sin levantar la vista. La escena se detiene en lo que el prólogo solo dejó entreoír.
 
-Cuando el jefe le pregunte a cuál, que Oscar pida al muchacho que estaba con Leo. El jefe acepta. Así, Oscar escoge y la atención oficial sigue puesta en el supuesto líder.
+<!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> Orden fijado por Skai. Oscar pregunta a quién quiere avisar. Ismael se queda callado, sin saber a quién recurrir. Oscar le sugiere al oído la opción del abogado.
 
-**En la última celda.** El trámite se puede recoger ya en marcha. El recado tiene una utilidad para Ismael que Alejandro difícilmente habría previsto. Si Oscar se lo trae de parte de Alondra, pudo hablar con ella después de que saliera de la nave.
+> —¿A quién quieres llamar para notificar tu arresto?  
+> Ismael se queda callado.  
+> —¿Qué hay del abogado de tu padre?
 
-> —Tu novia me pidió que te dijera que te van a sacar.  
-> —¿La viste?  
-> —Hasta mi casa fue a buscarme.
-
-Se recupera la pregunta de a quién avisar del arresto. El murmullo cabe en el espacio que deja el prólogo antes de la respuesta. La propuesta conserva el destinatario que figura allí.
-
-> —¿Te acuerdas del abogado de tu papá?
-
-Que Ismael conteste en el volumen que necesita el trámite.
+JR agrega entonces, todavía en voz baja, que su novia le encargó decirle que lo van a sacar. Ismael alcanza a saber que está bien. Oscar apoya la pluma en el renglón que espera el nombre.
 
 > —A mi padre.
 
-El cambio de volumen permite oír a cuál de las dos preguntas está respondiendo. Ahí se corta.
+Ahí se corta. Es la respuesta pública a la pregunta oficial. El nombre completo, los tres años, la llegada de Héctor y la salida bajo fianza quedan en el prólogo.
 
 ## Continuidad y ecos
 
@@ -131,4 +126,4 @@ El apodo de JR se conserva. El chiste de la anciana nace del encuentro de la ví
 
 ## Decisiones de trabajo
 
-La llamada mantiene al destinatario del prólogo. Oscar le recuerda el abogado a Ismael e Ismael pide avisar a Héctor. La pregunta final de Bobby por el otro detenido es una elección de desarrollo que Skai dejó abierta. La identidad del informante de la orilla y el origen del domicilio no están fijados en el manuscrito. Las propuestas de arriba son opcionales. Tampoco hace falta explicar quién llevó la camioneta durante la noche. Al amanecer está detenida y Alejandro ya se bajó.
+La llamada mantiene al destinatario del prólogo. Oscar le recuerda el abogado a Ismael e Ismael pide avisar a Héctor. La pregunta de Bobby por el otro detenido se conserva al integrar la conversación que eligió Skai. La identidad del informante de la orilla y el origen del domicilio no están fijados en el manuscrito. Las propuestas de arriba son opcionales. Tampoco hace falta explicar quién llevó la camioneta durante la noche. Al amanecer está detenida y Alejandro ya se bajó.

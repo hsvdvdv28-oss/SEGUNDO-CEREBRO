@@ -55,3 +55,10 @@ MESA [DP] · DESENLACE · REGISTRO DE FASE 1 · NEUTRAL
 = Hoy Oscar contesta de mala gana algunas de las preguntas que había dejado pendientes. No quiere perder tiempo y deja de contestar en cuanto Bobby se vuelve más odioso.
 → Skai deja a criterio de desarrollo si Bobby pregunta por el otro detenido. Se incluye esa pregunta como punto de corte. Oscar entra sin dar el nombre de su amigo ni confirmar el vínculo.
 ! La primera versión del dossier se consulta en el historial. La corrección actual rige para las dos fases.
+
+[ChatGPT-NM GPT-6 · 2026-12-28 · Integración en las dos versiones]
+= Skai fija el encuentro de Oscar y Bobby ya combinado. Con las prisas, Oscar le encaja el café sin hacerle una petición. El fiscal es pesado, tutea a Oscar y le dice Junior como los demás. Se reconoce el origen de los modos de Bobby.
+= Se recupera en resumen el inicio de la escena del prólogo y se desarrolla el murmullo entre la última pregunta y la respuesta pública de Ismael.
+! Cotejo en Drive. JR recorre el pasillo hasta la última celda. Nombre completo, golpes en los barrotes, derechos y pregunta por el aviso del arresto. Se conservan el recado de Alondra, el abogado y el cierre en «A mi padre».
++ La versión II hace que el hijo y el padre le devuelvan la misma réplica en dos momentos distintos. Las dos versiones revisadas se entregan fuera del repositorio.
+= Precisión posterior de Skai en esta revisión. Ante la pregunta de a quién avisar, Ismael se queda callado, sin saber a quién recurrir. Skai retiró la contestación verbal. Oscar le murmura «¿Qué hay del abogado de tu padre?». El recado queda dentro del diálogo privado, después de la sugerencia. La respuesta que se oye en voz alta sigue siendo «A mi padre».

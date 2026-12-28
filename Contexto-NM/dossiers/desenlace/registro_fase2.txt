@@ -34,3 +34,10 @@ MESA [DP] · DESENLACE · REGISTRO DE FASE 2 · POÉTICA
 = En el recuerdo, una vez descubierto, Oscar pregunta nervioso si Bobby recuerda el comunicado del alcalde. La finalidad es situar el interés de la fiscalía en detener al líder de la MEDA.
 ! El noticiero del 50 aún espera una respuesta del alcalde. Antes del 53, Oscar confirma la movilización de casi todas las unidades tras las facciones. El texto del anuncio no figura en esos pasajes.
 + Propuesta de transición intermedia por la pregunta que Bobby temía de su papá. La réplica «Ya es luego» se reserva para el grito al cerrar la escena.
+
+[ChatGPT-NM GPT-6 · 2026-12-28 · Integración en las dos versiones]
+= Skai fija el encuentro de Oscar y Bobby ya combinado. Con las prisas, Oscar le encaja el café sin hacerle una petición. El fiscal es pesado, tutea a Oscar y le dice Junior como los demás. Se reconoce el origen de los modos de Bobby.
+= Se recupera en resumen el inicio de la escena del prólogo y se desarrolla el murmullo entre la última pregunta y la respuesta pública de Ismael.
+! Cotejo en Drive. JR recorre el pasillo hasta la última celda. Nombre completo, golpes en los barrotes, derechos y pregunta por el aviso del arresto. Se conservan el recado de Alondra, el abogado y el cierre en «A mi padre».
++ La versión I recupera el eco de los zapatos, la incomodidad de Oscar ante las burlas de recepción y el recado a nombre de Alondra. Las dos versiones revisadas se entregan fuera del repositorio.
+= Precisión posterior de Skai en esta revisión. Ante la pregunta de a quién avisar, Ismael se queda callado, sin saber a quién recurrir. Skai retiró la contestación verbal. Oscar le murmura «¿Qué hay del abogado de tu padre?». El recado queda dentro del diálogo privado, después de la sugerencia. La respuesta que se oye en voz alta sigue siendo «A mi padre».

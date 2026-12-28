@@ -2,6 +2,7 @@
 autor: ChatGPT-NM GPT-6 (mesa [DP] con Skai)
 creado: 2026-12-28
 editores:
+  - ChatGPT-NM GPT-6 · 2026-12-28 · integra la mano de Bobby, el humor del fiscal y la escena que se oye por primera vez
   - ChatGPT-NM GPT-6 · 2026-12-28 · integra las indicaciones de Skai para combinar el recuerdo y el café
   - ChatGPT-NM GPT-6 · 2026-12-28 · incorpora el saludo, los cafés y el recuerdo del favor en la puerta de la fiscalía
 estado: vigente
@@ -80,29 +81,27 @@ Para el cruce de tiempos, se propone que Bobby tema que su padre le pregunte de 
 
 Bobby obtuvo el reconocimiento de su padre. También cumplió con Oscar. Le pregunta por qué viene tan tenso si detuvieron a Sol y la muchacha salió bien. Oscar le concede de mala gana parte de las respuestas. Bobby pregunta si su amigo será el otro detenido. Oscar vuelve a aplazar la respuesta sin confirmar el vínculo.
 
-En la combinación solicitada por Skai, Oscar le pasa a Bobby el café que aceptó de Alejandro y se adelanta a entrar. Bobby se queda un segundo desconcertado con el vaso en la mano. Solo entonces levanta la voz.
+Bobby extiende una mano para atajarlo. En el apuro, Oscar le encaja ahí mismo el café que aceptó de Alejandro y abre la puerta sin pedirle nada. Bobby se queda un segundo desconcertado con el vaso en la mano. Solo entonces levanta la voz.
 
 > —¡Ya es luego, Junior!
 
-Bobby se apresura a entrar tras él. La conversación delicada queda entre ellos. El narrador escribe JR, como en el prólogo. Bobby pronuncia Junior y así se escribe en sus diálogos.
+Bobby se apresura a entrar tras él. La conversación delicada queda entre ellos. El narrador escribe JR, como en el prólogo. Bobby, el fiscal y los demás lo llaman Junior. Así se escribe en el diálogo.
 
-**La primera vez.** Oscar espera al fiscal en recepción. En una variante se sirve agua y deja el vaso a medias en cuanto lo oye. Ayer lo dejaron ir a observar. Hoy pide que le permitan leerle los derechos a uno de los detenidos por primera vez. Si el jefe pregunta a cuál, Oscar elige al muchacho que estaba con Leo. El jefe acepta. Nada obliga a explicar en ese momento qué sabe Oscar de uno y otro.
+**La primera vez.** Oscar espera al fiscal en recepción. En una variante se sirve agua y deja el vaso a medias en cuanto lo oye. Ayer lo dejaron ir a observar. Hoy pide que le permitan leerle los derechos a uno de los detenidos por primera vez. Si el jefe pregunta a cuál, Oscar elige al muchacho que estaba con Leo. El jefe se burla de Junior delante de recepción y acepta. En el trato pesado del fiscal se reconoce lo que Bobby aprendió en casa. Se evita explicarlo en la narración.
 
-**Lo que se oyó en la celda.** Recoger la lectura ya en marcha. La pregunta formal por la persona a quien deben avisar del arresto abre el breve espacio que el prólogo dejó en voz baja.
+**Lo que se oyó en la celda.** Volver en unas líneas al eco de los zapatos en el pasillo y a los conocidos que se asoman. La hoja apretada en la mano, el nombre completo, los golpes en los barrotes y la lectura de derechos sitúan al lector en el arranque del prólogo. Ismael asiente sin levantar la vista. La escena se detiene en lo que el prólogo solo dejó entreoír.
 
-> —Alondra me pidió que te dijera que te van a sacar.  
-> —¿La viste?  
-> —Hasta mi casa fue a buscarme.
+<!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> Orden fijado por Skai. Oscar pregunta a quién quiere avisar. Ismael se queda callado, sin saber a quién recurrir. Oscar le sugiere al oído la opción del abogado.
 
-Oscar oyó «mi novia» en el puerto. Ahora puede devolvérsela a su amigo por su nombre. Para Ismael el recado contiene la noticia que necesitaba desde que la mandó por los chicos.
+> —¿A quién quieres llamar para notificar tu arresto?  
+> Ismael se queda callado.  
+> —¿Qué hay del abogado de tu padre?
 
-> —¿Te acuerdas del abogado de tu papá?
-
-Ismael vuelve a levantar la voz para que Oscar pueda anotar la respuesta a la pregunta oficial.
+Oscar conoce la historia familiar. Basta su reacción cuando Ismael alcanza a decir su nombre. Al ver que ya se endereza, Ismael lo detiene de la manga para preguntarle por Alondra. La respuesta le confirma que salió y fue a casa de Oscar. Ahí recibe el recado que nació con Alejandro y llegó por ella. Se retoma la voz del trámite al soltar la manga.
 
 > —A mi padre.
 
-Corte. El resto de los datos, los tres años, la llegada de Héctor y la salida bajo fianza permanecen en el prólogo.
+Ahí se corta. Es la respuesta pública a la pregunta oficial. El nombre completo, los tres años, la llegada de Héctor y la salida bajo fianza quedan en el prólogo.
 
 ## Semillas y ecos
 
@@ -122,7 +121,7 @@ Corte. El resto de los datos, los tres años, la llegada de Héctor y la salida 
 
 ## Cierre de la mesa
 
-<!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> Skai sustituyó el chiflido por «Ey», precisó los tres cafés y dejó la pregunta por la camioneta con su respuesta. Oscar se vuelve y Alejandro sostiene los vasos. El paso de Alondra y Alejandra y el uso del nombre en el recado se conservan como recursos de la primera versión. La segunda explora el recorrido del café. El detalle de quién dio la dirección del departamento queda fuera de ambas.
+<!-- por: ChatGPT-NM GPT-6 · 2026-12-28 --> Skai sustituyó el chiflido por «Ey», precisó los tres cafés y dejó la pregunta por la camioneta con su respuesta. Oscar se vuelve y Alejandro sostiene los vasos. El paso de Alondra y Alejandra y el uso del nombre en el recado se conservan como recursos de la primera versión. Ambas recuperan el recorrido del café y el intercambio privado en la puerta. El detalle de quién dio la dirección del departamento queda fuera de ambas.
 
 Skai pidió que el encuentro con Bobby tuviera una consecuencia y que el trato pudiera verse en el recuerdo. Dejó a criterio del desarrollo mencionar al otro detenido. En ambas versiones, esa pregunta interrumpe la conversación. La insistencia del hijo del fiscal por obtener el reconocimiento de su padre queda entre el rechazo de Oscar al trabajo que eligió el suyo y la decisión de Ismael de volver a buscar a Héctor.
 
